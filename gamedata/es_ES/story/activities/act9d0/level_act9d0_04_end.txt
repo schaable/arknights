@@ -1,0 +1,203 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+¿Qué pasó con Babel? Cualquier Sarkaz que hubiera estado en contacto con Su Majestad Theresa en aquel entonces se habría hecho esa pregunta.
+W sin duda vio la verdad, pero no dijo nada durante el largo viaje.
+Yo no pregunté, e Ines tampoco. Pero creo que ella está más cerca de la verdad que yo.
+Sin darme cuenta, me había quedado atrás de todos los demás.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  ...Por supuesto.
+[name="Hoederer"]  Sí, no habrá problema. Mantendré el contacto con los otros equipos.
+[name="Hoederer"]  ...Como ordene.
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  Uf...
+[name="Hoederer"]  Parece que nos quedaremos aquí un tiempo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Qué pasó?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Los exploradores detectaron una Catástrofe en formación, y no hay mensajeros de Catástrofes cerca. Debemos mantenernos lo más lejos posible, por precaución.
+[name="Hoederer"]  No podemos arriesgarnos, pase lo que pase.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Una Catástrofe, ¿eh?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Es raro ver una azotar un lugar despoblado.
+[name="Hoederer"]  Pero tenemos mucha experiencia lidiando con Originium en Kazdel, así que no hay por qué entrar en pánico.
+[name="Hoederer"]  ...¿Dónde está W?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Está con su equipo.
+[name="Ines"]  ...¿La necesitas para algo?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Yo... no estoy seguro. Ha cambiado mucho.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Crees que su personalidad cambiaría tanto solo porque Theresa ya no está?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Está demasiado tranquila. No es propio de ella.
+[name="Hoederer"]  Pero cuando la encontramos en el campo de batalla, seguía con esa expresión cínica y sarcástica.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Si acaso, solo ha empeorado.
+[name="Ines"]  Qué raro. Nunca pensé que fueras tan perceptivo como para notar esas señales tan sutiles.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Ahórrate las burlas. Si W está callada, esa señal no tiene nada de 'sutil'.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  W, ella... Ah—
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_thundercloud",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Ines"]  Mira, las nubes se están juntando al otro lado de la montaña y la presión del aire cambió drásticamente... ¿Es una nube de Catástrofe?
+[name="Hoederer"]  ...Con el tamaño de esa cosa, quizá no sea seguro quedarnos aquí. Avisa a todas nuestras fuerzas que retrocedan 50 kilómetros por la ruta por la que vinimos.
+[name="Hoederer"]  Busca a W, y rápido.
+[name="Ines"]  ...No recibo órdenes tuyas.
+[name="Ines"]  *Suspiro*...
+[name="Ines"]  Sabes, lo que me transmite W ahora... es igual a esa cosa.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[playMusic(intro="$sjoyasorrow_intro", key="$sjoyasorrow_loop", volume=0.4)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  Ajá...
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=1)]
+[name="Ines"]  ¡W! ¡¿Qué estás haciendo—?!
+[name="Ines"]  ¡El viento— es muy fuerte aquí!
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¡Estoy disfrutando la Catástrofe! ¡¿Qué más?!
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=1)]
+[name="Ines"]  ¿Estás loca—?
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Qué dijiste? No— te— oigo—
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=1)]
+[name="Ines"]  Tch... Olvidé que siempre fuiste una lunática.
+[name="Ines"]  ¡No hagas que los Sarkaz de tu equipo mueran contigo!
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ya les dije que evacuaran con Hoederer. No soy estúpida— ¡Ja!
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=1)]
+[name="Ines"]  ¡W! ¡Te digo que tengas cuidado! ¡Maldición!
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Tú eres la que debería alejarse. No vas a sobrevivir si te caes ahí—
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=1)]
+[name="Ines"]  ¿Y crees que tú sí? ¡Si no quieres morir, vuelve aquí de una maldita vez—!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  ...¿Qué demonios están haciendo ustedes dos?
+[Character(name="avg_npc_052", name2="avg_npc_047",focus=1)]
+[name="Ines"]  Pregúntale a ella.
+[Character(name="avg_npc_046#2", name2="avg_npc_047",focus=1)]
+[name="W"]  Se empeña en pegarse a mí.
+[Character(name="avg_npc_046#2", name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...*Suspiro*.
+[name="Hoederer"]  Por suerte, no perdimos a nadie del equipo de W. Si no, nos someterían a un consejo de guerra mucho antes de llegar a Reunion.
+[Character(name="avg_npc_052", name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...
+[Character(name="avg_npc_052", name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Volvamos todos a descansar primero y esperemos noticias.
+[Character(name="avg_npc_046#2", name2="avg_npc_047",focus=1)]
+[name="W"]  ¿Qué tiene de malo pelear durante una Catástrofe? ¿Les da miedo la tormenta? ¿O la Oripatía?
+[Character(name="avg_npc_046#2", name2="avg_npc_052",focus=2)]
+[name="Ines"]  Solo prefiero no morir antes de tiempo.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Vamos a prepararnos.
+[name="W"]  Será una experiencia muy especial.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Ines.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Qué? No estoy molesta. No somos un par de niñas malhumoradas a las que tengas que separar.
+[name="Ines"]  Puedo decir... que W cuidó bien a su equipo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Es raro oírte decir eso.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Decir qué? ...No sé si solo es una lunática o si está... Maldición.
+[name="Ines"]  No es una maldita nube de tormenta. Ella es la Catástrofe.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  (*Maldice*...)
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_laccolith",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="avg_npc_046#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="W"]  ¡Ajajaja~!
+[Character]
+[name="Guerrero Sarkaz"]  ...Estás de buen humor.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Por supuesto.
+[name="W"]  Hay novedades, pero no las oirás hasta que salgamos de este basurero de país.
+[Character]
+[name="Guerrero Sarkaz"]  No será por eso que elegiste reunirnos justo debajo de una Catástrofe, ¿verdad...? ¿Quieres que me maten?
+[Character(name="avg_npc_046#2")]
+[name="W"]  Oye, no lo digas así.
+[name="W"]  ¿Sabes cuál es la mayor ventaja de ser una lunática?
+[Character]
+[name="Guerrero Sarkaz"]  No sé si quiero saberlo. Pero ya me hago una buena idea solo con seguirte, jefa.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Así es.
+[name="W"]  Es esta: cuantas más locuras hagas, menos te cuestionan los demás.
+[Character]
+[name="Guerrero Sarkaz"]  *Suspiro*...
+[Character(name="avg_npc_046#2")]
+[name="W"]  El 'Rhodes Island' ya salió de Kazdel, ¿verdad?
+[Character]
+[name="Guerrero Sarkaz"]  Para ser precisos, no tenemos informes de que las fuerzas de Su Maj... de Theresis hayan capturado una nave terrestre tan grande.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Suficiente.
+[name="W"]  Mmm, así que después de todo tenemos una pista.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.4)]
+Cada vez hay más caras nuevas en el equipo, pero me siento mejor sabiendo que dejé Kazdel.
+Entre quienes viajan conmigo hay amigos y enemigos, pero las cosas siempre han sido así de inestables.
+A los mercenarios no les importa mucho el pasado porque, para los nuestros, la vida y la muerte vienen y van con facilidad.
+Quizá porque la guerra terminó demasiado rápido, nos lanzamos de inmediato a la siguiente batalla sin llegar a disfrutar ni un momento de paz.
+...Esta clase de esperanza podría ser otro veneno. Desde el principio, siempre hemos necesitado la guerra y el conflicto para aliviar esta tensión.
+W es el mejor ejemplo. Lleva mucho tiempo embriagada con eso.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Blocker(a=0, fadetime=1, block=true)]
+[name="Talulah"]  ...Ah.
+[name="Talulah"]  Bienvenidos.
+[name="Talulah"]  Guerreros de tierras lejanas.
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]
+La guerra nunca ha sido algo que se pueda evitar.
+Siempre lo supe, claro. Pero en ese momento lo comprendí de verdad.
+La guerra ha impregnado cada rincón de este mundo. Siempre ha sido así, desde que nació el primer ser consciente.
+Y volveremos a quedar atrapados en ella.
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

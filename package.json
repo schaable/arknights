@@ -1,0 +1,19 @@
+{
+  "name": "arknights-story-reader",
+  "private": true,
+  "engines": { "node": "24.22.2" },
+  "scripts": {
+    "inventory": "node tools/catalog/prepare-inventory.mjs",
+    "catalog": "node vn/tools/build-catalog.mjs",
+    "verify": "node tools/verify-published.mjs",
+    "test": "node --test tools/tests/*.test.mjs vn/tests/*.test.mjs",
+    "package": "node tools/package-reader.mjs",
+    "check": "npm test && npm run verify && npm run package",
+    "test:browser": "node vn/tests/run-browser.mjs",
+    "test:publication": "node vn/tests/publication.mjs",
+    "test:media": "node vn/tests/run-browser.mjs --media"
+  },
+  "devDependencies": {
+    "playwright": "1.56.1"
+  }
+}

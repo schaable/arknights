@@ -1,0 +1,539 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Character]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image(image="avg_ac9_1",xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1.2, yScaleTo=1.2,duration=15, block=false)]
+Al norte de Kazdel hay un bosque de abedules.
+Allí se desarrolla el ciclo de la vida. Comienza en primavera y se detiene en invierno.
+Y solo la muerte prospera durante los largos inviernos. Todos los seres vivos parten al unísono, y solo quedan los cristales de Originium dispersos por el suelo para reflejar la sombría luz de la luna.
+...Los troncos pálidos y marchitos se inclinan sin vida, sus sombras delgadas se entrelazan y se superponen sobre las extensiones vacías de nieve.
+Ese fue el paisaje que vi.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+......
+...¡Ines!
+...¡Ines! ¡Tch!
+...¡Maldita seas!
+[dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1, block=true)]
+[playMusic(intro="$mist_intro", key="$mist_loop", crossfade=3,volume=0.4)]
+[Character(name="avg_npc_046",fadetime=1,block=true)]
+[delay(time=1)]
+[name="W"]  Si todavía no estás muerta, despierta de una vez.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿Eh...?
+[name="Ines"]  (Mi cabeza... ¿qué es este dolor...?)
+[name="Ines"]  ¿Qué pasa... qué pasó?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  No pasó nada, pero por si la caída te dio amnesia, te hago un resumen.
+[name="W"]  Nos emboscaron hace una hora. Fueron rápidos. Nuestro hechicero no tuvo tiempo de levantar una barrera y el equipo quedó separado. Solo estamos nosotras aquí.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...
+[name="Ines"]  ¿Y las comunicaciones?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Interferidas. No sé cómo lo hacen, pero sin duda nos enfrentamos a profesionales. Al menos más profesionales que cualquiera de nuestras presas anteriores. 
+[name="W"]  Pero la buena noticia es que no fueron directo al convoy. Parece que recibieron un dato o algo así, pero sin los detalles.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ......
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...Adelante. Busca cómo reunirte con los demás.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Ah, sí? Pensé que dudarías de mí, al menos un poco.
+[name="W"]  Supongo que te dejaré de carnada.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Quién crees que sobreviviría si peleáramos?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Obviamente—
+[Character(name="avg_npc_046")]
+[name="W"]  ......
+[name="W"]  Tsk... De verdad deberías hacer algo con ese carácter de mierda. ¿Es tan fácil para ti ver que estoy herida?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Ah... ¿así que te duele tanto?
+[name="Ines"]  Pensé que controlabas un poco tus emociones, que podías fingirlas. Supongo que fui más cautelosa de lo necesario.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Siempre examinas a tus compañeros con Artes en cuanto despiertas? Eso sí es confianza, jefa.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  La costumbre.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Así que es por eso, ¿eh? Lo primero que haces al abrir los ojos es vigilar todo a tu alrededor. Qué cobarde~
+[Dialog]
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="W"]  ¡Oye! ¡Eso duele...!
+[stopmusic(fadetime=1.5)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  Dijiste carnada, ¿no? No es mala idea.
+[name="Ines"]  No tiene caso cargar con una mercenaria que ni siquiera puede mantenerse de pie. Quédate aquí un momento y llamaré al enemigo.
+[name="Ines"]  Espero que se lleven bien. No quiero que te mueras demasiado rápido.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Hasta luego, W.
+[name="Ines"]  Ah, una última cosa. Nunca confié en ti.
+[Character(name="avg_npc_046")]
+[name="W"]  ¡Oye, maldita—!
+[name="W"]  ——
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="avg_npc_053",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Guerrero Sarkaz"]  ...Encontré a una mercenaria. Solo una.
+[name="Guerrero Sarkaz"]  Confirmado. Es W.
+[Character(name="avg_npc_046")]
+[name="W"]  ...Qué rápido.
+[name="W"]  O más bien, nos has estado siguiendo todo este tiempo, ¿no...?
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Valió la pena dejar escapar a unos cuantos si así podíamos capturar un objetivo de alto valor como tú.
+[name="Guerrero Sarkaz"]  Jum. Iba a seguirte hasta el resto de tu equipo. Nunca imaginé que abandonarían a una de los suyos.
+[name="Guerrero Sarkaz"]  Dime todo lo que sabes de ellos y quizá tengas una muerte rápida.
+[Character(name="avg_npc_046")]
+[name="W"]  Ahí está el problema, ¿no? ...Me encantaría que fuéramos sinceros, pero la verdad es que no sé nada.
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Estás gravemente herida. Y no tenemos tiempo que perder. Podrías morir si te torturamos aquí mismo, y estoy seguro de que nadie quiere eso.
+[Character(name="avg_npc_046")]
+[name="W"]  En ese caso, deberías perseguir a esa mujer. Ella sabe más que yo.
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ...¿No la odias por usarte de carnada?
+[name="Guerrero Sarkaz"]  Te irá mejor si colaboras con nosotros.
+[Character(name="avg_npc_046")]
+[name="W"]  ...Carnada, ¿eh?
+[name="W"]  Dime... ¿Alguna vez has usado residuos industriales como carnada para babosas de Originium?
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ...¿De qué hablas?
+[Character(name="avg_npc_046")]
+[name="W"]  Es una especie de tradición de Kazdel. Tenemos plagas de babosas de Originium, ¿sabes?
+[name="W"]  Las babosas de Originium salvajes son bastante tontas y les gusta el Originium—
+[name="W"]  —Pero dejando eso de lado, ¿sabes qué les pasa a las pobres babosas que se acercan?
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  No te andes con rodeos con—
+[stopmusic(fadetime=1)]
+[dialog]
+[Character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_046")]
+[name="W"]  Vuelan en pedazos, igual que tus amigos de allá.
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ¡¿Qué?! ¡¿Cuándo...?!
+[Character(name="avg_npc_046")]
+[name="W"]  Oye, tú mismo dijiste que yo era carnada. ¿No pensaste que eso significaba una trampa?
+[name="W"]  Quizá debiste matarme antes, o huir, supongo. A ver, te daré otra oportunidad. Empecemos de nuevo.
+[name="W"]  *tos* *tos*——
+[name="W"]  —¡¿Tan rápido?! ¿Nos has perseguido todo este tiempo?
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ¡¡Estás loca!!
+[dialog]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[PlaySound(key="$knifegore", volume=0.9)]
+[Character(name="avg_npc_053")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Ugh... Quién... detrás...
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=1)]
+[name="Ines"]  Shh. Nada de movimientos bruscos.
+[name="Ines"]  Es una espada bastante básica, pero no se me da muy bien usarla. Si se me resbala la mano, te mueres.
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=2)]
+[name="Guerrero Sarkaz"]  Cuándo— ¿Cuándo llegaste—?
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=1)]
+[name="Ines"]  Las sombras y yo somos muy cercanas. ¿De verdad pensaste que podrías atraparme sin un explorador?
+[name="Ines"]  Habla. ¿Quién es tu amo?
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=2)]
+[name="Guerrero Sarkaz"]  Yo... jamás—
+[Character(name="avg_npc_053")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Guerrero Sarkaz"]  ¡¡Graaaaahhh!!
+[Character(name="avg_npc_046")]
+[name="W"]  Con calma. ¿Cómo va a hablar si le haces puré los órganos?
+[Character]
+[name="Guerrero Sarkaz"]  Kazdel... nunca... los perdonará...
+[Character(name="avg_npc_052")]
+[name="Ines"]  (Kazdel...)
+[name="Ines"]  Mmm, gracias.
+[Dialog]
+[Character]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_046")]
+[name="W"]  Eres pésima para torturar.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...Mierda. Sigues viva.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Podrías haber dejado que me matara primero. Lástima que seas tan impaciente.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Jum. Claro que prefiero matarlos a ellos primero. Estos insectos nos han quitado demasiado.
+[name="Ines"]  Cuando el enemigo se descuida, cualquier mercenaria que se respete lo mataría, ¿no?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ...Ja.
+[name="W"]  Sí que tienes algo de Sarkaz, ¿eh?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Se me pegó.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Eso no fue precisamente silencioso. Apuesto a que vienen más.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿No es lo que queremos? Mantenerlos lejos del objetivo.
+[name="Ines"]  Dijo que dejó escapar a un par... Eso significa que los demás están muertos.
+[name="Ines"]  No era tan bueno como para matar a tantos de los nuestros. Y sin duda tenía miedo. Hay... algo más aquí.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Uf.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...¿De verdad fingías estar herida?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  No, no, una herida abierta no desaparece por fingir.
+[name="W"]  Es pura fuerza de voluntad.
+[name="W"]  Pero hablemos de ti. ¿De verdad supiste que les tenía un regalo preparado en cuanto despertaste?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Si no hubiera despertado, yo habría sido la carnada.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Sin duda habría esperado a que murieras antes de activar la trampa.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Jum...
+[name="Ines"]  Si algún día conoces a alguien que de verdad pueda leerte la mente...
+[name="Ines"]  No estarás a su altura.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Ya veré qué hacer cuando llegue el momento.
+[Character]
+[Dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Puedes explorar los alrededores con tus Artes?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...Como si no fuera a hacerlo de todos modos.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...
+[name="Ines"]  No...
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Esa cara suele significar que estamos jodidas.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Acertaste.
+[name="Ines"]  Pero ya no podemos huir. Seguimos adelante.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Y como peleas tan mal, ¿todo depende de mí?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Ve al oeste. Tal vez podamos darle la vuelta a esto con Hoederer y su equipo.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Y si no los encontramos?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Entonces morimos.
+[Character]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]
+[stopmusic(fadetime=3)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_053")]
+[name="¿Guerrero Sarkaz?"]  Eliminamos a la mitad de la escolta, pero no pudimos detener el convoy antes del punto A5.
+[Character(name="avg_npc_053", name2="avg_npc_054", focus=2)]
+[name="¿Guerrero Sarkaz?"]  Usaron muchos señuelos. Algunos de los más protegidos eran falsos.
+[name="¿Guerrero Sarkaz?"]  O Babel está usando estrategias de otro nivel, o... el verdadero ni siquiera necesita protección.
+[Character(name="avg_npc_053", name2="avg_npc_054", focus=1)]
+[name="¿Guerrero Sarkaz?"]  Sí, tenemos que terminar esto rápido.
+[Character(name="avg_npc_053", name2="avg_npc_054", focus=2)]
+[name="¿Guerrero Sarkaz?"]  Creí que podíamos dejarles la limpieza a esas escorias... No pensé que arruinarían eso también.
+[name="¿Guerrero Sarkaz?"]  Sus capacidades son muy dispares. El equipo de Hoederer resultó mucho más duro de lo que creía.
+[Character(name="avg_npc_053", name2="avg_npc_054", focus=1)]
+[name="¿Guerrero Sarkaz?"]  Si Babel no se nos hubiera adelantado, habría sido bueno reclutarlos.
+[name="¿Guerrero Sarkaz?"]  ¿Seguimos persiguiéndolos?
+[name="¿Guerrero Sarkaz?"]  No sabemos qué hay más adelante.
+[Character(name="avg_npc_053", name2="avg_npc_054", focus=2)]
+[name="¿Guerrero Sarkaz?"]  ......
+[Character(name="avg_npc_053", name2="avg_npc_054", focus=1)]
+[name="¿Guerrero Sarkaz?"]  Entendido, general. 
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="avg_npc_053", name2="avg_npc_053", focus=1)]
+[name="Guerrero Sarkaz"]  ¿Las perdimos?
+[Character(name="avg_npc_053", name2="avg_npc_053", focus=2)]
+[name="Guerrero Sarkaz"]  Separémonos. Tú ve al este, yo al oeste.
+[PlaySound(key="$d_gen_soldiersrun", volume=0.9)]
+[dialog]
+[Character]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_046")]
+[name="W"]  Uf... uf...
+[name="W"]  Estos tipos no son presas fáciles.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Eso es obvio. Escóndete.
+[name="Ines"]  Puf...
+[name="Ines"]  ......
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Ya basta. Llevas así desde el principio. Te vas a quedar ciega. ¿No te duelen los ojos?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Claro que me duelen, idiota. Pero tenemos que encontrar una salida...
+[Dialog]
+[Character]
+[name="Mercenario"]  ¡Aaaaaah! ¡Me rindo!
+[dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[delay(time=1.5)]
+[Character(name="avg_npc_046")]
+[name="W"]  Uy, qué corte tan limpio. ¿Lo viste?
+[name="W"]  Van vestidos de mercenarios, pero no lo son.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¡Deja de hablar!
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Ni siquiera necesitan emboscarnos. Podrían enfrentarnos de frente entre las ruinas y no lograríamos vencerlos.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Qué estás pensando?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Eh...
+[name="W"]  ¿Sigues espiándome? ¿En un momento así?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  No. Es que todavía no me quedo ciega.
+[name="Ines"]  Tienes tantas... ¿son granadas? ¿Qué haces?
+[name="Ines"]  ¿Vas a hacerte volar junto con ellos?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Una baja es una baja, ¿no?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  No desperdicies tu vida por nada.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Entonces por qué?
+[name="W"]  ¿Qué sentido tiene vivir? ¿Por qué debería dar mi vida?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...Los Sarkaz de verdad están locos.
+[Character(name="avg_npc_046")]
+[name="W"]  Por eso nunca confié en ti. Tú no estás loca.
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=0.4)]
+[Dialog]
+[Character(name="avg_npc_052")]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Ines"]  ¡Oye, W! ¡Espera!
+[name="Ines"]  ¡Ah, vuelve!
+[Character]
+[dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[delay(time=0.7)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[name="Ines"]  ——!
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Sí. Encontré a una. La única e inigualable W.
+[name="Guerrero Sarkaz"]  La forma en que lanzas esas granadas de Originium, y tan grandes además. Ese tipo de locura me acelera el pulso.
+[name="Guerrero Sarkaz"]  ¿Cómo lo haces? Todos mis amigos incinerados en un instante, ¿y tú sin un rasguño?
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Qué puedo decir? La práctica hace al maestro.
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Le vas a caer bien al general.
+[name="Guerrero Sarkaz"]  Cuéntamelo todo. ¿Qué te encargó Babel? Podría irte mucho mejor en otro lado.
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Por qué confiarías en mí?
+[name="W"]  ¿Por qué confiaría yo en ti?
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Las preguntas correctas en el orden correcto.
+[name="Guerrero Sarkaz"]  Los mercenarios son una herramienta de guerra. Si vamos a pelear, debemos tener las herramientas adecuadas a mano.
+[Character(name="avg_npc_046")]
+[name="W"]  ¿No crees que somos más desechables que eso?
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Tú decides.
+[name="Guerrero Sarkaz"]  Tenemos a otra escondida a 17 metros, a las cuatro. La de las artes de exploración. Tú también puedes pensártelo.
+[name="Guerrero Sarkaz"]  Baja la espada. No puedes vencerme. Aunque puedes intentarlo.
+[Character]
+[dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_052", fadetime=1, block=true)]
+[delay(time=1)]
+[name="Ines"]  ......
+[name="Ines"]  Jum...
+[name="Ines"]  ¿Qué quieres?
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=2)]
+[name="Guerrero Sarkaz"]  Sí... todo encaja. Tenemos a W e Ines.
+[name="Guerrero Sarkaz"]  Les quedará quizá un 20% de su gente. Los sobrevivientes dispersos no pueden hacer mucho.
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=1)]
+[name="Ines"]  ¿Qué es eso que estás pisando...?
+[Character(name="avg_npc_052", name2="avg_npc_053", focus=2)]
+[name="Guerrero Sarkaz"]  ¿Ah? ¿Esto?
+[name="Guerrero Sarkaz"]  Antes era una persona. Supongo que a estas alturas cuesta reconocerla.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ——
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ¿Ya entienden? No somos mercenarios comunes. Tampoco somos sicarios.
+[name="Guerrero Sarkaz"]  ¿Qué tal si hacemos esto? Están ustedes dos y su líder. Solo uno de los tres tiene que morir. 
+[name="Guerrero Sarkaz"]  Los otros dos traen una cabeza. No me importa de quién. Le atribuimos todas las pérdidas al muerto y aceptamos a los sobrevivientes.
+[name="Guerrero Sarkaz"]  No es que yo decida. Pero tenemos que hacer algo por nuestros caídos.
+[name="Guerrero Sarkaz"]  Las cosas podrían haber sido distintas si no nos hubiéramos encontrado en el campo de batalla.
+[Character(name="avg_npc_046")]
+[name="W"]  Qué amable de tu parte.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Qué suerte la mía. Soy pésima peleando. Probablemente no pueda vencer a esta perra fea.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  De pronto somos muy sinceras.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Sí, así que la única otra opción es unirnos para matar a Hoederer.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Sí. Hoederer.
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Entonces——
+[Dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Hm...
+[name="Guerrero Sarkaz"]  Díganme... ¿por qué los mercenarios insisten en hacerse matar?
+[Character(name="avg_npc_046")]
+[name="W"]  No pienso quedarme del lado de los que usan como juguetes. Prefiero jugar con la vida de alguien más.
+[name="W"]  Además, ya me harté de escucharte. Eres aburrido. Y tu intento de jueguito mortal es una mierda.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ......
+[Character(name="avg_npc_046")]
+[name="W"]  Ah, y mi pobre corderita de aquí, que poco a poco se va quedando ciega...
+[name="W"]  Ella no es Sarkaz. Lo notaste, ¿verdad? Fuiste directo a su campo minado. 
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Saben cómo va a terminar esto. Ya perdieron.
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Ah, sí?
+[name="W"]  No sé si eso es cierto...
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]
+¿De verdad vas a ir? La nave terrestre está aquí mismo.
+Sí, no esperaba que la descubrieran tan pronto. ¿Falló el equipo de inteligencia?
+Al menos tenemos a los mercenarios.
+Los pusimos en peligro. No tienen idea de lo que pasa.
+Son mercenarios. Viven para esto. Y tarde o temprano... también será nuestra carga.
+Puedo salvarlos. Puedo salvar a algunos de los hombres que morirían por nuestros errores.
+Tienes razón, Theresa, pero...
+No hay un solo Sarkaz, ni una sola persona, que deba morir por nada.
+...*Suspiro*... Entonces voy contigo.
+Bien. Gracias——
+——Kal'tsit.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[delay(time=0.7)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[PlaySound(key="$d_gen_soldiersrun", volume=0.9)]
+[Character(name="avg_npc_053",name2="avg_npc_053",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_052",fadetime=0.5,block=true)]
+[delay(time=0.5)]
+[name="Ines"]  ......
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Vaya, refuerzos, ¿eh...? ¿Quiénes son...?
+[Character(name="avg_npc_046")]
+[name="W"]  Son muchos...
+[name="W"]  ......
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Oye, no te me vayas.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Perdón... Es que tengo... tanto sueño...
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Desde cuándo conoces la palabra 'perdón'?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  La otra vez me tocó verte desmayarte... Ahora te toca a ti...
+[name="W"]  Vamos, coopera... Solo necesito... una siestita...
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Tch.
+[name="Ines"]  Catorce, quince... Todavía hay más...
+[name="Ines"]  Son profesionales. Mira cómo se mueven... conocen el campo de batalla incluso mejor que nosotros...
+[name="Ines"]  ...Kazdel... jum...
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_light",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[name="Ines"]  ——!
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[Character]
+Ine... Responde... alguien...
+Vamos... a salvarlas...
+[name="Ines"]  ¿Volvieron las comunicaciones...?
+[name="Ines"]  ——!
+[name="Ines"]  Qué... ¿qué es esta sensación...?
+[name="Ines"]  ¡Hay alguien cerca...!
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$lab_intro", key="$lab_loop", crosstime=5,volume=0.4)]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Hoederer.
+[Character]
+[name="Hoederer"]  ¡Ines! ¿Dónde está W? ¿Cuáles son tus coordenadas?
+[Character(name="avg_npc_052")]
+[name="Ines"]  Viviste en Kazdel... antes de la guerra... ¿verdad?
+[name="Ines"]  Hay algo que tengo que preguntar...
+[Character]
+[name="Hoederer"]  ¿Estás herida? Recupera el aliento.
+[name="Hoederer"]  Busca un lugar seguro donde esconderte. El convoy va a pedir refuerzos para nosotros...
+[Dialog]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Image]
+[name="Ines"]  Solo... escúchame, Hoederer.
+[name="Hoederer"]  Bien, te escucho.  
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="avg_ac9_7",xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[name="Ines"]  El Rey de los Sarkaz... Quien perdió Kazdel... Su Majestad...
+[name="Ines"]  ¿Es... una mujer de cabello blanco?
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Image]

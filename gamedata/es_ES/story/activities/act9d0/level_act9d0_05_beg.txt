@@ -1,0 +1,253 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Character(name="avg_npc_054",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Líder mercenario Sarkaz"]  Tú... Te he visto antes en algún lado... camarada. Ya nos hemos encontrado en el campo de batalla.
+[name="Líder mercenario Sarkaz"]  ...Oye, oye. No debiste venir a Chernobog. Todos aquí tienen la información sobre Rhodes Island. Todos van a morir aquí.
+[name="Líder mercenario Sarkaz"]  Pero por muy bueno que seas, no deberías haber podido atravesar la línea defensiva de W. A menos que...
+[name="Líder mercenario Sarkaz"]  Por lo que veo, al final tomó esa decisión. La verdad, todos lo esperábamos.
+[Decision(options="Algunos de ustedes lucharon a nuestro lado.;Esa es la única razón por la que aún estamos hablando en el campo de batalla.", values="1;2")]
+[Predicate(references="1;2")]
+[Character(name="avg_npc_054")]
+[name="Líder mercenario Sarkaz"]  ...Theresa era una líder excepcional. Cambió la forma en que muchos ven este pedazo de tierra.
+[name="Líder mercenario Sarkaz"]  Pero era una visión idealizada.
+[name="Líder mercenario Sarkaz"]  No necesitas discutir conmigo. Conozco mejor que tú la crueldad que ha sufrido Kazdel, y tampoco quiero desacreditarla. Pero después de tanto esfuerzo, solo quiero ver algo que se parezca a un resultado.
+[name="Líder mercenario Sarkaz"]  Solo de la mano del regente puede llegar un nuevo futuro a Kazdel. No hay suficiente buena voluntad para todos.
+[Decision(options="Podríamos haber intentado trabajar juntos. O al menos evitar tener que morir juntos.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_054")]
+[name="Líder mercenario Sarkaz"]  Una idea ingenua. ¿Cómo se supone que dejemos atrás nuestros años de descontento como Sarkaz? ¿Cómo vamos a reparar una larga historia de injusticias?
+[name="Líder mercenario Sarkaz"]  Ursus y los no infectados. Reunion y los Infectados. Kazdel y los Sarkaz.
+[name="Líder mercenario Sarkaz"]  Todo es lo mismo. Me convencí aún más durante el tiempo que trabajé con Reunion.
+[name="Líder mercenario Sarkaz"]  Su Alteza Real, el regente, puede abrirnos las puertas de un nuevo hogar, y decidí aprovechar esa oportunidad.
+[name="Líder mercenario Sarkaz"]  Igual que antes, sigues aferrándote ingenuamente a Theresa.
+[name="Líder mercenario Sarkaz"]  ...Ya basta.
+[name="Líder mercenario Sarkaz"]  Si W decidió dejarte pasar, tú también debiste pagar un precio.
+[name="Líder mercenario Sarkaz"]  ¿A qué renunciaste? ¿A un subordinado que murió para darte tiempo? ¿O... quizá a tu propia alma?
+[Decision(options="......", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_054")]
+[name="Líder mercenario Sarkaz"]  Dime cómo te haces llamar ahora.
+[Decision(options="—Scout.;¿Acaso los mercenarios no usan nombres clave, Garcin?", values="1;2")]
+[Predicate(references="1")]
+[Character(name="avg_npc_054")]
+[name="Líder mercenario Sarkaz"]  Hace tiempo que no oía ese nombre. Al principio quería grabar tu nombre en este cuchillo como muestra de respeto.
+[Predicate(references="2")]
+[Character(name="avg_npc_054")]
+[name="Líder mercenario Sarkaz"]  ...Pero tienes razón.
+[Predicate(references="1;2")]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Character]
+[stopmusic(fadetime=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[PlaySound(key="$rungeneral")]
+[playMusic(intro="$nervous_intro",key="$nervous_loop", volume=0.4)]
+[delay(time=2)]
+[Character(name="avg_npc_052",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=1)]
+[name="Ines"]  Deja de resistirte.
+[name="Ines"]  ...Los otros doce miembros de tu equipo fueron eliminados.
+[name="Ines"]  Leafa, Mimi y Thumbtack murieron rodeados por hechiceros de Reunion. Una murió de pie.
+[name="Ines"]  Mary, Macron, Slink y Scorpion defendían un sector que W atravesó con su propio equipo.
+[name="Ines"]  Milim, Tipsy y Mudflower se llevaron consigo a uno de nuestros equipos. Una de ellas logró salir de la trampa peleando, pero los espadachines de Hoederer le cortaron la cabeza.
+[name="Ines"]  Inesperadamente, Pter murió ahí abajo hace poco. Al parecer intentó salvar a un civil que no tuvo tiempo de evacuar.
+[name="Ines"]  Slanna sigue respirando y la capturamos, pero probablemente esté buscando cómo matarse.
+[name="Ines"]  ....¿Qué, no tienes nada que decir?
+[name="Ines"]  Deja de esconderte. Sé que puedes oírme. Puedo ver tu sombra, y tu respiración entrecortada me dice que estás gravemente herido.
+[Dialog]
+[Character]
+[Character(name="avg_npc_026",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Scout"]  ...¿Por qué sabes sus nombres?
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  W me los dijo expresamente para esta ocasión. Ustedes llevan una especie de placas de identificación.
+[name="Ines"]  'Al menos tienes que saber a quién mataste. Esto ya no es Kazdel. Sería un problema matar a la persona equivocada'.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  No son placas militares, y los operadores que perdimos... no eran todos soldados.
+[name="Scout"]  Pensé que W acabaría conmigo personalmente.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  Jum. Ella... ¿Me creerías si te dijera que no tiene el valor de hacerlo?
+[name="Ines"]  Mataste al líder que envió el regente. Ella no es la única que quiere tomar el mando, así que está bastante ocupada.
+[name="Ines"]  Tal como acordaste con W.
+[name="Ines"]  En cuanto completes tu misión, te aniquilaremos con todas nuestras fuerzas, 'cuando nos demos cuenta'.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ......
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  ...Durante el tiroteo, incluso te tomaste el tiempo de rescatar a alguien. Pero eso no es asunto nuestro.
+[name="Ines"]  Patriot está por ahí, así que no hay que preocuparse por eso.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ...Bien.
+[name="Scout"]  Todos ustedes... han cambiado. W no era de las que se tomaban la molestia de recordar los nombres de los muertos.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  Sí, cambió. Pero solo se volvió más lunática.
+[name="Ines"]  Tu experiencia en el campo de batalla es pura, como las Artes de Faust. ¿Quién dice que esto no fue una treta para hacerte caer? ¿Y si solo anotó sus nombres para que yo pudiera jugar contigo usando mis Artes?
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ...Eso suena a ella. Nunca dejaría pasar una oportunidad de divertirse.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  Igual que tú. ¿No aceptaste también este trato absurdo que solo se le podría ocurrir a W?
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ¿Cambiar mi vida por una oportunidad y dejar que quienes deben aprovecharla lo hagan? No tiene nada de absurdo.
+[name="Scout"]  Igual que quienes sacrificaron sus vidas. Murieron por sus propios ideales. Sin ellos, no puedo lograrlo.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  ...Parece que todos cambiaron con el paso del tiempo.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Tú también. Antes no le habrías dado tiempo de respirar a tu enemigo, como haces ahora.
+[name="Scout"]  Hoederer debería haberte advertido.
+[Dialog]
+[Character(name="avg_npc_026")]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$pistol")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.6, xstrength=5, ystrength=8, vibrato=30, randomness=90, block=true)]
+[delay(time=0.5)]
+[Character]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¡¿Qué?!
+[name="Ines"]  ¿Por qué sigues resistiéndote?
+[Dialog]
+[Character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Tch... Se fue...
+[name="Ines"]  ...
+[name="Ines"]  Pero no creas que puedes escapar tan fácilmente...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_052")]
+[name="Ines"]  (¿Por aquí?)
+[name="Ines"]  (......)
+[name="Ines"]  (Sin duda, es por aquí. Es rápido.)
+[name="Ines"]  (Maldito escurridizo. Si no estuviera herido, quizá ni siquiera podría seguirle el paso...)
+[name="Ines"]  (Espera...)
+[name="Ines"]  (Él... ¿va hacia el centro de la ciudad?)
+[name="Ines"]  (Ahí es donde... ¡Tch!)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_cher_5",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$rungeneral")]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...¡Maldición!
+[name="Ines"]  ¿Qué buscas tan cerca de la ciudad central?
+[name="Ines"]  ¡¿Por qué no te vas de Chernobog de una vez?!
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ...A veces de verdad no te comportas como una Sarkaz, Ines.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  Nunca lo fui.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  —Deberías seguir fingiendo que sí. Eres una mercenaria Sarkaz, y esto es el campo de batalla.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  Ya ni siquiera puedes correr. Perdiste demasiada sangre, te da vueltas la cabeza y se te están entumeciendo las extremidades. Tu sombra es lo único que sigue ardiendo. Ni siquiera deberías poder mantenerte de pie.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Conozco muy bien mis heridas. Además, este lugar está infestado de Reunion.
+[name="Scout"]  Pero para ustedes... Tú, Hoederer y también W... Tengo una sugerencia.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  ...Por Su Majestad.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Usa esos ojos para ver la verdad y no mueras en vano antes de hacerlo.
+[name="Scout"]  Nosotros, los Sarkaz... no debemos permitir que sigan utilizándonos.
+[Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
+[name="Ines"]  ¿Hablas de mis Artes? ¿Qué se supone que debo ver—?
+[Character(name="avg_npc_052")]
+[name="Ines"]  ——
+[name="Ines"]  ————
+[name="Ines"]  ——Qué... esto... ¿Quién es...? ¿Por qué...?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_indoor_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_cher_5",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_cher_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background(image="bg_cher_0",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.3, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_011_talula_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="¿Talulah?"]  ...
+[name="¿Talulah?"]  ...¿Sarkaz?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_5",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_052")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Ines"]  ——!
+[name="Ines"]  Imposible... ¡¿Me vio?!
+[Character(name="avg_npc_026")]
+[name="Scout"]  (¡Esta es mi oportunidad—!)
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[PlaySound(key="$knifegore", volume=0.9)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  Cuánto tiempo sin vernos.
+[Character(name="avg_npc_047",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Nngh... ¿Tú? Así que... estás vivo...
+[Character(name="avg_npc_047",name2="avg_npc_026",focus=1)]
+[name="Hoederer"]  Ajá.
+[name="Hoederer"]  Te he estado siguiendo todo este tiempo. Supuse que Ines sola no bastaría para lidiar con alguien de élite como tú.
+[name="Hoederer"]  El precio de esta información es tu vida. Y aunque nunca pensamos tener piedad, esperaba que tú...
+[name="Hoederer"]  Pero ya no podemos darte más oportunidades. Estás demasiado cerca de la ciudad central. W no quiere que nadie husmee por ahí.
+[Character(name="avg_npc_047",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Je... Parece que... ahora ella es la capitana...
+[name="Scout"]  Tú... siempre...
+[Character(name="avg_npc_047",name2="avg_npc_026",focus=1)]
+[name="Hoederer"]  ...Lo siento. Descansa, viejo amigo.
+[Character(name="avg_npc_047",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Ustedes... no deberían quedarse aquí...
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...Lo sé, viejo amigo.
+[name="Hoederer"]  Siempre lo he sabido.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¡Hoederer!
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Dudaste hace un momento. ¿Por qué?
+[Character(name="avg_npc_052")]
+[name="Ines"]  —¡Rápido!
+[name="Ines"]  ¡Tenemos que avisarle a W de inmediato!
+[name="Ines"]  ¡Tch! ¡Ahí viene!
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]
+[name="Talulah"]  ...
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

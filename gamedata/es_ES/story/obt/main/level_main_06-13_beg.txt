@@ -1,0 +1,88 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 1 (antes)
+[Dialog]
+[Character]
+[Background(image="bg_cher_11", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=2)]
+12:21 p. m.
+Ruinas del 'Distrito 14' de Chernobog
+Superficie del sector
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Hechicero de Reunion"]  ¿Qué demonios?
+[name="Hechicero de Reunion"]  Yeti Squad, ¿por qué dejaron de disparar? ¿Qué esperan?
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  ...¿Desenterrar esas ruinas, eh?
+[Character]
+[name="Hechicero de Reunion"]  ¿No colocaron el Originium? ¿Por qué no derrumban toda la placa y acaban con Rhodes Island de una vez?
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  ¿Es una broma? ¡FrostNova sigue ahí abajo!
+[Character]
+[name="Hechicero de Reunion"]  Entonces nosotros nos encargaremos de Rhodes Island. Ustedes sigan cavando. Ya vamos para allá.
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  ¡En esta manzana no! La superestructura de este sector está destrozada. ¡Un equipo sin entrenamiento que luche aquí podría provocar un derrumbe total!
+[Character]
+[name="Hechicero de Reunion"]  Acabar con Rhodes Island es una prioridad. Encárguense.
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  No voy a discutir contigo. Lucharemos contra quien tengamos que luchar. Por cierto, ¿quién decidió esa prioridad?
+[Character]
+[name="Hechicero de Reunion"]  Es obvio que es nuestro objetivo estratégico más importante.
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  ¿Pensaban en objetivos estratégicos cuando descargaban su ira contra los Ursus?
+[name="Miembro del Yeti Squad A"]  Haremos lo que podamos. Dennos espacio.
+[Character]
+[name="Hechicero de Reunion"]  ¿Ustedes... se comunicaron con Rhodes Island?
+[name="Hechicero de Reunion"]  ¡Están traicionando al Movimiento!
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  ......
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  (¿Qué pasa por allá?)
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  (Creo que tendremos que pelear.)
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Miembro del Yeti Squad A"]  Si piensas que comunicarse equivale a traicionar, es tu problema. 
+[name="Miembro del Yeti Squad A"]  Con esa forma de pensar en las tácticas, no me sorprende que te manipulen como quieran.
+[Character]
+[name="Hechicero de Reunion"]  ...¡Yetis! ¡¿Qué se traen entre manos?!
+[name="Hechicero de Reunion"]  ¡Los superamos en número cien a uno, no sean idiotas!
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  ...Por favor, nos enfrentamos al ejército regular de Ursus como un millón de veces. ¿Quién se va a alterar por una multitud furiosa?
+[Character]
+[name="Hechicero de Reunion"]  ¡Ya verán!
+[Character(name="avg_npc_037")] 
+[playsound(key="$transmission", volume=0.4)]
+[name="Miembro del Yeti Squad A"]  (Estática)
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  Oigan, Rhodes Island. Tal vez tengamos que darles una lección a esos malditos indisciplinados.
+[name="Miembro del Yeti Squad A"]  Será mejor que no se metan. No queremos que nos acusen de colaborar con el enemigo.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ¿Eh? ¿Colaborar? ¿De qué hablas?
+[name="Blaze"]  Amiya, ¿qué pasó en las ruinas y cuál es la versión oficial?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#7",focus=2)] 
+[name="Amiya"]  ......No pasó nada. Estábamos luchando contra el Yeti Squad y ninguna otra unidad de Reunion se unió a la batalla.
+[Character(name="char_017_homura_3#8")] 
+[name="Blaze"]  ¿Actuar? Soy una actriz fenomenal.
+[name="Blaze"]  ¿Qué les parece si montamos un espectáculo y luego nos encargamos de estos tipos en medio del caos?
+[Character(name="avg_npc_037")] 
+[name="Miembro del Yeti Squad A"]  Me parece bien. ¿Qué opina su capitana?
+[Character(name="char_002_amiya_1#7")] 
+[name="Amiya"]  ......
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=2)] 
+[name="Amiya"]  Disculpe, señor. ¿Cómo debo llamarlo?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=1)] 
+[name="Miembro del Yeti Squad A"]  ...Eh, bueno, eres una chica muy linda, pero no sé si estoy listo para algo así...
+[Character]
+[name="Miembro del Yeti Squad B"]  ¿Listo para qué? ¡¿En qué estás pensando?!
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=1)] 
+[name="Miembro del Yeti Squad A"]  Ah, perdón. Solo estoy bromeando. Puedes llamarme Yeti #1, supongo.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=2)] 
+[name="Amiya"]  Muy bien, señor Yeti #1... Tenemos vidas que salvar, ¿verdad?
+[name="Amiya"]  Así que sometamos a las unidades de Reunion que puedan interferir en nuestra misión de rescate.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=1)] 
+[name="Señor Yeti #1"]  Sí. Ahora sí que estoy motivado.
+[Character(name="char_017_homura_3#9")] 
+[name="Blaze"]  ...¿Y de dónde sacaste esa motivación, exactamente?
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(block=true, fadetime=0.5)]

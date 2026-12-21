@@ -1,0 +1,862 @@
+{
+  "v": 1,
+  "stories": {
+    "obt/guide/beg/0_welcome_to_guide": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/guide/beg/2_guide_to_home": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-08_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-09_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-10_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_00-11_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-08_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-10_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-12_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_01-12_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-04_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-05_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-05_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-08_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-08_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-09_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-09_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-10_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_02-10_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-04_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-05_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-05_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-08_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_03-08_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "fb9bc406f95c495a5ae142306b8f2625eb0386f67bf46d1793da1c54a5887eae",
+        "en": "192eff504b0d61eaefe89579757fa116d9e47e25783be9936f126795d321fa76"
+      }
+    },
+    "obt/main/level_main_04-04_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "13d55beea5cc71b9789d79478665ab304032e9d5fb7a50eac326d72552ce6eb8",
+        "en": "88aa07c1345802d6f357de056a35b5fa7580be17b70b383f359cffff4514b01c"
+      }
+    },
+    "obt/main/level_main_04-05_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-05_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-08_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-08_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-09_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-09_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-10_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_04-10_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "obt/main/level_main_05-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "d5bd2c8fa5bf6f413ff3b9c80a7c4971b15dea633920456880e8b38eb83fa635",
+        "en": "8104b095b40ed0a755d94b9b1294bcfab2a8212249a966a336d59aeba110c929"
+      }
+    },
+    "obt/main/level_main_05-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "b5a5cf575abf7cc4b6c6bd1c3dfd4ce71073f0907751bc931478c1fbbaf2c4c4",
+        "en": "8ea4769cb3e03270b2b9a07a1c47169e8c3bdc6dbf3b62dd988b75c19da2e654"
+      }
+    },
+    "obt/main/level_main_05-02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "cca0c5128c8151a36a3e958f027b30c459b063caa8bd196b2b08bde20d0a26d3",
+        "en": "e5cb25b3f4ff2ec572ad1ba547a825e831746fbff18f6fc393eef8276a597ccd"
+      }
+    },
+    "obt/main/level_main_05-02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "3c785ec1ca0c5179e1ad5459a6f58195cd2cd763f6074ad76983cebf929cb538",
+        "en": "844c8cadd6213d4c15ac861c722a8c5c62b549648df56876fc6b83a23f9951ce"
+      }
+    },
+    "obt/main/level_main_05-03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "0983b79e370dcbc8d1d088f4451894a6c4666973b90b88102888007802b34c5c",
+        "en": "c51fa0a052fce4a9b7989998ce36eb455aeb8caac91b8c0121f69fee19213cb7"
+      }
+    },
+    "obt/main/level_main_05-03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "0c3f06d848caea17a82a3079c5c1115fe446254eadf30f3bba96b1884b927bc8",
+        "en": "ef22127b299359356744a314e9fe31bbf593cfe18293e721a9c4ff35dbbf2231"
+      }
+    },
+    "obt/main/level_main_05-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "88167eb1b1763db142a22c8a8ce1fe325dbc2f654580ef643bfda4a6451612c1",
+        "en": "1ac619bbc4a746cd3a6718c44d87e554b30a1e16b36cf9064709446b8e344497"
+      }
+    },
+    "obt/main/level_main_05-04_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "217a166f597c121ffe5ce3d97fae067ea8da6710eb96cf9bccb2b21723205f2b",
+        "en": "bcb1fb2f7ab7904ccc4c1e4240522a18096a31d024105334c54d785bba40c1c3"
+      }
+    },
+    "obt/main/level_main_05-06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "6a72ac1f74c7daff8660942643923ba4d5a0fc4cf0289e388040ead9b9a3b1ee",
+        "en": "e337e4f0f2ca1220f8fceed6673feff5a2db53c723d7cd9f5826b4cb0f4f96e1"
+      }
+    },
+    "obt/main/level_main_05-06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "79e4f61f94a75cc50b7dd815dc02c77c77d45b348433cfb996efc6d2263c047b",
+        "en": "dd7506e23674b0d0992524d4a3311201550e3edf65d722ae267670322df76769"
+      }
+    },
+    "obt/main/level_main_05-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "3ec18e1d7b024ebee37451b217eb204a9b23b03e4b356ae379af64a02afa7e6f",
+        "en": "42208b1429f7acdf65d388ec29c6b63c4ca81a04edae4f0b3eba0559de4ed2bc"
+      }
+    },
+    "obt/main/level_main_05-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "c2e022bea7d17a054798e31091c50bf490d2e1877201e27b3868f2b2f425f831",
+        "en": "8852eb5bab7acdce899f10446d982943d6a06801064eba61c114ce172205cb56"
+      }
+    },
+    "obt/main/level_main_05-09_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "1aa6bb61cdc818e6b8bf2be604749c4aa7c5770c5e7f13a6abb9b214e7b846d4",
+        "en": "2fcee301b3b8e69aa330e8b7bbb15dfd4d79708f757e5a408dffddbcef7b64f0"
+      }
+    },
+    "obt/main/level_main_05-09_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "2c4c3aa64f3f5212f9b98e3cedc6f708c2c1bca98c1043820bb5ceb1b0952a37",
+        "en": "63a90058b96fead9dabede1e834e279e5b59975a4e590a5cef0a5fe26c48b53d"
+      }
+    },
+    "obt/main/level_main_05-10_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "c15a99177a06d0597500307b518327909471f94959da3f53e4cebaa095895a89",
+        "en": "a7e12d0a97e887ccbd49e2883929e5fdc8e7395819d029302cf12bd306553cd2"
+      }
+    },
+    "obt/main/level_main_05-10_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "2a8a0d2d896cb1890647c5572c610b466cef2cb8aa5a93784c8ed5e8ace28192",
+        "en": "58f9eb1f4a251cf3f2e6e05891b61b676388a2a7b76430215e35a6d2557237e7"
+      }
+    },
+    "obt/main/level_st_05-01": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "reviewed",
+      "reviewedHashes": {
+        "es": "2482a590e1a93a8492017d7d77aba817f8cbe57a7322aab101b75e91079eb3a1",
+        "en": "88659857d375de9f957078b2a7c2e4f78371024f89b44738c3fe4c8758c50747"
+      }
+    },
+    "obt/main/level_main_06-01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "d2d59e56d1bfac752f234c1da53645ee03eddea100052298ed4919ba3d01b0aa",
+        "en": "e3064d01a7502b55f4736949475e23ba77a29198f170c523c75dbafcecaee035"
+      }
+    },
+    "obt/main/level_main_06-01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "6b0c5b697444d2734584a765d848f79f4c81e51ba0d0a1101974bd924822f610",
+        "en": "abb457600828866da49f32dcb8b4d8caf0e6f6ba80e8d4d55e8d02b2d85b6695"
+      }
+    },
+    "obt/main/level_main_06-02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-04_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-05_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "3e13cc941bf2be83a91f6b6bed8c7e28d4dbbced82d514206b867e0c95b3e00c",
+        "en": "bbff907ca47d749039bb10fb3787bb45975e5a1d5f9a81ef634fefcd0428b18f"
+      }
+    },
+    "obt/main/level_main_06-05_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "approved",
+      "reviewedHashes": {
+        "es": "ba68c24efe050c909a604dbe378439290a22b007a4497290c487a38ec4eca614",
+        "en": "ccd8d485ad8f95f697acde64637d5d2c170e2bb1901c506ef35ca9f1898f80d8"
+      }
+    },
+    "obt/main/level_st_06-01": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-07_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-07_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-08_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-09_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-10_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-10_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-11_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-12_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_st_06-02": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-13_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-13_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-14_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_main_06-15_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "obt/main/level_st_06-03": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_01_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_01_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_02_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_02_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_03_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_03_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_04_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_04_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_05_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_05_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_06_beg": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_06_end": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act9d0/level_act9d0_st01": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act10d5/level_act10d5_st01": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act10d5/level_act10d5_st02": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act10d5/level_act10d5_st03": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act10d5/level_act10d5_st04": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act10d5/level_act10d5_st05": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act10d5/level_act10d5_st06": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act10d5/level_act10d5_st07": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act4d0/level_act4d0_st01": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act4d0/level_act4d0_st02": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act4d0/level_act4d0_st03": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act4d0/level_act4d0_st04": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act4d0/level_act4d0_st05": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    },
+    "activities/act4d0/level_act4d0_st06": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "unknown"
+    },
+    "activities/act4d0/level_act4d0_st07": {
+      "translation": "translated",
+      "intent": "publish",
+      "review": "pending"
+    }
+  }
+}

@@ -1,0 +1,357 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 4 (después)
+[Background(screenadapt="coverall", image="bg_lungmen_d", width=1, height=1, fadetime=2)]
+[Delay(time=1)]
+[Character(name="char_144_red_7#8")]
+[delay(time=0.7)]
+[Character]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=0.7)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  (*Jadea, jadea*...! *Jadea, jadea*...)
+[PlaySound(key="$rungeneral", volume=0.9)]
+[name="Crownslayer"]  (¿...Una trampa?! ¿Ese ataque de antes fue solo una distracción?)
+[name="Crownslayer"]  (Si sigue destrozando a mi equipo, toda la unidad quedará inutilizada...)
+[name="Crownslayer"]  (¡Tengo que comunicarme con ellos ahora mismo!
+[name="Crownslayer"]  (Grrr, ¿por qué no puedo mover los dedos? ¿¡Por qué estoy temblando!?)
+[name="Crownslayer"]  (¡Yo... no puedo dejar que me atrape!)
+[Dialog]
+[Character(name="char_144_red_7#8")]
+[Delay(time=1)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  !
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.4, block=true)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Image(image="avg_6_18",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.4, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character]
+[ImageTween(xFrom=1.1, yFrom=1.1, xTo=1, yTo=1,xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="Crownslayer"]  ¡Nggah!
+[Character(name="char_144_red_7#1")]
+[name="???"] (Gruñido grave).
+[Character(name="char_003_kalts_1")]
+[name="???"] Projekt Red, no la mates.
+[Character(name="char_144_red_7#1")]
+[name="???"] ......
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¡*Tose con fuerza* *tose con fuerza*...! ¡Gah!
+[Character(name="char_003_kalts_1")]
+[name="???"] ¿Es ella?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Sí, sin duda. Es su olor.
+[name="Projekt Red"]  *Olfatea, olfatea*
+[name="Projekt Red"]  Puaj. Falsa. No es una loba.
+[name="Projekt Red"]  Pero el olor es real.
+[name="Projekt Red"]  El olor de un lobo de verdad. El primer lobo de verdad.
+[Character(name="char_003_kalts_1")]
+[name="???"] ¿Un lobo de verdad?
+[Character(name="char_1502_crowns",name2="char_144_red_7#1",focus=1)]
+[name="Crownslayer"]  ¡Tú... cachorra inmunda!
+[Character(name="char_1502_crowns",name2="char_144_red_7#1",focus=2)]
+[name="Projekt Red"]  No te muevas.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Character]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Mmf, ¿cómo podría...? Mis músculos ni siquiera responden.
+[name="Crownslayer"]  ¿Puedes... puedes controlarme?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Intentó usar una técnica de los lobos, una mordida que aprendió de ellos.
+[name="Projekt Red"]  Quiere contraatacar. Puedo cortarle la columna y paralizarla.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]   No hace falta.
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Está bien.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  Espera, tú...
+[name="Crownslayer"]  Te conozco... ¡Por fin te encontré...!
+[name="Crownslayer"]  Traidora... ¡Eres una traidora! ¡Encontré a la traidora!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Y tú eres...?
+[name="Kal'tsit"]  ¿Lyudmila, la hija de Ilia?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¡Cállate! ¡No tienes derecho a decir el nombre de mi padre!
+[name="Crownslayer"]  Ursus destruyó todo el laboratorio y acabó con todos los científicos.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Eso es lo que crees?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¿¡Cómo te atreves!?
+[name="Crownslayer"]  ¡Fuiste tú! ¡Eres la asquerosa traidora que, junto con Sergei, entregó a mi padre, que entregó a todos los científicos!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ......
+[name="Kal'tsit"]  Tu cabello tiene el mismo color que el suyo.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ...¿De qué hablas? ¿Por qué...?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  No te muevas.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¡Agh!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Te preguntas por qué no reacciono a tus acusaciones?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¡Porque eres escoria!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  Escoria. ¿Y qué clase de escoria debería ser?
+[name="Kal'tsit"]  ¿Debería ser una cobarde que busca riqueza y lujos...? ¿O debería ser cruel y calculadora, dispuesta a todo para alcanzar sus objetivos?
+[name="Kal'tsit"]  ¿La persona que tienes frente a ti encaja con esa imagen?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¡Nunca pensé... Nunca pensé que fueras una mujer tan fría y sin corazón!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Sergei te hizo una confesión sincera antes de que lo mataras?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ...¿Qué estás...?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Sabías que era el padre de Alex y Misha?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¡Ja... Jajaja...! ¡Alex me ayudó a encontrarlo!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ...Reunion acogió a Alex, mató a su padre y persiguió a su hermana.
+[name="Kal'tsit"]  Ja...
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Projekt Red, deja que se mueva.
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Está bien.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ...¿Qué quieres?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  Darte una oportunidad de matarme.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¿Una oportunidad? ¿Sabes lo que estás diciendo?
+[name="Crownslayer"]  ¿Ya no quieres vivir? ¿Quieres arrepentirte, como Sergei, que quedó en la cima de Chernobog después de entregar a sus colegas?
+[name="Crownslayer"]  ...Oh, te arrepentirás. ¡Te arrepentirás de todo lo que has hecho!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  'Sin arrepentimientos', eso digo siempre...
+[name="Kal'tsit"]  Pero, en realidad, hay una cosa de la que me arrepiento muchísimo y hoy te la contaré.
+[name="Kal'tsit"]  ——Aunque me temo que no tiene nada que ver con tu padre.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Te mataré. ¡Voy a matarte!
+[name="Crownslayer"]  *Sisea* Haah...
+[name="Crownslayer"]  'Traga la amargura de los muertos'...
+[Dialog]
+[Blocker(a=0.4, r=1,g=1, b=1, fadetime=2, block=true)]
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ¿Niebla?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Son Artes.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  No, no es niebla... Es humo.
+[name="Kal'tsit"]  El sistema nervioso estimula un órgano que emite humo en la cavidad bucal. En efecto, son Artes de Originium que dependen de ese órgano infectado.
+[Character]
+[name="Crownslayer"]  Ahí estás, hablando sin parar... No tienes remedio. ¿Tienes tanto miedo que ni siquiera puedes mostrarlo?
+[name="Crownslayer"]  ¿Por qué traicionaste a mi padre? ¿Por qué traicionaste a los científicos?
+[name="Crownslayer"]  ¿¡Por qué!? Dime por qué——
+[name="Crownslayer"]  ¿¡'Directora Kal'tsit'!?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Lyudmila, yo apenas logré salir con vida.
+[Character]
+[name="Crownslayer"]  ¿Esperas que me crea tus mentiras de mierda?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ja. Tu padre te leía 'Truth and Justice', ¿verdad?
+[Character]
+[name="Crownslayer"]  ——!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Darle un libro así a una niña de cinco años... Ilia no tenía sentido común.
+[name="Kal'tsit"]  Pero le encantaba ese libro. Un día de verano pasó frente a la ventana, llevándote a ti y al libro. Los arbustos se veían anaranjados bajo el sol. Te pidió que me saludaras. Hiciste un puchero y giraste la cabeza.
+[Character]
+[name="Crownslayer"]  ¡Basta!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Esa noche me preguntó: ¿y si selláramos el sarcófago y nunca les contáramos a los de Ursus sobre las máquinas que contiene? ¿Podríamos salvar a más personas?
+[name="Kal'tsit"]  ¿Podríamos impedir que los de Ursus usaran esas máquinas en combate?
+[Character]
+[name="Crownslayer"]  ¿Dices todo esto para... para confundirme?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ilia fue uno de los científicos que idearon el plan para sellar el sarcófago. Y sus convicciones marcaron toda su vida.
+[name="Kal'tsit"]  Tienes su espíritu de lucha. Pero él era mucho más que eso...
+[name="Kal'tsit"]  Lyudmila, me llamas traidora, quieres matarme. Podrías hacerlo, pero——
+[name="Kal'tsit"]  Cuando eliges la violencia, estás destinada a encontrarte algún día con algo más fuerte que tú.
+[Character]
+[name="Crownslayer"]  Ja, ja...
+[name="Crownslayer"]  ¿Podrías ser más arrogante? Nadie, ningún hechicero puede atravesar mi niebla. No tienes idea de dónde estoy.
+[name="Crownslayer"]  Vas a morir gritando. Necesito que mueras gritando.
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  ...... (Saca la lengua).
+[Character]
+[name="Crownslayer"]  Por los científicos, por los infectados, tengo que matarte. ¡Títere de Ursus! ¡Basura!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ¿Te parezco una hechicera? Aunque sí soy Infectada, en eso acertaste...
+[name="Kal'tsit"]  Ven, Mon3tr.
+[Character]
+[name="Crownslayer"]  ......?
+[name="Crownslayer"]  ...¿Eh? ¿Qué... qué es eso?
+[name="Crownslayer"]  ¿C- cómo? ¿¡Tu columna!?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Supongo que puedes ver a través de la niebla, ¿no?
+[Character]
+[name="Crownslayer"]  ¿Cómo...?
+[name="Crownslayer"]  ¡Ack...! ¿¡Q- qué eres tú...!?
+[name="Crownslayer"]  ¿¡¡¡Qué es eso!!!?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  No soy una hechicera. Nunca he dependido de las Artes de Originium.
+[name="Kal'tsit"]  Ve, Mon3tr.
+[Character]
+[name="Mon3tr"]  (Siseo alegre).
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  Nnng... ¡Gaaaagh!
+[name="Crownslayer"]  ¿¡Qué es!? ¿¡Qué es esa cosa!?
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Crownslayer"]  ¡Aaaaaah! ¡No me toques! ¡Suéltame! ¡Suéltameeee!
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Crownslayer"]  ¿Por qué no puedo atravesar su caparazón? ¡Aiee! ¡No me toques! ¡Aléjate!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Aniquila...
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¡¡Aaaaaahh!!
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ...el objeto que cae sobre ella.
+[Character]
+[name="Mon3tr"]  (Siseo de descontento).
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Estás demasiado emocionado. El edificio va a derrumbarse. No dejes que la aplaste.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ......
+[name="Crownslayer"]  Mmmg......
+[name="Crownslayer"]  ......No......
+[Character]
+[name="Mon3tr"]  (Zumbido grave).
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  Mátame de una vez.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Qué?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ...¡Está claro que puedes matarme fácilmente! ¡No me digas que eres de las que juegan con sus presas!
+[name="Crownslayer"]  Si no puedo matarte, ¿para qué seguir viviendo?
+[name="Crownslayer"]  ¡Solo recuerda que, aunque muera, te he maldecido para siempre!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ...¿De verdad estás preparada para morir?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ......
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿Quieres morir?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ......*Jadea*......
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  Si soy la traidora que buscas, ¿te sentirás mejor después de matarme?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ...¡Deja... de hablar! ¡Te mataré! ¡Lo haré!
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  Ilia fue mi alumno y mi amigo.
+[name="Kal'tsit"]  Tu padre fue uno de mis mejores investigadores. Su dedicación y generosidad podrían haber adelantado el progreso de Ursus al menos cinco años.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ¡No quiero seguir escuchando! ¿¡Por qué insistes en contarme estas cosas!?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  Sí quieres escucharlas. Porque siempre has dudado de ti misma.
+[name="Kal'tsit"]  Nunca dejaste que Sergei se explicara. Así que lo haré por él.
+[name="Kal'tsit"]  ——Yo no traiciono a la gente. Ni siquiera a Sergei.
+[name="Kal'tsit"]  Era indeciso, pero no codicioso.
+[name="Kal'tsit"]  Las autoridades de Ursus tenían a su hijo y a su hija recién nacidos. Reveló dónde estaba tu padre para salvarles la vida.
+[name="Kal'tsit"]  Y ahora Alex y Misha están muertos. Al final no pudo salvar a nadie.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  Si... Si hubiera ido a salvar a Misha, tal vez ella y Skullshatterer... seguirían vivos.
+[name="Crownslayer"]  ¡N- no! ¡Imposible! ¡Mira lo poderosa que eres! ¿¡Por qué no salvaste a mi padre!?
+[Character]
+[name="Mon3tr"]  (Gruñido amenazante).
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ......
+[name="Kal'tsit"]  Porque no podía.
+[name="Kal'tsit"]  No habría podido convencer a tu padre de abandonar el instituto.
+[name="Kal'tsit"]  Lyudmila, te envié a Siracusa antes de irme de Chernobog. Y aun así regresaste.
+[name="Kal'tsit"]  Ah, te pareces tanto a tu padre. A veces la fuerza de voluntad supera al tiempo mismo.
+[name="Kal'tsit"]  Ibas a volver a Chernobog, igual que ibas a encontrarte conmigo aquí.
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ......
+[name="Crownslayer"]  ¿Entonces nada de esto tiene sentido? Todo lo que hizo mi padre, todo lo que hice yo... ¿fue en vano?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  No. Los investigadores murieron para proteger nuestro secreto.
+[name="Kal'tsit"]  Hasta el día de hoy, Ursus no puede analizar el contenido del sarcófago. Se rindieron y sellaron la instalación.
+[name="Kal'tsit"]  Ahora solo queda un poco de energía aprovechable, que alimenta el núcleo de Chernobog.
+[name="Kal'tsit"]  Si traicioné a alguien, fue al Imperio de Ursus.
+[name="Kal'tsit"]  Los esfuerzos de tu padre significaron algo. Aunque Ursus lo haya encubierto todo hace mucho, tú puedes recordarlo.
+[name="Kal'tsit"]  Yo lo recordaré.
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  (Bosteza).
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ...¿Pero todo lo que hiciste tú? ¿Para qué fue?
+[name="Kal'tsit"]  Ursus purgó todo el instituto y acabó con cualquier rastro de compasión que quedara en sus científicos. El verdadero traidor fue el propio Imperio.
+[name="Kal'tsit"]  Mírate. Mataste a Sergei, mataste a un hombre que no pudo proteger a sus propios hijos.
+[name="Kal'tsit"]  Ahora estás en Lungmen. Si tú y tus amigos Infectados realmente logran tomar la ciudad, ¿qué harán con los no infectados?
+[name="Kal'tsit"]  ¿Masacrarlos a todos? ¿Esclavizarlos? ¿Desterrarlos a las tierras salvajes y dejarlos morir a la intemperie?
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=2)]
+[name="Crownslayer"]  ......Yo......
+[Character(name="char_003_kalts_1",name2="char_1502_crowns",focus=1)]
+[name="Kal'tsit"]  ¿O herirlos a todos con Originium, convertirlos en Infectados y hacerles sufrir lo mismo que ustedes?
+[name="Kal'tsit"]  ...¿O convivirán con ellos en paz?
+[name="Kal'tsit"]  ¿Podrías hacer eso, Lyudmila? ¿Podría hacerlo Reunion tal como es ahora? ¿Así quieres construir tu nación de Infectados? ¿O así quieres luchar contra Ursus?
+[name="Kal'tsit"]  Si es lo segundo, ¿por qué venir a Lungmen? Si buscas aterrorizar a tus enemigos, ¿qué puedes hacer para ser más aterradora que Ursus?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  (Kal'tsit, está confundida. Tiene miedo. Quiere huir.)
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ......
+[name="Kal'tsit"]  Mon3tr, vuelve.
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  ¿Está bien así?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Puede oírme.
+[name="Kal'tsit"]  'Crownslayer', han usado y abusado de tu odio y del de tu movimiento. Han jugado con ustedes.
+[name="Kal'tsit"]  Piensa en tu padre. Recuerda lo que Ilia te enseñó.
+[name="Kal'tsit"]  Piensa: ¿de quién quieres vengarte?
+[name="Kal'tsit"]  Quien te guía por este camino de terror y asesinatos... Tu líder no está cuerda. Tu líder no tiene corazón.
+[name="Kal'tsit"]  Una líder fiel a sus ideales no dejaría que otros murieran por ellos, mucho menos que cometieran asesinatos en su nombre.
+[name="Kal'tsit"]  Corre. Vete de aquí. Toma otro camino.
+[name="Kal'tsit"]  Toma un camino que de verdad pueda cambiar este mundo... Si eso es lo que quieres.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Su olor desapareció.
+[name="Projekt Red"]  ¿Siempre quisiste verla? ¿Por qué no matarla?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ¿Deberíamos matar a una hiena sin hogar, aunque ese hogar no sea real?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Es una pregunta difícil. No sé.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Projekt Red, ¿crees que matarme la haría feliz?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  No. Está sufriendo.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  No somos la ley. No podemos juzgar a las personas. Tenemos el poder de matar a otros, pero no el de afirmar que hacerlo está bien.
+[name="Kal'tsit"]  Si disfrutara del acto de matar, la habría matado aquí mismo. Sin dudarlo.
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Lo sé. No es feliz. Su respiración es irregular.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Ahora se ha convertido en un virus. Una cepa única que propaga la 'inquietud' entre los fanáticos Infectados de Chernobog.
+[name="Kal'tsit"]  ...¿Cuántos años vive una persona? ¿Y cuántos caminos puede tomar? Pasamos más tiempo a ciegas que viendo la verdad.
+[name="Kal'tsit"]  Pero ver la verdad y tomar una decisión son dos cosas distintas.
+[name="Kal'tsit"]  Cuando despierte de este sueño de venganza colectiva, abandonará Reunion. Pero aun así, la sangre de Sergei y de los habitantes de Chernobog siempre manchará sus manos.
+[name="Kal'tsit"]  Projekt Red... Cuando tomas una decisión, no hay vuelta atrás.
+[Character(name="char_144_red_7#6")]
+[name="Projekt Red"]  Entiendo. Haré lo mejor que pueda. Solo mataré lobos.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Buena chica.
+[name="Kal'tsit"]  ¿Recuerdas ese olor?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Lo recuerdo.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ¿Cómo es?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  ...No está mal.
+[name="Projekt Red"]  Es un olor a sangre, pero no como lo que acabas de decir, lo del corazón y eso.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Qué tontería. Talulah es una Draco, ¿cómo podría ser una loba?
+[Character(name="char_144_red_7#1")]
+[name="Projekt Red"]  Hmm.
+[name="Projekt Red"]  ¿Hora de irnos?
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Sí, vámonos.
+[name="Kal'tsit"]  ...La temperatura está bajando. Nos queda poco tiempo. Hay que trabajar más rápido.
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

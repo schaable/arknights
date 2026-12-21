@@ -1,0 +1,227 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 4 (antes)
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1, fadetime=2)]
+[Delay(time=0.6)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  En marcha.
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=2)]
+[name="Operador de la L. G. D."]  Pero no conocemos bien la distribución de esta zona. Me preocupa... ¿y si los Infectados se resisten a nuestras operaciones?
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Tranquilos. Conozco la zona. Solo sigan mis órdenes.
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=2)]
+[name="Operador de la L. G. D."]  ¡Sí, señora!
+[name="Operador de la L. G. D."]  Señora, malas noticias: según los informes de inteligencia, Reunion vuelve a moverse con cierto grado de organización. Parece que encontraron a otro comandante.
+[name="Operador de la L. G. D."]  Y... y volvieron a cifrar sus canales de comunicación. ¡Ya no podemos interceptarlos!
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿Se habrán unido a las unidades de los barrios bajos?
+[name="Ch'en"]  Imposible. Rhodes Island ya debería haberse encargado de la situación ahí. No corremos el riesgo de quedar rodeados.
+[name="Ch'en"]  Qué raro...
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Ah Ch'en, estoy lista para——
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿Una transmisión?
+[name="Ch'en"]  'Señorita', ¿te importaría dejarme sola?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿Cómo haces para estar ocupada cada vez que tengo algo para ti?
+[name="Swire"]  ¿Tu espía volvió a dar señales de vida?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Dije que me dejes sola. Y tráeme unas bolitas de aleta cuando salgas.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Ya no soy una niña, ¿sabes?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  ...Habla Ch'en.
+[Character]
+[name="???"]  Otro grupo de Reunion subió desde los niveles inferiores de los barrios bajos.
+[name="???"]  Son Infectados que se hacen llamar Yeti Squad. Parece que pueden derrumbar edificios y destruir infraestructura.
+[name="???"]  Ten cuidado.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ...Entendido.
+[name="Ch'en"]  Only-1, las fuerzas especiales de Lungmen están operando en los barrios bajos. Por ahora no podemos detenerlas. Ten cuidado.
+[Character]
+[name="???"]  Recibido.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ...Only-1, ¿por qué dejaste de comunicarte?
+[Character]
+[name="???"]  Tenía algunas cosas en qué pensar.
+[name="???"]  Ahora lo tengo claro. Dejo Lungmen en tus manos.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ¿Qué? No entiendo.
+[Character]
+[name="???"]  ¿Yo, ahora? Ya no pertenezco aquí.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  ¡Only-1!
+[Character]
+[name="???"]  Me llevaré a algunos Infectados de Lungmen. La L. G. D. no puede protegerlos. A la ciudad no le importan.
+[name="???"]  En otras palabras, esta ciudad no es en absoluto lo que crees.
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡Nine! ¡Tienes órdenes que cumplir!
+[Character]
+[name="Nine"]  Hace más de tres años que no formo parte de la L. G. D.
+[name="Nine"]  Y, en realidad, era yo quien te daba órdenes a ti.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  ¡Nine...!
+[Character]
+[name="Nine"]  ¿Esas fuerzas especiales de las que hablas? Creo que las he visto por aquí.
+[name="Nine"]  Tenía una opinión demasiado buena de esta ciudad. Adiós, Ch'en.
+[name="Nine"]  Ah, cierto. No vayas a husmear en las alcantarillas.
+[playsound(key="$transmission", volume=0.4)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ......
+[name="Ch'en"]  ¿Grité demasiado?
+[Character]
+[name="Swire"]  Gritaste bastante. Creo que te oyó toda la manzana.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Y aun así no grito tanto como tú.
+[Character]
+[name="Swire"]  Oye, Ah Ch'en, ven aquí.
+[Character(name="char_010_chen_1#1")]
+[PlaySound(key="$d_gen_walk_n")]
+[name="Ch'en"]  ......
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Siéntate.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Vaya, la señorita Swire en cuclillas en una esquina sucia. ¿No tienes miedo de ensuciarte la ropa?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¡Por supuesto que no! ¿Qué te hace pensar que me preocuparía por algo así?
+[name="Swire"]  Estaba por volver a llamar a esa rata apestosa de las alcantarillas.
+[name="Swire"]  Puede que no venga mucho por aquí, pero estoy bastante segura de que esas fuerzas especiales no traman nada bueno.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿Has conocido a Lin? ¿Al de los barrios bajos?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Sí. Es un anciano amable. Más que mi abuelo, al menos.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Lo llaman el 'Rat King'.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  No todos los que mueven los hilos son así. Pero él sí es una buena persona.
+[name="Swire"]  Nunca pensé que Yühsia acabaría así. Era una niña tan tímida y asustadiza, de las que siempre se escondían detrás de ti.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  No creo que haya cambiado. Solo... asumió responsabilidades. Tal vez más de las que podía manejar.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  No serviría de nada decírselo. Estamos entre la espada y la pared.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  No puedo decir que entienda lo que pasa entre ella y su padre, pero sé que no es tan despiadada.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Por eso voy a llamarla.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ......
+[name="Ch'en"]  Ese informe que acabo de recibir podría servirnos.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿A qué te refieres?
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Un grupo de Reunion con poderes especiales entró en los barrios bajos, y puede dirigir a otras unidades de Reunion.
+[name="Ch'en"]  Y solo yo lo sé. Bueno, ahora lo sabemos las dos, supongo.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿Qué estás pensando?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Llevaremos a los de los impermeables hacia ellos.
+[name="Ch'en"]  Además del grupo que se quedó para ayudar a la L. G. D. a acabar con los nuevos Infectados, hay bastantes de esas fuerzas especiales aquí con nosotros, en los barrios bajos.
+[name="Ch'en"]  Y la situación es esta: no sabemos cómo están distribuidos, no podemos protegernos de ellos y no tenemos idea de qué podrían hacer.
+[name="Ch'en"]  Pero con la ayuda de Lin Yühsia, podemos llevarlos hasta ese equipo de Reunion.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿Obligarlos a salir? ¿Dejarlos a la vista de toda la L. G. D.?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  De la L. G. D., sí, pero también de Rhodes Island.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿Confías tanto en ellos?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Persiguen sus objetivos con más empeño que cualquier otro grupo que haya visto. Incluso están más comprometidos que la L. G. D.
+[name="Ch'en"]  ¿Y en quién más vamos a confiar?
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Tienes agallas, eso te lo reconozco.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Los habitantes comunes de Lungmen no conocen a Lin, no conocen a tu abuelo, ni siquiera conocen de verdad a Wei Yenwu, mucho menos a las cámaras de comercio o a quienes estén detrás de todo.
+[name="Ch'en"]  Solo confían en la L. G. D. Ninguno de ellos se atrevería a disolverla y dejarnos con la policía de siempre.
+[name="Ch'en"]  Luego sumas a los de afuera... Y no habrá manera de que quieran tomar el control.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Pero te van a despedir.
+[Character(name="char_308_swire_1#3",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Qué gran cosa.
+[Character(name="char_308_swire_1#2",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¡Entonces terminemos este último trabajo! La próxima vez, su ruta de patrulla irá directo a los barrios bajos.
+[Character(name="char_308_swire_1#2",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿Puedes conseguir que Lin colabore?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Mientras cuidemos este lugar, Lin trabajará con nosotros.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Una cosa más...
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿De qué se trata?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿Sabías que tenemos tres invitados?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  ......
+[name="Lin Yühsia"]  ¿Qué pasa?
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Swire"]  Escucha, rata apestosa, tengo noticias. Hay una unidad de Reunion que no podemos contener. Necesitamos la ayuda de tu equipo.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  Imposible. ¿Qué te traes entre manos?
+[Character]
+[name="Swire"]  ¿Alguna vez te he mentido?
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  Dijiste que iríamos a la misma secundaria y luego te fuiste a Victoria.
+[Character]
+[name="Swire"]  ......
+[name="Swire"]  Lo siento. Lo siento muchísimo, de verdad.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  Olvídalo. No me importa.
+[Character]
+[name="Swire"]  Yühsia, tu padre ha hecho mucho por Lungmen. No queremos perder este lugar, y la gente de aquí tampoco puede perdernos a nosotros.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  Mentirosa. ¿Vas a venir aquí?
+[name="Lin Yühsia"]  ¿Vendrás a los barrios bajos?
+[Character]
+[name="Swire"]  ......Ch'en vendrá.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  De verdad eres pésima mintiendo. ¿Qué tengo yo que ver con ella?
+[Character]
+[name="Swire"]  Por la razón que fuera, tu padre no pudo resolver el conflicto entre los Infectados y la gente normal, pero Ch'en puede hacerlo.
+[name="Swire"]  Ch'en y tu padre reconstruirán los barrios bajos juntos.
+[name="Swire"]  Están trabajando para convertirlos en un lugar donde pueda vivir toda clase de personas, hasta el punto de que ya ni podamos llamarlos barrios bajos.
+[name="Swire"]  Piénsalo... Aunque la mayoría de los habitantes de Lungmen no vive aquí, han venido mucho en los últimos años, ¿no?
+[name="Swire"]  Pronto ya no necesitaremos barrios bajos.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  ¿Qué? 
+[Character]
+[name="Swire"]  No hemos podido resolver la crisis de los Infectados, pero sé... que podemos mejorar este lugar.
+[name="Swire"]  Serán los distritos céntricos 22 al 29 de Lungmen. Ya no serán 'barrios bajos'.
+[name="Swire"]  Esta ciudad se construyó gracias a muchísimas personas de todo tipo que se unieron para hacer de ella lo que es hoy.
+[name="Swire"]  Lungmen no puede permitirse perder a nadie.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  (Bosteza). Qué aburrido. Te has vuelto tan aburrida como Ch'en.
+[Character]
+[name="Swire"]  Yühsia...
+[name="Swire"]  Mira, no estoy tratando de hacer una telenovela.
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  ¿Dónde está esa unidad de Reunion?
+[Character]
+[name="Swire"]  ¿Ah, sí? 
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  No volveré a preguntar.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Ch'en"]  Amiya, ¿ya entraron en los barrios bajos?
+[name="Ch'en"]  Tenemos un problema aquí. Déjame ponerte al tanto.
+[Delay(time=0.6)]
+[Dialog(fadetime=2)]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,378 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Background]
+[Delay(time=1)]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Todavía intentas seguir adelante?
+[name="W"]  Sin tratamiento, seguro te vas a infectar.
+[Character]
+[name="Niño obstinado"]  ¿Por qué le creería a un demonio?
+[Character(name="avg_npc_046#2")]
+[name="W"]  Un demonio, ¿eh?
+[name="W"]  Estoy rodeada de tantos demonios todo el tiempo que a veces olvido que existe esa palabra.
+[Character]
+[name="Niño obstinado"]  ¡Ah, deja de seguirnos!
+[Character(name="avg_npc_046#2")]
+[name="W"]  He mantenido mi distancia.
+[Character]
+[name="Niño obstinado"]  ¡Y deja de hacerte la buena! ¡Si vas a matarnos, hazlo de una vez!
+[name="Niño frágil"]  Ru-Rublev, de verdad no deberías provocarla...
+[name="Niño obstinado"]  Bueno. Entonces nos vamos.
+[name="Niño obstinado"]  No le hagas caso.
+[name="Niño frágil"]  ¡P-perdón!
+[name="Niño obstinado"]  ¡No me importa infectarme! ¡No necesitamos la ayuda de un demonio!
+[name="Niño frágil"]  ...Eh.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Ajá...
+[name="W"]  Hay un hospital abandonado por aquí. El Hospital Distrital de Chernobog.
+[name="W"]  ¿Quieren saber dónde está?
+[Character]
+[name="Niño obstinado"]  ......
+[name="Niño frágil"]  ¿Rublev...?
+[name="Niño obstinado"]  No la escuches. Intenta engañarnos.
+[name="Niño obstinado"]  Dejémosla atrás... rápido.
+[name="Niño obstinado"]  ¿Ves ese callejón? ¡Doblas en esa esquina y creo que podemos llegar en menos de un minuto!
+[name="Niño frágil"]  De acuerdo.
+[name="Niño obstinado"]  ——¡Corre!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_9",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  Son rápidos.
+[Character]
+[name="Niño obstinado"]  ¡¿C-Cómo nos alcanzó tan rápido?! ¡Agh!
+[name="Niño frágil"]  ¡Rublev... tu pierna! La-la sangre se está poniendo negra...
+[name="Niño obstinado"]  ¡Ugh, podría haberla dejado atrás si no hubiera tenido que salvarte!
+[name="Niño frágil"]  Perdón...
+[name="Niño obstinado"]  ¡Da igual! Solo cállate.
+[name="Niño obstinado"]  No dejes que nos encuentre.
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[name="W"]  Sigan por esa calle, doblen a la izquierda y llegarán a una plaza en ruinas.
+[name="W"]  Del lado oeste, ese edificio blanco grande, ese es el hospital.
+[name="W"]  El hospital abandonado.
+[Character]
+[name="Niño frágil"]  ...Creo... que sabe que estamos aquí...
+[name="Niño obstinado"]  Porque no me haces caso——bueno.
+[name="Niño obstinado"]  Oye, demonio.
+[name="Niño obstinado"]  ¿Por qué nos dijiste eso?
+[Character(name="avg_npc_046#2")]
+[name="W"]  Porque quise.
+[name="W"]  ¿De dónde se conocen ustedes dos?
+[Character]
+[name="Niño frágil"]  ......
+[name="Niño obstinado"]  Lo encontré cuando salí a buscar comida.
+[name="Niño frágil"]  Rublev me salvó...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Y por eso haces lo que él dice?
+[Character]
+[name="Niño frágil"]  ......
+[Character(name="avg_npc_046#2")]
+[name="W"]  A mí me da igual. Como quieran. Pero ahora te toca ayudar a tu salvador.
+[Character]
+[name="Niño obstinado"]  ¿Qué vas a obligarlo a hacer?
+[name="Niño frágil"]  Rublev...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Nada. Ya se los dije, hay un hospital justo allá.
+[name="W"]  Digo, los de Reunion no son tontos, así que no desperdiciarían suministros médicos en perfecto estado... Si quieres salvar a tu amiguito Rublev, vas a tener que robar.
+[name="W"]  Allá hay un montón de matones Infectados. Matones que asesinaron a sus familias y amigos.
+[name="W"]  Y ese es el único lugar donde tendrán medicamentos que puedan impedir que aparezca la Oripatía.
+[name="W"]  Así que ve a robar, asaltar, saquear, lo que sea.
+[name="W"]  Solo no esperes que nadie te ayude.
+[Character]
+[name="Niño obstinado"]  ¡No! ¡No la escuches!
+[name="Niño frágil"]  P-Pero...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿No?
+[name="W"]  Él sabe tu nombre, Rublev. ¿Tú sabes el suyo?
+[Character]
+[name="Niño obstinado"]  ¡¿Eso qué tiene que ver?!
+[name="Niño obstinado"]  ¡No vayas! ¡No puedes hacerlo! ¡Son demasiados——!
+[name="Niño frágil"]  Yo——
+[name="Niño frágil"]  Yo... quiero intentarlo...
+[name="Niño frágil"]  Rublev no fue el único que resultó herido en la Catástrofe...
+[name="Niño frágil"]  Hay tanto dolor... Yo...
+[name="Niño obstinado"]  ¡¿Por qué no me haces caso?!
+[name="Niño frágil"]  Yo...
+[Character(name="avg_npc_046#2")]
+[name="W"]  No tiene por qué obedecerte.
+[name="W"]  Está bien que quieras salvar a esas personas.
+[name="W"]  Solo recuerda dónde está el hospital. Guardan los suministros en un depósito subterráneo. 
+[name="W"]  Podrías entrar por los conductos de ventilación del estacionamiento o por las alcantarillas, siempre que no haya demasiados residuos tóxicos ahí abajo.
+[name="W"]  Aunque podrías morir allí.
+[Character]
+[name="Niño frágil"]  ......
+[name="Niño obstinado"]  ¡Vamos, te tiemblan las piernas! ¡No puedes hacerlo! ¡Fuimos unos tontos por escuchar a un demonio desde el principio!
+[name="Niño obstinado"]  ¡Vámonos de aquí!
+[name="Niño frágil"]  Yo...
+[Dialog]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[name="Niño frágil"]  Aah——
+[name="Niño obstinado"]  ¿Q-Qué fue eso?
+[Character(name="avg_npc_046#2")]
+[name="W"]  Pasaron algunas cosas en Lungmen... y aquí también acabaron con algunas cosas.
+[name="W"]  ¿Por qué no iba a interesarles un hospital de campaña en perfecto estado aquí en Chernobog?
+[name="W"]  ¿Por qué crees... que un demonio como yo conoce tan bien ese hospital?
+[Character]
+[name="Niño obstinado"]  Porque tú——Eh, ah——
+[name="Niño frágil"]  Yo... yo...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Eso debe doler muchísimo. Empiezo a pensar que a estas alturas ya no tiene remedio.
+[name="W"]  Si no actúas pronto..
+[name="W"]  Podrías morir aquí mismo.
+[Character]
+[name="Niño frágil"]  Ah...
+[name="Niño obstinado"]  Tú, ugh, ¿qué haces? ¡Aléjate de mí!
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Ir?
+[name="W"]  ¿O no ir?
+[name="W"]  Ah... ¿pero y si ya es demasiado tarde, aunque vayas? Hay un motín, quizá sea demasiado difícil colarse y tomar los suministros——
+[Character]
+[name="Niño frágil"]  V-Voy a ir.
+[Character(name="avg_npc_046#2")]
+[name="W"]  ——Sí... estás muerto.
+[Character]
+[name="Niño obstinado"]  ¿Por qué sigues escuchándola? ¡Yo soy quien te salvó!
+[name="Niño frágil"]  Pero yo... quiero intentarlo...
+[name="Niño obstinado"]  ¡No hay forma de que puedas! ¡¡Iremos a una farmacia, buscaremos comida, con eso bastará!!
+[name="Niño frágil"]  ——
+[name="Niño frágil"]  ¡Perdón!
+[name="Niño obstinado"]  Oye... ¡espera!
+[Character(name="avg_npc_046#2")]
+[name="W"]  Si supieras su nombre, quizá podrías llamarlo para que se detuviera. Qué triste.
+[Character]
+[name="Niño obstinado"]  Tú... ¡lo engañaste! ¡Maldito demonio!
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Engañarlo?
+[name="W"]  No he dicho ni una sola mentira.
+[name="W"]  Pero, oye, tú decides si me crees o no.
+[name="W"]  Y también decides si le crees a él.
+[Character]
+[name="Niño obstinado"]  ...Yo, voy a buscarlo, nnggh...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Por qué?
+[Character]
+[name="Niño obstinado"]  É-Él no puede hacer nada sin mí...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Tienes miedo de que huya.
+[name="W"]  Estás pensando... ¿por qué te dejó solo conmigo? ¿Con un demonio?
+[Character]
+[name="Niño obstinado"]  ¡No es cierto!
+[name="Niño obstinado"]  ¡Suka! ¡Un monstruo como tú——!
+[Character(name="avg_npc_046#2")]
+[name="W"]  Cállate.
+[name="W"]  Espéralo aquí. No te muevas.
+[name="W"]  O te mato.
+[Character]
+[name="Niño obstinado"]  Nnng——
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Quién crees que soy?
+[name="W"]  Soy una asesina.
+[name="W"]  Soy la asesina que destruyó esta ciudad e hirió a sus padres y amigos.
+[name="W"]  Ah... jaja. Así es.
+[name="W"]  Olvidé que tenías esa espada. Mira, tiene un amuleto Sarkaz en la empuñadura y sigue manchada de sangre.
+[name="W"]  ¿De quién crees que es esa sangre?
+[Character]
+[name="Niño obstinado"]  *Sollozo*... Yo, yo no sé... tú lo hiciste...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Llora si quieres. Los niños pueden llorar.
+[name="W"]  Todo depende de ti... vivir o morir.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[name="Niño obstinado"]  No puede hacerlo...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Estás seguro?
+[Character]
+[name="Niño obstinado"]  Si no lo hubiera sacado de esas ruinas, ya estaría muerto...
+[name="Niño obstinado"]  Me necesita.
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[name="W"]  No... nadie necesita a nadie.
+[name="W"]  Nadie.
+[Character]
+[name="Niño obstinado"]  ......
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  Esta ciudad en ruinas volvió a quedarse en silencio.
+[name="W"]  Hay mucha menos resistencia después de esa matanza. Eso es bueno. Menos esfuerzo. Menos muertes.
+[name="W"]  Pero el hospital también está en silencio. No veo movimiento por allá.
+[Character]
+[name="Niño obstinado"]  ......
+[name="Niño obstinado"]  Él... no...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Eh?
+[Character]
+[name="Niño obstinado"]  Quizá... en realidad no fue...
+[name="Niño obstinado"]  Ha pasado... Nng... tanto tiempo...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Huyó.
+[Character]
+[name="Niño obstinado"]  ......
+[Character(name="avg_npc_046#2")]
+[name="W"]  Pero tú lo salvaste. ¿No querría salvarte también? 
+[Character]
+[name="Niño obstinado"]  ...Yo...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿O quizá tú tienes la fuerza para salvarlo, pero él no podría salvarte a ti?
+[Character]
+[name="Niño obstinado"]  Él... ¡No hace nada bien!
+[name="Niño obstinado"]  ¡Como cuando fuimos a buscar comida! ¡Ni siquiera se dio cuenta de que había alguien más en la tienda!
+[name="Niño obstinado"]  ¡Es su culpa que mi pierna——!
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[Character]
+[name="Niño obstinado"]  ......
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Adónde vas?
+[Character]
+[name="Niño obstinado"]  Yo... me voy a casa solo...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Ya te lo dije: si te vas, mueres.
+[Character]
+[name="Niño obstinado"]  ¡Pero él ya huyó!
+[Character(name="avg_npc_046#2")]
+[name="W"]  Ja.
+[name="W"]  Lo veo en tus ojos. Lo odias.
+[Character]
+[name="Niño obstinado"]  ¡N-No lo odio!
+[name="Niño obstinado"]  Pero si... si de verdad fue... ya pasó tanto tiempo... debe de estar...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ——Cállate.
+[name="W"]  No sabrás nada hasta que vuelva.
+[name="W"]  Puedes quedarte aquí pensando que volverá, o que no.
+[name="W"]  Pero si piensas que no volverá, si dudas de él, si lo odias, eso es cosa tuya.
+[name="W"]  Pero enseguida pensaste que falló y huyó. ¿Por qué?
+[name="W"]  ¿Porque lo salvaste? ¿Porque tú eres el fuerte?
+[Character]
+[name="Niño obstinado"]  ...*sollozo*.
+[name="Niño obstinado"]  Buaaaa——
+[Character(name="avg_npc_046#2")]
+[name="W"]  Todavía tienes fuerzas para llorar.
+[name="W"]  Cálmate. En un momento te dolerá tanto que ni siquiera podrás llorar.
+[name="W"]  Eres pequeño, no eres Sarkaz. Así que, si ya no aguantas, puedes decírmelo.
+[name="W"]  Yo pondré fin a tu sufrimiento.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[Character]
+[name="Niño obstinado"]  Bua... aahhh... buaa...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Estás perdiendo el conocimiento.
+[name="W"]  Bueno... supongo que no llegará a tiempo.
+[Character]
+[name="Niño obstinado"]  No... todavía puedo...
+[name="Niño obstinado"]  Lo... esperaré...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[name="W"]  Vuelves a confiar en él. Es porque tienes miedo de morir.
+[name="W"]  Los niños saben juzgar a la gente. De mí no vas a sacar ese tipo de cosas.
+[Character]
+[name="Niño obstinado"]  ....Hnng...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Pero sin duda está tardando demasiado.
+[name="W"]  Quizá te queden diez minutos.
+[name="W"]  No te preocupes. Si llega el momento, no dejaré que un niño muera sufriendo.
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[name="Niño obstinado"]  ......
+[Character(name="avg_npc_046#2")]
+[name="W"]  ...ya ni siquiera puedes sollozar, ¿eh?
+[name="W"]  ¿Qué estás pensando?
+[name="W"]  ¿Me odias a mí? ¿O a él?
+[name="W"]  ¿O quizá te odias a ti mismo por meterte donde no te llamaban, salvar a ese niño y terminar herido?
+[Character]
+[name="Niño obstinado"]  ...Yo no...
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Estás seguro?
+[name="W"]  Así que todavía puedes hablar. Supongo que te juzgué mal.
+[Character]
+[name="Niño obstinado"]  ......
+[Character(name="avg_npc_046#2")]
+[name="W"]  Mira, Rublev.
+[name="W"]  ¿Qué crees que determina lo que va a hacer una persona?
+[name="W"]  ¿Es algo con lo que nace o algo que aprende? ¿Dónde nace, cómo nace? ¿Qué cargas lleva encima?
+[name="W"]  No, nada de eso importa.
+[name="W"]  Es la suma de todo lo que influye en su vida, de todos esos pensamientos y creencias que van cambiando.
+[name="W"]  Y de la fuerza con que se aferra a esas creencias.
+[name="W"]  Salvaste a ese niño, pero en realidad no confiabas del todo en él. Lo veías como alguien inferior porque te creías su salvador.
+[name="W"]  ¿Pero él? Él es sencillo. Lo salvaste, quiere salvarte.
+[name="W"]  En estas cosas, es más fuerte que tú.
+[name="W"]  Quédate con la espada. Es una espada Sarkaz, así que puedo representar a su dueño y dártela.
+[name="W"]  Agítala por ahí, aprende a usarla, véndela por dinero. Lo que sea. Es tuya.
+[name="W"]  Ese es el trato.
+[Character]
+[name="Niño obstinado"]  ¿De qué... estás hablando...?
+[name="Niño frágil"]  ¡R-Rublev! ¡¿Estás bien?!
+[name="Niño frágil"]  ¡Mira!
+[name="Niño frágil"]  ¡Lo logré! ¡Robé una caja entera de suministros médicos! ¡Analgésicos! ¡Vendas!
+[name="Niño frágil"]  Rublev...
+[name="Niño obstinado"]  Baja... la voz. Todavía no estoy muerto...
+[name="Niño frágil"]  B-Bueno. ¡Déjame vendarte la herida...!
+[name="Niño frágil"]  ¿Cómo se usa la venda...? ¿Es-esta es la medicina para la Oripatía? V-Voy a abrirla...
+[name="Niño obstinado"]  ¿Tus padres... no son médicos?
+[name="Niño frágil"]  Ah... nunca me enseñaron nada. Pero lo intentaré...
+[name="Niño obstinado"]  ...¿Te lastimaron?
+[name="Niño frágil"]  Estoy bien. Solo es un rasguño... Alguien me golpeó con un pedazo de metal...
+[name="Niño obstinado"]  ¡Idiota...!
+[name="Niño frágil"]  ...Jeje...
+[name="Niño obstinado"]  ¿Dónde está... la Sarkaz?
+[name="Niño frágil"]  Ah... No la vi cuando volví... ¿Se quedó contigo?
+[name="Niño obstinado"]  ......
+[name="Niño frágil"]  ¿Rublev?
+[name="Niño obstinado"]  ......
+[name="Niño obstinado"]  ...Oye, eh... ¿Cómo... te llamas?
+[name="Niño frágil"]  ¿Ah? Eh... Andrey.
+[name="Niño obstinado"]  ¿Tu nombre completo...?
+[name="Niño frágil"]  Andrey Fyodorovich Ostrovsky... je.
+[name="Niño obstinado"]  ¿De qué te ríes?
+[name="Niño frágil"]  Por fin preguntaste, Rublev.
+[name="Niño obstinado"]  ...Perdón.
+[name="Niño frágil"]  N-No, no tienes que disculparte...
+[name="Niño frágil"]  Bien. ¿Cómo te sientes?
+[name="Niño obstinado"]  ¿Mejor...?
+[name="Niño frágil"]  ¡Qué bueno!
+[name="Niño frágil"]  Volvamos a casa. Te ayudaré a levantarte.
+[name="Niño frágil"]  ¡Los adultos se van a alegrar mucho con esta caja!
+[stopmusic(fadetime=3)]
+[Character]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background]
+Sonreí al ver a esos niños.
+Si iban a sobrevivir, tenían que matar esa semilla de duda.
+Solo sufres si sobrevives.
+Como una polilla hacia la llama, un gusano en un agujero.
+Tienes que perseguir algo, aunque tenga un precio.
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Dialog]
+[Delay(time=1)]
+[Character(name="avg_npc_046#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="W"]  ¿No es así...
+[name="W"]  ...Talulah?
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[Image]

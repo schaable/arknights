@@ -1,0 +1,2537 @@
+{
+  "v": 1,
+  "audited": "2026-12-07",
+  "comparedRevision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+  "files": [
+    {
+      "key": "activities/act13mini/level/act13mini_sub1-1_a",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+      "sha256": "2ae48ff9d2ca63416784f4756f240387cac52402c48d653b38c13323eff03cd2",
+      "bytes": 336,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level/act13mini_sub1-1_b",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+      "sha256": "77e1fde42b34ebc6594b032a5138845863c540acbb7fbdd91af8934ea7fbf542",
+      "bytes": 215,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st01",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level_act13mini_st01.txt",
+      "sha256": "5d962d8b068cfb8f77e6fa719d1532f7ef3b3ae281a99ca86c6a9d3e88c84830",
+      "bytes": 50216,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st01"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st02",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level_act13mini_st02.txt",
+      "sha256": "9646775920d843933020da982288e79fb757c27be9ea74dd8476f35170204d17",
+      "bytes": 47780,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st02"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level_act13mini_st02.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level_act13mini_st02.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st03",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level_act13mini_st03.txt",
+      "sha256": "2378acc1ee4acfec65742cd06f913cc106f30d340dda7b129687a8042739ffde",
+      "bytes": 63709,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st03"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level_act13mini_st03.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level_act13mini_st03.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st04",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level_act13mini_st04.txt",
+      "sha256": "5dfc4f98f1627c59f2dfe6dc30eca2427359cbc321e5f831c7e7394afdcdf5bb",
+      "bytes": 59708,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st04"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st05",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level_act13mini_st05.txt",
+      "sha256": "d91bb1117a2a901fe7ff131895e134795a693493d44a0ec10de9d568f730b1c1",
+      "bytes": 43422,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st05"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level_act13mini_st05.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level_act13mini_st05.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st06",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act13mini/level_act13mini_st06.txt",
+      "sha256": "2420680dbfdbb09fa15ba5c188e2e592e03a24e67a080933ab4de95291f96c83",
+      "bytes": 43320,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st06"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act13mini/level_act13mini_st06.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act13mini/level_act13mini_st06.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_02_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_02_beg.txt",
+      "sha256": "48f7334431e25a44a87169ec2a7673bc86a1f82b341946f1852d69fe93aedd5e",
+      "bytes": 63022,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_02_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_02_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_02_beg.txt",
+        "httpStatus": 200,
+        "sha256": "48f7334431e25a44a87169ec2a7673bc86a1f82b341946f1852d69fe93aedd5e",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_02_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_02_end.txt",
+      "sha256": "b736463ac501cf9f951b6c2732b5e180462fdd6edf62e2c4ac91c15a5ac0933d",
+      "bytes": 17768,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_02_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_02_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_02_end.txt",
+        "httpStatus": 200,
+        "sha256": "b736463ac501cf9f951b6c2732b5e180462fdd6edf62e2c4ac91c15a5ac0933d",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_03_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_03_beg.txt",
+      "sha256": "a626473e07cf0d007faa99d12ff6b4e3002109f726987d8e89dff98bc7720e98",
+      "bytes": 20331,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_03_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_03_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_03_beg.txt",
+        "httpStatus": 200,
+        "sha256": "a626473e07cf0d007faa99d12ff6b4e3002109f726987d8e89dff98bc7720e98",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_04_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_04_end.txt",
+      "sha256": "cecd7b31efb64d21341bb5a4ae3864a32cc4e4435a034626c7c0f88e3b265db8",
+      "bytes": 14886,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_04_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_04_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_04_end.txt",
+        "httpStatus": 200,
+        "sha256": "cecd7b31efb64d21341bb5a4ae3864a32cc4e4435a034626c7c0f88e3b265db8",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_05_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_05_beg.txt",
+      "sha256": "00340ca7399ad0cef55059fb10f2eaf3258a9218273b24ca4f616db278ee7a80",
+      "bytes": 16188,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_05_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_05_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_05_beg.txt",
+        "httpStatus": 200,
+        "sha256": "00340ca7399ad0cef55059fb10f2eaf3258a9218273b24ca4f616db278ee7a80",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_05_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_05_end.txt",
+      "sha256": "f279c32fa7022daf11b84a90a58041b10dd15fa9313c13dc6214f1e661f30a22",
+      "bytes": 28922,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_05_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_05_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_05_end.txt",
+        "httpStatus": 200,
+        "sha256": "f279c32fa7022daf11b84a90a58041b10dd15fa9313c13dc6214f1e661f30a22",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_06_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_06_beg.txt",
+      "sha256": "3540eaddc0e3321f39ffff0c48f5130369ffbf90ef739c73e400920a311a2e1f",
+      "bytes": 24972,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_06_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_06_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_06_beg.txt",
+        "httpStatus": 200,
+        "sha256": "3540eaddc0e3321f39ffff0c48f5130369ffbf90ef739c73e400920a311a2e1f",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_06_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_06_end.txt",
+      "sha256": "756b0e7484084749a15748f75aa4c6ed24e32ac10b0166b39911258485ed8758",
+      "bytes": 24608,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_06_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_06_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_06_end.txt",
+        "httpStatus": 200,
+        "sha256": "756b0e7484084749a15748f75aa4c6ed24e32ac10b0166b39911258485ed8758",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_07_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_07_beg.txt",
+      "sha256": "187cd53cc186616436fe66603e1bc3ba27dc4043aa300b4faaec3bc2f9201c3d",
+      "bytes": 51242,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_07_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_07_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_07_beg.txt",
+        "httpStatus": 200,
+        "sha256": "32a1ee335c348c9edeb2477589ee08805db1a4af9ba90ddd14ecad912e69db70",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en_US/activities/act24side/level_act24side_07_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_07_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_07_end.txt",
+      "sha256": "8bbfa0e0082d8924a26730d0e175930a923f2b2e5cfeb305ab35ae61496b71d6",
+      "bytes": 46841,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_07_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_07_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_07_end.txt",
+        "httpStatus": 200,
+        "sha256": "8bbfa0e0082d8924a26730d0e175930a923f2b2e5cfeb305ab35ae61496b71d6",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_08_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_08_beg.txt",
+      "sha256": "b8dd777399b3614b22ddd4ce3b3263ddfa90bf9909f6e287c7cbe4a8a50032f2",
+      "bytes": 22194,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_08_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_08_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_08_beg.txt",
+        "httpStatus": 200,
+        "sha256": "b8dd777399b3614b22ddd4ce3b3263ddfa90bf9909f6e287c7cbe4a8a50032f2",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_08_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_08_end.txt",
+      "sha256": "0209a8877596af41751f44182194f55f44969ac1e59762cca0c1609cf22030d5",
+      "bytes": 16970,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_08_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_08_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_08_end.txt",
+        "httpStatus": 200,
+        "sha256": "0209a8877596af41751f44182194f55f44969ac1e59762cca0c1609cf22030d5",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_09_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_09_beg.txt",
+      "sha256": "617a6ca0e43b0e21c00c80b169863a3449262c9a9a99114497d26bae95e5c148",
+      "bytes": 12834,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_09_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_09_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_09_beg.txt",
+        "httpStatus": 200,
+        "sha256": "617a6ca0e43b0e21c00c80b169863a3449262c9a9a99114497d26bae95e5c148",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_09_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_09_end.txt",
+      "sha256": "01c067bcdf0da777102d8020d2963a341f9c5da8560755b84e8194c6a92c598d",
+      "bytes": 58475,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_09_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_09_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_09_end.txt",
+        "httpStatus": 200,
+        "sha256": "01c067bcdf0da777102d8020d2963a341f9c5da8560755b84e8194c6a92c598d",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st01",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_st01.txt",
+      "sha256": "e621d2e7d1e8d19adfe8da2993646db804965731e558e14d8481a5fff89ab788",
+      "bytes": 15640,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st01"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_st01.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_st01.txt",
+        "httpStatus": 200,
+        "sha256": "e621d2e7d1e8d19adfe8da2993646db804965731e558e14d8481a5fff89ab788",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st02",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_st02.txt",
+      "sha256": "d165bec4827b9faff72a3d6d78e7e121c3c0ce08543f573bda8172102ebe8f56",
+      "bytes": 41417,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st02"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_st02.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_st02.txt",
+        "httpStatus": 200,
+        "sha256": "786e0676ebd015756fa1244f3b80bd8ddf04753663fef7e753caf1efc70ff91c",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en_US/activities/act24side/level_act24side_st02.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st03",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_st03.txt",
+      "sha256": "e6e58e3f62d44c37896f668509920a3bd17bd6a96d50939df75da460b4605780",
+      "bytes": 13086,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st03"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_st03.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_st03.txt",
+        "httpStatus": 200,
+        "sha256": "e6e58e3f62d44c37896f668509920a3bd17bd6a96d50939df75da460b4605780",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_tr01_beg",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_tr01_beg.txt",
+      "sha256": "3043ceb49af422237f1b3936118c96995f718b098f22001e51688f176c7fc328",
+      "bytes": 24233,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_tr01_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+        "httpStatus": 200,
+        "sha256": "3043ceb49af422237f1b3936118c96995f718b098f22001e51688f176c7fc328",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_tr01_end",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/level_act24side_tr01_end.txt",
+      "sha256": "66f3cce9b46c619c0b77bb961a2c4407b23e419fb63bba2456f61dc92bf08dbb",
+      "bytes": 66310,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_tr01_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/level_act24side_tr01_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/level_act24side_tr01_end.txt",
+        "httpStatus": 200,
+        "sha256": "66f3cce9b46c619c0b77bb961a2c4407b23e419fb63bba2456f61dc92bf08dbb",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_a",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/training/training_act24side_01_a.txt",
+      "sha256": "2ea317665673f3256b29007a93cffdba96afdfdb079154346697d4604f26fc0b",
+      "bytes": 415,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/training/training_act24side_01_a.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/training/training_act24side_01_a.txt",
+        "httpStatus": 200,
+        "sha256": "2ea317665673f3256b29007a93cffdba96afdfdb079154346697d4604f26fc0b",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_b",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/training/training_act24side_01_b.txt",
+      "sha256": "638fdcc962ef19300926e4c45f00934ba563a5c5584a242211e8580ab3f803c6",
+      "bytes": 399,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/training/training_act24side_01_b.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/training/training_act24side_01_b.txt",
+        "httpStatus": 200,
+        "sha256": "638fdcc962ef19300926e4c45f00934ba563a5c5584a242211e8580ab3f803c6",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_c",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/training/training_act24side_01_c.txt",
+      "sha256": "e1bc1a2e14f63f7573ef2b056fe3b307f6a1ae8084cbf95887aa1101dd927ebd",
+      "bytes": 306,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/training/training_act24side_01_c.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/training/training_act24side_01_c.txt",
+        "httpStatus": 200,
+        "sha256": "e1bc1a2e14f63f7573ef2b056fe3b307f6a1ae8084cbf95887aa1101dd927ebd",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_d",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/training/training_act24side_01_d.txt",
+      "sha256": "3ce8e0bb92c9b791e931eca9cf77523b451a3fb0a5cb795e2b5674fbea9e0959",
+      "bytes": 439,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/training/training_act24side_01_d.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/training/training_act24side_01_d.txt",
+        "httpStatus": 200,
+        "sha256": "3ce8e0bb92c9b791e931eca9cf77523b451a3fb0a5cb795e2b5674fbea9e0959",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_e",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/training/training_act24side_01_e.txt",
+      "sha256": "9f89fc5341683349dbcaefcb110848e0737c136e1050a049580c3ced048e9188",
+      "bytes": 391,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/training/training_act24side_01_e.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/training/training_act24side_01_e.txt",
+        "httpStatus": 200,
+        "sha256": "9f89fc5341683349dbcaefcb110848e0737c136e1050a049580c3ced048e9188",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_f",
+      "language": "en_US",
+      "path": "gamedata/en_US/story/activities/act24side/training/training_act24side_01_f.txt",
+      "sha256": "aeab49a540c5340ff4cac885c09e5f897fcf9cc45b51cb0b08b8edba9ff428d1",
+      "bytes": 225,
+      "originalRevision": null,
+      "sourceRole": "English source candidate; explicit import required",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act24side/training/training_act24side_01_f.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/en/gamedata/story/activities/act24side/training/training_act24side_01_f.txt",
+        "httpStatus": 200,
+        "sha256": "aeab49a540c5340ff4cac885c09e5f897fcf9cc45b51cb0b08b8edba9ff428d1",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level/act13mini_sub1-1_a",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+      "sha256": "b9e5d5475fe79b506f50b4377c08528a71525d59def27f209f1f16797ed9f82a",
+      "bytes": 408,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level/act13mini_sub1-1_b",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+      "sha256": "3f8dea6f9eb5aaccad41e80600b04cc1b7eb768e2db3a7c242bf73db7c162020",
+      "bytes": 263,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st01",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level_act13mini_st01.txt",
+      "sha256": "cc1fc074245fa016d65a18313eda9417d29e30d0edde8651cb18edfe33b4d172",
+      "bytes": 58020,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st01"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st02",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level_act13mini_st02.txt",
+      "sha256": "a6bea30cf1a7ab77c8c8d62ed3cf6045bc281ad1a632d5315b12404305615f73",
+      "bytes": 58310,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st02"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level_act13mini_st02.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level_act13mini_st02.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st03",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level_act13mini_st03.txt",
+      "sha256": "4c8c658403b3c2687a4e18635f29e0cf47f6b7740d22b271e27e2b8da4b5243c",
+      "bytes": 74848,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st03"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level_act13mini_st03.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level_act13mini_st03.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st04",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level_act13mini_st04.txt",
+      "sha256": "95d78e3e91656d23ec951538e6d95c4e58e988527a21089c9df026d8c6c7fddf",
+      "bytes": 70154,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st04"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st05",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level_act13mini_st05.txt",
+      "sha256": "44d06cd9aa67e6efcb80674e23ef348322e26fe0ba7de19d44ad3c58a7217d34",
+      "bytes": 49725,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st05"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level_act13mini_st05.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level_act13mini_st05.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st06",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act13mini/level_act13mini_st06.txt",
+      "sha256": "7094cbd56c0868b290598d9764c95e94970bd91d38155eea58d499d9316d1f8a",
+      "bytes": 57388,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st06"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act13mini/level_act13mini_st06.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act13mini/level_act13mini_st06.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_02_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_02_beg.txt",
+      "sha256": "964acef405fa2e91aa01c050505ea7fc8ab87387cb477cfb57ea44dd22fefd40",
+      "bytes": 76877,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_02_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_02_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_02_beg.txt",
+        "httpStatus": 200,
+        "sha256": "964acef405fa2e91aa01c050505ea7fc8ab87387cb477cfb57ea44dd22fefd40",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_02_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_02_end.txt",
+      "sha256": "6ef13a9e44119835ec87f5de91f26aba0ccaf3160ccceafa8e2f21c4f3e514be",
+      "bytes": 20865,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_02_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_02_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_02_end.txt",
+        "httpStatus": 200,
+        "sha256": "6ef13a9e44119835ec87f5de91f26aba0ccaf3160ccceafa8e2f21c4f3e514be",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_03_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_03_beg.txt",
+      "sha256": "e0bb67f41592e98ee43a37f5d43520ec61e35259788f739a24b9d5d705e653ae",
+      "bytes": 23958,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_03_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_03_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_03_beg.txt",
+        "httpStatus": 200,
+        "sha256": "e0bb67f41592e98ee43a37f5d43520ec61e35259788f739a24b9d5d705e653ae",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_04_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_04_end.txt",
+      "sha256": "9f51fc57b790752e733f7f89fc965cfe0021e31eaab70b0e8a5f67d62597532d",
+      "bytes": 17568,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_04_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_04_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_04_end.txt",
+        "httpStatus": 200,
+        "sha256": "9f51fc57b790752e733f7f89fc965cfe0021e31eaab70b0e8a5f67d62597532d",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_05_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_05_beg.txt",
+      "sha256": "99ae70a813c15652bd71aeec88829d369d234b860802c258dae96ea8c312c0ff",
+      "bytes": 17853,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_05_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_05_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_05_beg.txt",
+        "httpStatus": 200,
+        "sha256": "99ae70a813c15652bd71aeec88829d369d234b860802c258dae96ea8c312c0ff",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_05_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_05_end.txt",
+      "sha256": "3f910200d9341bbf3c9641288aa53b5d9f4300aec0dc8399314102b9096a3f51",
+      "bytes": 31943,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_05_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_05_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_05_end.txt",
+        "httpStatus": 200,
+        "sha256": "3f910200d9341bbf3c9641288aa53b5d9f4300aec0dc8399314102b9096a3f51",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_06_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_06_beg.txt",
+      "sha256": "88db49038f5d03b48f6251b65dd9df39046ff875b577ca4c161748e77075bf4b",
+      "bytes": 30872,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_06_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_06_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_06_beg.txt",
+        "httpStatus": 200,
+        "sha256": "88db49038f5d03b48f6251b65dd9df39046ff875b577ca4c161748e77075bf4b",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_06_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_06_end.txt",
+      "sha256": "109de319541ea6609fd1cf342c823fb74fdf2bad14546790f1f73c86c4f81d9a",
+      "bytes": 29303,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_06_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_06_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_06_end.txt",
+        "httpStatus": 200,
+        "sha256": "109de319541ea6609fd1cf342c823fb74fdf2bad14546790f1f73c86c4f81d9a",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_07_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_07_beg.txt",
+      "sha256": "92c7095449e6e5489075a8b567a402e8fe50f68cf6b9a79925bd4adf83820f77",
+      "bytes": 60961,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_07_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_07_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_07_beg.txt",
+        "httpStatus": 200,
+        "sha256": "e4a07133d588267b03f3b8949348cfd24ae63a71891cebc9585c1703a1b0098f",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ja_JP/activities/act24side/level_act24side_07_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_07_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_07_end.txt",
+      "sha256": "4e81ebb4a015544e6e6c4deb67148bb45f843163db9381ac49d97c7ffe4eaaed",
+      "bytes": 52908,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_07_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_07_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_07_end.txt",
+        "httpStatus": 200,
+        "sha256": "4e81ebb4a015544e6e6c4deb67148bb45f843163db9381ac49d97c7ffe4eaaed",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_08_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_08_beg.txt",
+      "sha256": "8b4dd6615db96caba4576d8aac6765ca0111a8071725d1d45effdb9fc5aaaefb",
+      "bytes": 27538,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_08_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_08_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_08_beg.txt",
+        "httpStatus": 200,
+        "sha256": "8b4dd6615db96caba4576d8aac6765ca0111a8071725d1d45effdb9fc5aaaefb",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_08_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_08_end.txt",
+      "sha256": "e5377f754837a3916bff85f2c60d0fd276bcf3177edf2a1914ab05251af36795",
+      "bytes": 20566,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_08_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_08_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_08_end.txt",
+        "httpStatus": 200,
+        "sha256": "e5377f754837a3916bff85f2c60d0fd276bcf3177edf2a1914ab05251af36795",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_09_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_09_beg.txt",
+      "sha256": "1e6e5327c5a36c1bc2428828fdb3d471b8c3fbb0214d6a185775440d9d7b42e5",
+      "bytes": 13703,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_09_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_09_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_09_beg.txt",
+        "httpStatus": 200,
+        "sha256": "1e6e5327c5a36c1bc2428828fdb3d471b8c3fbb0214d6a185775440d9d7b42e5",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_09_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_09_end.txt",
+      "sha256": "51d4a23064c28c1488121015aa477eafaa5cc2a940042a50633579b37dfc81d3",
+      "bytes": 64754,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_09_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_09_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_09_end.txt",
+        "httpStatus": 200,
+        "sha256": "51d4a23064c28c1488121015aa477eafaa5cc2a940042a50633579b37dfc81d3",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st01",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_st01.txt",
+      "sha256": "c388810ab31c9f0c653b3da77ad9035c0d2f5048c08d9801832eb9a5e3aa9749",
+      "bytes": 18857,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st01"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_st01.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_st01.txt",
+        "httpStatus": 200,
+        "sha256": "c388810ab31c9f0c653b3da77ad9035c0d2f5048c08d9801832eb9a5e3aa9749",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st02",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_st02.txt",
+      "sha256": "29161b565cb5b25e1e7de8793454b6a09a9f8004febea8d3f9cd906d84948965",
+      "bytes": 52626,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st02"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_st02.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_st02.txt",
+        "httpStatus": 200,
+        "sha256": "29161b565cb5b25e1e7de8793454b6a09a9f8004febea8d3f9cd906d84948965",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st03",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_st03.txt",
+      "sha256": "2fce31cc4b958c8bb02432d194ff621f1eb3f304ed1b4e7531762c2b76eb4292",
+      "bytes": 16371,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st03"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_st03.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_st03.txt",
+        "httpStatus": 200,
+        "sha256": "2fce31cc4b958c8bb02432d194ff621f1eb3f304ed1b4e7531762c2b76eb4292",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_tr01_beg",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_tr01_beg.txt",
+      "sha256": "5196f53835b12a81adba836bc69410d7bfe3087890dae2a341c97a4443ecd661",
+      "bytes": 29471,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_tr01_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+        "httpStatus": 200,
+        "sha256": "5196f53835b12a81adba836bc69410d7bfe3087890dae2a341c97a4443ecd661",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_tr01_end",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/level_act24side_tr01_end.txt",
+      "sha256": "63ff7ee0dcaa782cd4bf0e47a674e73cdd1a0208240b171c26ad6a0ea7ffc850",
+      "bytes": 84707,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_tr01_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/level_act24side_tr01_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/level_act24side_tr01_end.txt",
+        "httpStatus": 200,
+        "sha256": "63ff7ee0dcaa782cd4bf0e47a674e73cdd1a0208240b171c26ad6a0ea7ffc850",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_a",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/training/training_act24side_01_a.txt",
+      "sha256": "e7081f83b7ee4b7d4a75e0c0ea3610b9c07511160bc8245d8feba15b31b93ebf",
+      "bytes": 534,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/training/training_act24side_01_a.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/training/training_act24side_01_a.txt",
+        "httpStatus": 200,
+        "sha256": "e7081f83b7ee4b7d4a75e0c0ea3610b9c07511160bc8245d8feba15b31b93ebf",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_b",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/training/training_act24side_01_b.txt",
+      "sha256": "1356f06c508f1933a81b519df5bc5f2acab3d78c70f4153fa8c05145e5f2978a",
+      "bytes": 538,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/training/training_act24side_01_b.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/training/training_act24side_01_b.txt",
+        "httpStatus": 200,
+        "sha256": "1356f06c508f1933a81b519df5bc5f2acab3d78c70f4153fa8c05145e5f2978a",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_c",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/training/training_act24side_01_c.txt",
+      "sha256": "ee265f30e3a96dccd8b73aaf001e4585a443ee308442f64ff21654db0049b836",
+      "bytes": 405,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/training/training_act24side_01_c.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/training/training_act24side_01_c.txt",
+        "httpStatus": 200,
+        "sha256": "ee265f30e3a96dccd8b73aaf001e4585a443ee308442f64ff21654db0049b836",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_d",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/training/training_act24side_01_d.txt",
+      "sha256": "d52f0d7d830c4221ecac7a1b8e2e92767f8e40ba2a7f69745c873c0019003bfa",
+      "bytes": 470,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/training/training_act24side_01_d.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/training/training_act24side_01_d.txt",
+        "httpStatus": 200,
+        "sha256": "d52f0d7d830c4221ecac7a1b8e2e92767f8e40ba2a7f69745c873c0019003bfa",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_e",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/training/training_act24side_01_e.txt",
+      "sha256": "d7451e66d37dc7fd8f61372365989b64d95e62749e147fde45e6c13a29c0db8f",
+      "bytes": 436,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/training/training_act24side_01_e.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/training/training_act24side_01_e.txt",
+        "httpStatus": 200,
+        "sha256": "d7451e66d37dc7fd8f61372365989b64d95e62749e147fde45e6c13a29c0db8f",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_f",
+      "language": "ja_JP",
+      "path": "gamedata/ja_JP/story/activities/act24side/training/training_act24side_01_f.txt",
+      "sha256": "946f31dfa4872d0814774188043c5a09c1f70d0c9e47fc583c14914b6a9e476f",
+      "bytes": 212,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "jp/gamedata/story/activities/act24side/training/training_act24side_01_f.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/jp/gamedata/story/activities/act24side/training/training_act24side_01_f.txt",
+        "httpStatus": 200,
+        "sha256": "946f31dfa4872d0814774188043c5a09c1f70d0c9e47fc583c14914b6a9e476f",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level/act13mini_sub1-1_a",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+      "sha256": "470e9d009d6056909dda14270d868642866bc2d7bc7d854c1ac6359cb405b4ec",
+      "bytes": 399,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level/act13mini_sub1-1_a.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level/act13mini_sub1-1_b",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+      "sha256": "a108ac4513765ed25f025471ebfa95145b5962660aab691d3cff9fe4570f2be3",
+      "bytes": 268,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level/act13mini_sub1-1_b.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st01",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level_act13mini_st01.txt",
+      "sha256": "23543a71df00b3b99facd4c1a9784041cfe4ef067ff5949b8e6eeb86032d6afa",
+      "bytes": 52191,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st01"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level_act13mini_st01.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st02",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level_act13mini_st02.txt",
+      "sha256": "c89179781c87f98a30b91e9cb9b2cec818501109b6c51bad8ade39717330d07b",
+      "bytes": 53617,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st02"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level_act13mini_st02.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level_act13mini_st02.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st03",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level_act13mini_st03.txt",
+      "sha256": "ae8ebb7d526da5ed2f7ffd4d3915af91fbdbad44a135aa6c8e36fcc0125f6b26",
+      "bytes": 69394,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st03"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level_act13mini_st03.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level_act13mini_st03.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st04",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level_act13mini_st04.txt",
+      "sha256": "e803e12b7c7b5b5a1990f0132f2161d3fdc7fd42f84f53c1e6b37bbda2042eb5",
+      "bytes": 64267,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st04"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level_act13mini_st04.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st05",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level_act13mini_st05.txt",
+      "sha256": "3fafe0a47047e466787b52d7a8cfed4d548679b297a52e337159b2a13c5af1f0",
+      "bytes": 46084,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st05"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level_act13mini_st05.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level_act13mini_st05.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act13mini/level_act13mini_st06",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act13mini/level_act13mini_st06.txt",
+      "sha256": "0fb74dd98a857148f3649ee0932798ed04eaa774ce3a12df0d63332744fea0ce",
+      "bytes": 52423,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "vignettes",
+          "collection": "act13mini",
+          "story": "activities/act13mini/level_act13mini_st06"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act13mini/level_act13mini_st06.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act13mini/level_act13mini_st06.txt",
+        "httpStatus": 404,
+        "status": "missing-at-revision"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_02_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_02_beg.txt",
+      "sha256": "33cc3bb53aa3e6f02119f8c7e19bd9f3b7200fcd4a65670c2ea9e168cf3ea282",
+      "bytes": 68949,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_02_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_02_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_02_beg.txt",
+        "httpStatus": 200,
+        "sha256": "5b3fc4953061feddbce7e93778933ea3459248a1cc7a96d5885326154c07c4e6",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_02_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_02_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_02_end.txt",
+      "sha256": "5627073fa459d05e5a0c8b14417db17b22b11cf606465494dc27f5902e54bde8",
+      "bytes": 18929,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_02_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_02_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_02_end.txt",
+        "httpStatus": 200,
+        "sha256": "07cf34e7c48c32054fa0db5423971fd953eb8f3b6dbdee4512e571c633b88bb1",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_02_end.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_03_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_03_beg.txt",
+      "sha256": "63acf1f165477a2dc339dae4d968c5bd143482d0e7ee8a61500cae7bf8974d45",
+      "bytes": 21334,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_03_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_03_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_03_beg.txt",
+        "httpStatus": 200,
+        "sha256": "8baf85153ea2634e5473e9e4378fb4bce4c9c808a11101785e306e6bf1fe432c",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_03_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_04_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_04_end.txt",
+      "sha256": "954517261a3cb3656b2dd0e11b514b1c23f178bd0aba8a73c30eaefc9542094b",
+      "bytes": 16211,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_04_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_04_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_04_end.txt",
+        "httpStatus": 200,
+        "sha256": "954517261a3cb3656b2dd0e11b514b1c23f178bd0aba8a73c30eaefc9542094b",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_05_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_05_beg.txt",
+      "sha256": "78e8cc979eb9c439a3a8eaa1abdcce67f288b7e78bdb92faf238354afe6b47fe",
+      "bytes": 17310,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_05_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_05_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_05_beg.txt",
+        "httpStatus": 200,
+        "sha256": "78e8cc979eb9c439a3a8eaa1abdcce67f288b7e78bdb92faf238354afe6b47fe",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_05_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_05_end.txt",
+      "sha256": "5677b77abfb8dd40ce3c715fcf5208420a4a3a5147319c88af80da829c69fde3",
+      "bytes": 30567,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_05_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_05_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_05_end.txt",
+        "httpStatus": 200,
+        "sha256": "5677b77abfb8dd40ce3c715fcf5208420a4a3a5147319c88af80da829c69fde3",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_06_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_06_beg.txt",
+      "sha256": "7f3fac5604ce8b4f1dcb31f11c8afda6ccad54ddc4a43920ee4387bdb5dc55ed",
+      "bytes": 27006,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_06_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_06_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_06_beg.txt",
+        "httpStatus": 200,
+        "sha256": "8baaad3ae71d5bcac5753aeee157774f6dce311258b591f2d31cfac6fc7b2160",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_06_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_06_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_06_end.txt",
+      "sha256": "ae995fb6ab24993ca8d0e98cd34db2bd2764dd5ed1320aa09d3f025ab0e4235d",
+      "bytes": 27238,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_06_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_06_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_06_end.txt",
+        "httpStatus": 200,
+        "sha256": "ae995fb6ab24993ca8d0e98cd34db2bd2764dd5ed1320aa09d3f025ab0e4235d",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_07_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_07_beg.txt",
+      "sha256": "35b4d1c02e7005900bbd1e7d225e2d2eb4d9bcd5fd545beb419a7523286eb79b",
+      "bytes": 56430,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_07_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_07_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_07_beg.txt",
+        "httpStatus": 200,
+        "sha256": "cfe727efbcc5c43bff0a3d13d2d8f8767c45e3321071a4fe8b1c62829d354e20",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_07_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_07_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_07_end.txt",
+      "sha256": "79e7f707e83a8d9591b1981c9edfc28927aa3ee405e9128f7f69bd7025813433",
+      "bytes": 51299,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_07_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_07_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_07_end.txt",
+        "httpStatus": 200,
+        "sha256": "a764dcd8a9016151944cff4328af119834992336c5cbe625cf83a49380efc93a",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_07_end.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_08_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_08_beg.txt",
+      "sha256": "7eeed2d246b10c282f0c98f07a90cc7afeccf605670cb1d90bcfac968ce97236",
+      "bytes": 26748,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_08_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_08_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_08_beg.txt",
+        "httpStatus": 200,
+        "sha256": "7eeed2d246b10c282f0c98f07a90cc7afeccf605670cb1d90bcfac968ce97236",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_08_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_08_end.txt",
+      "sha256": "481461deb734be7f07cb2b0473fbedc588f56f3aff3ab80702207003112bd3e0",
+      "bytes": 20720,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_08_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_08_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_08_end.txt",
+        "httpStatus": 200,
+        "sha256": "a4e564da1617723553e4db1114fe25a920f7a656e2228ffd3d4848b7853ed2b8",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_08_end.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_09_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_09_beg.txt",
+      "sha256": "70b5cc3b5cc880a2831162c9585851edc50fd5f12bc9acb1042550937ae52189",
+      "bytes": 13854,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_09_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_09_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_09_beg.txt",
+        "httpStatus": 200,
+        "sha256": "70b5cc3b5cc880a2831162c9585851edc50fd5f12bc9acb1042550937ae52189",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_09_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_09_end.txt",
+      "sha256": "78ecbfb751d42348dca26e6ce713a70e41b6f2919a10bf187d573ed7b563ddf4",
+      "bytes": 62484,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_09_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_09_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_09_end.txt",
+        "httpStatus": 200,
+        "sha256": "2bdcf216e5c086c8feb15d2105f8ac2e18c82ce7e390a0f4fa1b89d913492513",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_09_end.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st01",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_st01.txt",
+      "sha256": "a70b689426c409424660ea5c133ab12dd66621870638161d4a2e644865a77238",
+      "bytes": 17579,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st01"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_st01.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_st01.txt",
+        "httpStatus": 200,
+        "sha256": "a70b689426c409424660ea5c133ab12dd66621870638161d4a2e644865a77238",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st02",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_st02.txt",
+      "sha256": "16c8232053d0c6ae557246975fc2d1205f70555c5dff4a15dc0dd833f66ef024",
+      "bytes": 46813,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st02"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_st02.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_st02.txt",
+        "httpStatus": 200,
+        "sha256": "df70f3c2e41fec3a1d646e3b6a46cfd6a7d2aae54fb44a60434faa2de5adcb26",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_st02.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_st03",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_st03.txt",
+      "sha256": "9be15118040313e39abb8aeccf3aa79b9ab96210727f792c9a027b677ca98c7a",
+      "bytes": 15684,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_st03"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_st03.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_st03.txt",
+        "httpStatus": 200,
+        "sha256": "9be15118040313e39abb8aeccf3aa79b9ab96210727f792c9a027b677ca98c7a",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_tr01_beg",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_tr01_beg.txt",
+      "sha256": "11d5e8a2da81f71b93bd5e939da531c19dd7ea5e052107f3d696fab5b09a5f24",
+      "bytes": 26919,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_tr01_beg"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_tr01_beg.txt",
+        "httpStatus": 200,
+        "sha256": "b85ecfe5067ce03cfe28678fa50a7d51f99ad8ee33455b10f96490d255b4e1a3",
+        "status": "different",
+        "archive": "compared/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/ko_KR/activities/act24side/level_act24side_tr01_beg.txt"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/level_act24side_tr01_end",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/level_act24side_tr01_end.txt",
+      "sha256": "4747ff15b8943a412cb5042f71ea7581f2c45af7d89bfbfd652e9067a186112a",
+      "bytes": 76158,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [
+        {
+          "category": "side-stories",
+          "collection": "act24side",
+          "story": "activities/act24side/level_act24side_tr01_end"
+        }
+      ],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/level_act24side_tr01_end.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/level_act24side_tr01_end.txt",
+        "httpStatus": 200,
+        "sha256": "4747ff15b8943a412cb5042f71ea7581f2c45af7d89bfbfd652e9067a186112a",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "maintained story"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_a",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/training/training_act24side_01_a.txt",
+      "sha256": "2110192d500f09d7e21c111f12e11d211de83cc9eaff84da3626661fd7ea034e",
+      "bytes": 500,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/training/training_act24side_01_a.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/training/training_act24side_01_a.txt",
+        "httpStatus": 200,
+        "sha256": "2110192d500f09d7e21c111f12e11d211de83cc9eaff84da3626661fd7ea034e",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_b",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/training/training_act24side_01_b.txt",
+      "sha256": "f2f4761cc691969acf0e1df50a92a35e2e4cd1c8fb2500e1ae4100b4b3febb8e",
+      "bytes": 479,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/training/training_act24side_01_b.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/training/training_act24side_01_b.txt",
+        "httpStatus": 200,
+        "sha256": "f2f4761cc691969acf0e1df50a92a35e2e4cd1c8fb2500e1ae4100b4b3febb8e",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_c",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/training/training_act24side_01_c.txt",
+      "sha256": "72a3604175821c2a8f1b753e805c535242d3f86a59b312fa37ec9aabc702cf77",
+      "bytes": 370,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/training/training_act24side_01_c.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/training/training_act24side_01_c.txt",
+        "httpStatus": 200,
+        "sha256": "72a3604175821c2a8f1b753e805c535242d3f86a59b312fa37ec9aabc702cf77",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_d",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/training/training_act24side_01_d.txt",
+      "sha256": "4fcf3f3f4d24c9c702953b004ed41baa10ac96d6593b21cdcdf6ba27a9615a3d",
+      "bytes": 470,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/training/training_act24side_01_d.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/training/training_act24side_01_d.txt",
+        "httpStatus": 200,
+        "sha256": "4fcf3f3f4d24c9c702953b004ed41baa10ac96d6593b21cdcdf6ba27a9615a3d",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_e",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/training/training_act24side_01_e.txt",
+      "sha256": "ae9f0290df24669d2f14f87261672c770a216e5ff82f7efc7ef9e1e0a46f1369",
+      "bytes": 420,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/training/training_act24side_01_e.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/training/training_act24side_01_e.txt",
+        "httpStatus": 200,
+        "sha256": "ae9f0290df24669d2f14f87261672c770a216e5ff82f7efc7ef9e1e0a46f1369",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    },
+    {
+      "key": "activities/act24side/training/training_act24side_01_f",
+      "language": "ko_KR",
+      "path": "gamedata/ko_KR/story/activities/act24side/training/training_act24side_01_f.txt",
+      "sha256": "b942e1160665434e80a1cb308c014f3bfd87cf975b3b8745c1e22effb17c81ca",
+      "bytes": 242,
+      "originalRevision": null,
+      "sourceRole": "Context only; never an English replacement",
+      "consumers": [],
+      "comparison": {
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "kr/gamedata/story/activities/act24side/training/training_act24side_01_f.txt",
+        "url": "https://raw.githubusercontent.com/ArknightsAssets/ArknightsGamedata/db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c/kr/gamedata/story/activities/act24side/training/training_act24side_01_f.txt",
+        "httpStatus": 200,
+        "sha256": "b942e1160665434e80a1cb308c014f3bfd87cf975b3b8745c1e22effb17c81ca",
+        "status": "identical"
+      },
+      "identicalLocalCopies": [],
+      "consumerStatus": "not listed in maintained collections; retain as auxiliary source"
+    }
+  ],
+  "summary": {
+    "missing-at-revision": 24,
+    "identical": 62,
+    "different": 13
+  },
+  "notes": [
+    "Original acquisition revisions are unknown; an equality check at the comparison revision does not reconstruct original acquisition history.",
+    "All local files remain in place. Missing/different English is retained as a source candidate; JP/KR are context only.",
+    "404 is scoped to the recorded repository/revision/path. Request failures do not establish absence.",
+    "Differing upstream bytes, when any, are archived relative to this manifest.",
+    "Eight auxiliary keys per language are outside maintained collections: two act13mini sub-scenes and six act24side training scenes. Their PopupDialog/dialogHead and training presentation need separate validation; no consuming collection entry is invented."
+  ]
+}

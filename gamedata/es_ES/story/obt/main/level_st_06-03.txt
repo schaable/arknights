@@ -1,0 +1,574 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Character]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.8, crossfade=1.5)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_uptown_2",screenadapt="coverall")]
+[Blocker(a=0,fadetime=2,block=true)]
+[delay(time=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_outcity_1",screenadapt="coverall")]
+[Blocker(a=0,fadetime=2,block=true)]
+[delay(time=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_indoor_f",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_indoor_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+La operación Defensa de Lungmen ha concluido. Repito. La operación Defensa de Lungmen ha concluido.
+Se solicita a los oficiales de policía que hagan un inventario de su equipo, se presenten en sus comisarías y regresen a sus escuadras en el plazo de un día hábil.
+Se solicita a los miembros de la L. G. D. que se reúnan con sus escuadras y se dirijan a la L. G. D. para esperar nuevas órdenes.
+Repito....
+[Dialog]
+[Character(name="char_010_chen_1#1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ch'en"]  ¿Qué haces aquí?
+[name="Ch'en"]  ...¿Y por qué pones esa cara?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ........
+[name="Swire"]  Nada. No es nada.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ...Oh.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Detente. ¿Adónde vas?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  A ver.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  No hace falta que mires, ya revisé, no hay nada ahí.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Ah, ya veo.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Ch'en, todo está bien. La batalla terminó.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Quítate del camino, por favor, señorita Swire.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¡Detuviste a Reunion e incluso a las fuerzas especiales!
+[name="Swire"]  ¡Los expusiste a todos ante la L. G. D., Rhodes Island e incluso la censora al mismo tiempo!
+[name="Swire"]  ¡Los detuviste!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Quítate del camino!
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  Hiciste un buen trabajo, digno de la jefa de la Unidad Especial de Inspección.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¡Ya puedes dejar de investigar! ¿Qué más quieres saber? ¡No hay nada más que saber!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Necesito saber qué está pasando.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  ¿Lo de las alcantarillas? ¿Eso es lo que necesitas saber?
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  ¡Ya hiciste todo lo que podías, un paso más y estarás al otro lado de Lungmen!
+[name="Swire"]  Podemos mejorar la ciudad. ¡Podemos reconstruirla, podemos ir y acabar con todo lo malo que queda del pasado!
+[name="Swire"]  Pero, Ch'en, no bajes ahí. ¡No mires!
+[name="Swire"]  ¡Sentido de la justicia, del deber, de pertenencia, cumpliste con todos! ¡Y lo hiciste de maravilla!
+[name="Swire"]  ¡Ah Ch'en!
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  ........
+[name="Ch'en"]  Quítate de mi camino.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]  ¡Precisamente porque eres así, no puedes mirar!
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Alguien te dijo que no investigaras las alcantarillas, ¿verdad?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]  ........
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  A mí me dijeron lo mismo.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]  Entonces, ¿por qué sigues investigando? ¡Nadie quiere que veas esto, nadie!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Eso no es cierto.
+[name="Ch'en"]  Lungmen quiere que lo vea. Así soy yo. Tengo que verlo.
+[name="Ch'en"]  Swire, no me obligues a desenvainar mi espada.
+[Character(name="char_308_swire_1#1")]
+[name="Swire"]  ........
+[name="Swire"]  Ugh....
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_010_chen_1#1")]
+[delay(time=1)]
+[name="Ch'en"]  ¿Qué es ese olor?
+[Character(name="char_010_chen_1#3")]
+[name="Ch'en"]  Esto....
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  .........
+[name="Ch'en"]  ..............................
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_indoor_f",screenadapt="coverall")]
+[delay(time=0.3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n")]
+[delay(time=2)]
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  Ah, ya volvieron.
+[name="Oficial de la L. G. D."]  ¿Atraparon al comandante enemigo? ¿Al Infectado conocido como Mephisto?
+[Decision(options="No es asunto tuyo.;........;Ya murió.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Oficial de la L. G. D."]  Eh.... ¿Qué dijiste? ¿Esa es una actitud de cooperación...?
+[name="Oficial de la L. G. D."]  ¿Qué pasa? ¿No fueron ustedes, los de Rhodes Island, a perseguirlo?
+[Predicate(references="2")]
+[name="Oficial de la L. G. D."]  ...¿Pueden dar una declaración precisa?
+[name="Oficial de la L. G. D."]  Tenemos que informar al respecto, y si el comandante enemigo no está muerto...
+[Predicate(references="3")]
+[name="Oficial de la L. G. D."]  ¿Muerto? ¿Cómo murió?
+[name="Oficial de la L. G. D."]  ¿Estás seguro? Solo la identificación de cristales tras la muerte y la autopsia permiten identificar a un Infectado. La Oripatía elimina los principales rasgos de identificación biológica....
+[name="Oficial de la L. G. D."]  No entiendes nada de esto, ¿verdad?
+[Predicate(references="1;2;3")]
+[name="Oficial de la L. G. D."]  ¿Eh? Espera, ¿adónde vas? ¿A quién llevas en brazos?
+[name="Oficial de la L. G. D."]  ...¿Qué demonios pasó ahí abajo?
+[Decision(options="Murió una Infectada.", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_indoor_f",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Los que quedan de la escuadra de Reunion ya deberían haber logrado retirarse.
+[name="Blaze"]  No sé si esto cuenta como la batalla que quería la coneja blanca.... Aunque no sé si al final eso le importaba mucho.
+[name="Blaze"]  Como sea, lo logró.
+[name="Blaze"]  Coneja blanca... sí que eras terca.
+[name="Blaze"]  ¿'Buena victoria'? Victoria, un carajo.... Si no te hubieras estado muriendo, ahora seríamos unas bonitas esculturas de hielo.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  Sobreviviste, ¿no? También ganaste una valiosa experiencia de combate.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Esa experiencia solo sirve más adelante. Pero cuando alguien muere frente a ti, no vuelve nunca.
+[name="Blaze"]  Podría haberla salvado.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ........
+[name="GreyThroat"]  ¿Amiya ya fue a ver al jefe de Lungmen?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Sí, probablemente. Déjaselo a ellos, no me importa.
+[name="Blaze"]  GreyThroat, dame una mano.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿Eh? ¿Por qué?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  ¿Me estás tomando el pelo? ¿No ves lo que me pasa?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿No puedes ponerte de pie? Yo te veo bien.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  ...Operadora GreyThroat, le solicito amablemente que me ayude a levantarme. He perdido mucha sangre y tengo hipotermia. Parezco estar entera, pero en realidad me estoy muriendo. ¡Por favor, ayúdeme a regresar a nuestra nave!
+[name="Blaze"]  Bueno, ¿sabes qué? Olvídalo. No quiero molestar.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿Por qué?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  ¿No te vas de Rhodes Island? Ya no tienes que obligarte a trabajar para Rhodes Island.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ...¿Por qué?
+[Character(name="char_017_homura_3#9",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  ¿Eh?
+[Character(name="char_017_homura_3#9",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  En esa pelea sentí el dolor de los Infectados.
+[name="GreyThroat"]  Era aún más frustrante y desesperanzador que lo que pasa a nuestro alrededor.
+[name="GreyThroat"]  Entiendo el dolor de los Infectados y creo que podemos impedir que estas cosas pasen.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Creo que no has visto suficientes tragedias. GreyThroat, déjame preguntarte algo: ¿cuál es la diferencia entre tú y yo?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿Que tú estás Infectada?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Si hubiéramos muerto en esa batalla, ¿qué diferencia habría entre tú, que eres normal, y yo, que estoy Infectada? Solo seríamos dos personas muertas.
+[name="Blaze"]  A algunos les importa si son Elders o Ancients, a otros el país de donde vienen, algunos se fijan en la raza y otros valoran la riqueza....
+[name="Blaze"]  Estoy Infectada, pero nunca he venido con esas tonterías de 'ay, pobre de mí' o 'los Infectados estamos tan oprimidos'. Nadie quiere oír eso.
+[name="Blaze"]  Pregúntale a cualquiera aquí en los barrios bajos, Infectado o no, nadie quiere oírlo.
+[name="Blaze"]  La intensidad del dolor no importa, solo quisiera que pudiéramos prestar atención al dolor de los Infectados.
+[name="Blaze"]  'Los Infectados también son personas', así de simple. Y no quiero que me miren como a un animalito que da lástima, quiero que me miren de igual a igual.
+[name="Blaze"]  Masacres, segregación, encarcelamiento, trabajos forzados, lo he visto todo, pero ¿qué puedo hacer para ver el fin de todo eso?
+[name="Blaze"]  La coneja blanca hizo lo que yo nunca pude.
+[name="Blaze"]  Me mostró una verdadera lucha a muerte.... El terror que nos haría sentir aunque solo le quedara una fracción de segundo. Esa fortaleza basta para trascender cualquier identidad.
+[name="Blaze"]  Si ahora fuera a luchar contra esos desalmados de los impermeables negros de Lungmen, sería pan comido. Comparados con la coneja blanca, no son nada.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿En serio?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  No. Ya te lo dije. Me estoy muriendo, GreyThroat.
+[name="Blaze"]  ¿Pero luchar hasta la muerte por lo que crees? Ese es un buen final. Lo último en mi lista de cosas por hacer antes de morir.
+[name="Blaze"]  ...Mira a esos dos.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿Quiénes?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  El Dr.{@nickname}  y Amiya.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿Adónde va el Doctor?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  A Rhodes Island, a enterrar a la coneja blanca.
+[name="Blaze"]  Bueno, le dicen entierro, pero en realidad se trata de eliminar el cuerpo para evitar que se cristalice, se convierta en polvo y cause infecciones secundarias. Los Infectados lidiamos con eso todo el tiempo..
+[name="Blaze"]  Al menos, como operadora de Rhodes Island, he llegado a confiar en el Doctor. GreyThroat, ¿viste la mirada del Dr.{@nickname}?
+[name="Blaze"]  Son esos ojos los que me hacen confiar así en alguien.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  La vi.
+[name="GreyThroat"]  ...Aunque creo que la mirada de Amiya sigue dando más miedo.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Porque esos dos van en direcciones distintas.
+[name="Blaze"]  El Dr.{@nickname} va al crematorio de Infectados, y Amiya va a Lungmen, al nuevo cementerio de los Infectados.
+[name="Blaze"]  Por fin entiendo por qué Ace dice que el Dr.{@nickname} vale tanto como Amiya y Kal'tsit
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  Entonces, ¿dónde está Kal'tsit?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Kal'tsit está donde tiene que estar.
+[name="Blaze"]  Bueno, vamos. Como no te vas a ir de Rhodes Island, te lo pediré otra vez: por favor, ayúdame a levantarme.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  ¿Por qué no esperas a que lleguen los médicos?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Porque estoy en muy mal estado. Los operadores de élite... tenemos que vernos más fuertes que esto.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#3",focus=2)] 
+[name="GreyThroat"]  ...Prefieres morir antes que verte mal un minuto.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#3",focus=1)] 
+[name="Blaze"]  ¿Por qué dices cosas que sabes que me van a doler...?
+[name="Blaze"]  ¿Y sabes quién es nuestra médica de apoyo en esta operación? Es Gavial. Esa Gavial. ¡Dijo que se lavaría las manos y vendría enseguida!
+[name="Blaze"]  ¿Qué te parece que te salpique la cara con mi sangre?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  Dame la mano.
+[name="GreyThroat"]  No me gusta la sangre.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  Entonces sugiero que caminemos un poco más rápido...
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=2)] 
+[name="GreyThroat"]  Cierto.
+[name="GreyThroat"]  Si no hubiera salvado a esos niños Infectados, tú no me habrías salvado a mí y yo no habría tenido la oportunidad de cambiar de opinión sobre los Infectados..
+[name="GreyThroat"]  Esa es otra forma en que los Infectados me han inspirado.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1",focus=1)] 
+[name="Blaze"]  ¿Eh?
+[name="Blaze"]  ...Volviste a entenderlo mal.
+[name="Blaze"]  ¿Qué tiene que ver eso con que yo te salvara?
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Lungmen - Zona alta - Oficina del jefe ejecutivo
+[Character]
+[name="Amiya"]  Hola. Tengo una cita con el señor Wei. ¿Puede hacerme pasar?
+[Character]
+[name="Recepcionista"]  Ah, la última reunión del jefe Wei acaba de terminar. Por aquí, por favor, señorita.
+[name="Recepcionista"]  Eh... ¿Usted es...?
+[Character]
+[name="Amiya"]  Amiya. Amiya la Infectada.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background(image="bg_lungmen_o", width=1, height=1)]
+[PlaySound(key="$dooropenquite")]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.8, crossfade=1.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_040")]
+[name="Taihe"]  Con eso, nos despedimos.
+[Character]
+[name="Voz de un anciano"]  Hasta la próxima.
+[PlaySound(key="$d_gen_walk_n")]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_041",name2="avg_npc_040",focus=1)]
+[name="???"]  ¿Qué opinas?
+[Character(name="avg_npc_041",name2="avg_npc_040",focus=2)]
+[name="Taihe"]  He visto sus métodos brutales.
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  En apariencia, todo sigue como siempre. En realidad, todos lo sabemos.
+[Character(name="avg_npc_041",name2="avg_npc_040",focus=1)]
+[name="???"]  Los de su clase siempre son así. Entiendo por qué es él quien protege Lungmen.
+[Character(name="avg_npc_041")]
+[name="???"]  ......
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ......
+[Character(name="avg_npc_041")]
+[name="???"]  ¿Una Infectada? ¿Qué haces aquí?
+[Character]
+[name="Recepcionista"]  Ah, no pretendemos ofender. Ella también es una invitada del señor Wei...
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  No estoy aquí para pedirle nada al señor Wei.
+[Character]
+[name="Recepcionista"]  (Señorita Amiya, ¡al menos apártese un momento...!)
+[Character(name="avg_npc_041")]
+[name="???"]  Tu ropa... indica que eres de Rhodes Island, que trabaja con Lungmen.
+[name="???"]  Los Infectados no deberían quedarse mucho tiempo. Se sabe que Lungmen devora personas.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Gracias por el consejo. Pero este mundo no es exigente a la hora de elegir a quién se come.
+[Character(name="avg_npc_041")]
+[name="???"]  Oh...
+[name="???"]  Entonces debería agradecerte la advertencia.
+[Dialog]
+[Character(name="char_002_amiya_1#7")]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(fadetime=1,block=true)]
+[delay(time=3)]
+[Character(name="avg_npc_041")]
+[name="???"]  ......
+[name="???"]  ¿Sabes quién es ella?
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  ¿Qué estás tramando?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Señor Wei.
+[Dialog]
+[Character]
+[Character(name="char_2005_weiyw_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Wei Yenwu"]  Ah.... Señorita Amiya, imaginé que vendrías. La guerra fue un éxito, y buena parte del mérito es de Rhodes Island.
+[name="Wei Yenwu"]  Ahora Lungmen cumplirá su obligación contractual de proporcionar a Rhodes Island la asistencia comercial necesaria, entre otras cosas....
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  No, gracias, señor Wei.
+[name="Amiya"]  Solo vine a cancelar el contrato.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ¿Disculpa?
+[name="Wei Yenwu"]  ¿Tanto le molesta a Rhodes Island el viejo truco de prometer una cosa y dar otra? Si hice algo indebido, por favor, dilo con franqueza.
+[name="Wei Yenwu"]  Te ofreceré mis más sinceras disculpas, señorita Amiya
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  ........
+[name="Amiya"]  Señor Wei, siempre actúa con tanta cortesía que me deja un poco abrumada.
+[name="Amiya"]  Pero he visto sus fuerzas armadas y sus planes.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  No saques demasiadas conclusiones de la guerra, señorita Amiya. Esto no es una acusación, ¿verdad?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  No, señor Wei. No tengo autoridad para acusarlo. Solo estoy aquí para ocuparme de los trámites posteriores.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ¿Por qué quieres terminar nuestro acuerdo?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Porque he determinado que una asociación con Lungmen no es adecuada para Rhodes Island.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Beneficio mutuo, ¿no es suficiente para una empresa?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Hasta una empresa tiene su propio plan de desarrollo.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ¿Insinúas que Lungmen le debe algo al sector Infectado de tu empresa?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  No. Rhodes Island nunca ha tenido un sector 'Infectado'.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Rhodes Island no lucha solo por los Infectados.
+[name="Amiya"]  No soy solo una Infectada.... También formo parte de la comunidad mundial.
+[name="Amiya"]  Rhodes Island tiene tanta experiencia en tratar con los Infectados porque muchos de nuestros operadores también están Infectados y conocen las vivencias y las circunstancias de esas personas.
+[name="Amiya"]  Pero intentar librar a esta tierra de la amenaza de la Oripatía nunca significó que lucháramos solo por los Infectados.
+[name="Amiya"]  Señor Wei, si cree que somos solo una organización ingenua por los derechos de los Infectados con un destacamento armado.... Me decepcionaría mucho. Sería un grave malentendido.
+[name="Amiya"]  Rhodes Island lucha por todas las personas de este mundo. Usted, nosotros y ellos.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ........
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Lungmen no necesita nuestra ayuda. Al terminar este contrato, Rhodes Island también dejará Lungmen.
+[name="Amiya"]  Rhodes Island ha cumplido con sus obligaciones. Todo está por escrito. Cuando terminemos el acuerdo, todas las cláusulas complementarias perderán su validez junto con él.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Rhodes Island podría aceptar la generosa recompensa de Lungmen como un regalo.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  No hace falta, señor Wei. En Rhodes Island nos interesa más cómo trabajan nuestros socios que su 'recompensa'.
+[name="Amiya"]  Señor Wei, nos ha tratado como un peón en su juego desde el principio. Ahora que el peón demostró su valor, nuestra salida debería ajustarse a sus planes.
+[name="Amiya"]  Sin embargo, señor Wei...
+[name="Amiya"]  ........
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Continúa.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Si solo hubieran manipulado a Rhodes Island, no terminaría este contrato. Por extraño que parezca, puedo comprender la desconfianza mutua entre socios.
+[name="Amiya"]  Es solo que no somos los únicos a quienes Lungmen les oculta la verdad.
+[name="Amiya"]  La L. G. D., los habitantes de Lungmen, los Infectados de los barrios bajos.... Ninguno conoce los métodos turbios que se esconden tras el telón.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  He oído que puedes leer mentes, señorita Amiya.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Puede suponer que no puedo, o que sí.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ¿Puedo tomar tus conjeturas como una advertencia y no como un interrogatorio?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  No voy a dictar la estrategia de Lungmen ni sus planes futuros, señor Wei. Pero tengo la autoridad para impedir que mis operadores participen en ellos.
+[name="Amiya"]  Señor Wei, ya sea un operador de Rhodes Island, un miembro del Movimiento Reunion, un exiliado de Chernobog o un ciudadano de Lungmen...
+[name="Amiya"]  Todos son personas de carne y hueso. No me parece aceptable que sus vidas estén dirigidas por maniobras secretas.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Yo, en cambio, creo que desempeñar un papel es mucho más importante que ser consciente o no de ese papel.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  ...No. Está equivocado.
+[name="Amiya"]  Hay cosas que... quizá para usted, señor Wei, sean demasiado habituales. Igual que, para una persona común, poner en cuarentena a un Infectado es algo normal que no merece discusión.
+[name="Amiya"]  Pero, por muy 'normal' que sea, no debería tratarse como algo 'normal'.
+[name="Amiya"]  Solo porque algo nos ha pasado suficientes veces, nos acostumbramos, ¿y eso lo vuelve aceptable...? No tiene sentido.
+[name="Amiya"]  De lo contrario, aunque erradiquemos la Oripatía, nuestros conflictos no disminuirán ni se calmarán.
+[name="Amiya"]  Simplemente se usarán para encarcelar y atormentar a otro grupo de personas... Solo que ya no serán los llamados 'Infectados'.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ¿Es una petición... o simplemente un ideal?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Es mi criterio.
+[name="Amiya"]  Señor Wei, hay algo más que debo decir.
+[name="Amiya"]  ——Los seres vivos no son peones. Las personas son personas.
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ¿Juegas al ajedrez, señorita Amiya?
+[Character(name="char_002_amiya_1#7",name2="char_2005_weiyw_1",focus=1)]
+[name="Amiya"]  Señor Wei...
+[name="Amiya"]  ¿Juega con las negras o con las blancas?
+[Dialog]
+[Character]
+[PlaySound(key="$dooropenquite")]
+[delay(time=1)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(name="char_010_chen_1#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ch'en"]  ¡¿Wei Yenwu, qué has hecho?!
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#2",focus=1)]
+[name="Wei Yenwu"]  Oficial Ch'en, tengo una invitada.
+[Character(name="char_002_amiya_1#6", name2="char_010_chen_1#2", focus=2)]
+[name="Amiya"]  ¿Oficial Ch'en?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ¡¿Qué has hecho?! ¿Fuiste tú?
+[name="Ch'en"]  No, solo pudiste ser tú.... Solo puedes ser tú.
+[name="Ch'en"]  La rata y su astuto padre no son más que un engaño. Solo tú te atreverías a ordenar esto.
+[name="Ch'en"]  Pensé que, al derrotar a Reunion y volver a unir a toda la gente de Lungmen, acabaríamos superando esto. Hasta podríamos resolver los malentendidos entre los habitantes de Lungmen....
+[name="Ch'en"]  Nunca imaginé... pero debí hacerlo.
+[name="Ch'en"]  Una vez más te reafirmas como el amo de Lungmen. Como siempre lo fuiste.
+[name="Ch'en"]  Pero aun así.... ¿Cómo...? ¿Cómo pudiste hacer algo así?
+[name="Ch'en"]  ¿Derribas todos los obstáculos? ¿Quemas todo a tu paso? ¿Ante qué te dignas inclinar la cabeza?
+[name="Ch'en"]  Sé lo que todos ustedes piensan de los Infectados. ¡¿Pero por qué?! ¿Por qué....? No es solo...
+[name="Ch'en"]  ........
+[name="Ch'en"]  Ni siquiera te atreves a asumir la responsabilidad.
+[name="Ch'en"]  Borrar el nombre, borrar el rastro, borrar la orden, cubrir todas tus huellas.
+[name="Ch'en"]  Wei Yenwu, tú y Lin deberían intercambiar razas.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  Hablas sin pensar.
+[name="Wei Yenwu"]  Superintendenta Ch'en, no tengo idea de a qué te refieres. Espero que tu explicación sea convincente.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ........
+[name="Ch'en"]  Bien, entonces iré al grano.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  ¿Mataste al padre de Talulah?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  ...¿Oficial Ch'en?
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  ¿Obligaste a nuestra madre a casarse con ese cobarde?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  ¿Quién te metió esas ideas en la cabeza?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ¿Por qué no intentas adivinar?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  Por favor, cuida tu tono de voz.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ¿El señor Wei, que controla todo en Lungmen, de pronto se da cuenta de que el secreto que ha ocultado durante años dejó de ser un secreto hace mucho?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  Oficial Ch'en, recuerda cuál es tu lugar. ¡Guardias!
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Me lo dijo Talulah.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  ........
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Por supuesto, todo lo que Talulah sabía era algo que muy pocos conocían desde el principio.
+[name="Ch'en"]  Estás enojado porque sabes que esto podría amenazar tu gobierno.... Ese viejo, ese duque de Kashchey, ha estado en tus pesadillas desde el principio.
+[name="Ch'en"]  Y nunca has sentido ni un poquito de pena por Talulah, ¿verdad?
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  Oficial Ch'en, no especules sobre hechos que no tienes autorización para conocer ni confíes en información de fuentes desconocidas.
+[name="Wei Yenwu"]  Estás cansada.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Por supuesto que no confío en ese viejo duque! ¡Casi destruyó todo Lungmen y fue él quien secuestró a Talulah!
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#2",focus=1)]
+[name="Wei Yenwu"]  Entonces...
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Pero lo recuerdo bien.... Era un día soleado. Esa noche no había luna, solo unas pocas estrellas.
+[name="Ch'en"]  El viejo agarra a Talulah y se para al otro lado de un puente roto.
+[name="Ch'en"]  Y detrás de ti....
+[name="Ch'en"]  Detrás de ti hay una multitud de personas con impermeables negros.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=1)]
+[name="Wei Yenwu"]  ........
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  Confío en Talulah. Siempre he confiado en ella. Sé que también pueden mentirle, por supuesto. ¡Pero mira la clase de persona que eres!
+[name="Ch'en"]  ¡Sacrificarías cualquier cosa para conseguir lo que quieres!
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#2",focus=1)]
+[name="Wei Yenwu"]  ¡Ch'en Hui-chieh!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡Quieres limpiar los barrios bajos, incluso destruirlos! Tantos habitantes de Lungmen, tantos que confiaban en nosotros, tantos que nos apoyaron todo este tiempo...
+[name="Ch'en"]  ¿Es porque los Infectados no cuentan como ciudadanos de Lungmen? ¿Porque no pueden pagar un lugar en tus edificios altos? ¿O porque algún día la gente de los barrios bajos vivirá en paz con los Infectados?
+[name="Ch'en"]  ¿De verdad estás protegiendo Lungmen? ¿No eres tú quien amenaza a esta ciudad y a su gente?
+[name="Ch'en"]  ¡No creas que puedes poner a un par de ratas delante de ti y salirte con la tuya!
+[name="Ch'en"]  ¡Los Lin no se atreverían a hacer esto sin tu permiso!
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#2",focus=1)]
+[name="Wei Yenwu"]  Señorita Ch'en.
+[name="Wei Yenwu"]  No sabes nada...
+[name="Wei Yenwu"]  De lo que he hecho por Lungmen.
+[Character(name="char_2005_weiyw_1",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ......
+[name="Ch'en"]  Lo que siempre me ha molestado más de ti es esa actitud de tener que apretarlo todo entre tus manos sucias.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[stopmusic(fadetime=2)]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Kal'tsit"]  Si ustedes dos pudieran dedicarme aunque fuera un instante, quisiera que escucharan un mensaje.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#6", focus=2)]
+[name="Amiya"]  ¿Dra. Kal'tsit?
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1#6", focus=1)]
+[name="Kal'tsit"]  Mira tu terminal. Te envié los detalles.
+[Character(name="char_003_kalts_1", name2="char_002_amiya_1", focus=2)]
+[name="Amiya"]  Ah.... de acuerdo.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ...¿Qué?
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]  No recuerdo haberle dado permiso para entrar en mi sala, doctora de Rhodes Island.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_2006_weiywfmzuki_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Fumizuki"]  Yo la dejé entrar.
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ......
+[Character(name="char_2006_weiywfmzuki_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Fumizuki"]  Después de tantos años, ¿por qué sigues siendo así....?
+[name="Fumizuki"]  ¿No te cansas de ocultárselo todo y hacerlo todo tú solo?
+[name="Fumizuki"]  Escucha a nuestra invitada. Recibimos el mismo mensaje. Podrías haberlo sabido tres minutos antes.
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]  Muy bien, Dra. Kal'tsit. Adelante.
+[Character(name="char_003_kalts_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Kal'tsit"]  La comandante en jefe del enemigo no estaba presente cuando eliminamos a Reunion en Lungmen.
+[PlayMusic(intro="$calamity_intro", key="$calamity_loop", volume=0.8, crossfade=1.5)]
+[name="Kal'tsit"]  Simplemente porque estaba en Chernobog.
+[name="Kal'tsit"]  Nos observaba, ya fuera con calma o con gran consternación... Pero no le prestamos ninguna atención.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_12",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=0, yTo=0, xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=10, block=false)]
+[name="Kal'tsit"]  Y ahora, una parte de Chernobog, concretamente su núcleo...
+[name="Kal'tsit"]  ...se acerca a Lungmen.
+[name="Kal'tsit"]  En treinta y seis horas, el núcleo urbano de Chernobog chocará contra Lungmen.
+[Character(name="char_003_kalts_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  Eso es una insignificancia. Lungmen tiene sus métodos para defenderse de ciudades nómadas y naves de guerra. Un simple núcleo urbano no es motivo de preocupación. Ni siquiera tenemos que....
+[name="Wei Yenwu"]  ........
+[Character(name="char_003_kalts_1",name2="char_2005_weiyw_1",focus=1)]
+[name="Kal'tsit"]  ¿Nos entendemos, jefe Wei?
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Character(name="char_003_kalts_1",name2="char_2005_weiyw_1",focus=2)]
+[name="Wei Yenwu"]  ...¿Ha empezado a...
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  ¿Emitir códigos de identificación urbana sin parar?
+[Character(name="char_2005_weiyw_1")]
+[name="Wei Yenwu"]  No.
+[Character(name="char_003_kalts_1")]
+[name="Kal'tsit"]  Sí, su intuición, o suposición, es correcta.
+[name="Kal'tsit"]  El núcleo urbano ha estado transmitiendo códigos sin parar. Todas las subciudades de Lungmen ya los han recibido.
+[name="Kal'tsit"]  Los códigos dicen——
+[name="Kal'tsit"]  'Esta ciudad pertenece a Ursus.'
+[stopmusic(fadetime=3)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=3, block=true)]
+[Background]
+[Character(fadetime=0)]
+[Image(image="avg_ep06",x=0, y=0, xScale=1, yScale=1, fadetime=0, screenadapt="coverall")]
+[Blocker(a=0, fadetime=3, block=false)]
+[delay(time=5)]
+[Image(fadetime=2)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

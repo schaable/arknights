@@ -1,0 +1,720 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 3 (antes)
+[Background(image="bg_undergroud_n",screenadapt="coverall",fadetime=3,block=true)]
+[delay(time=3)]
+[PlayMusic(intro="$frostnova_intro", key="$frostnova_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_1505_frstar_1#4",fadetime=2,block=true)]
+[Delay(time=4)]
+[Character]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Ella no.... se ve bien...
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  Los cristales de Originium que flotan en el aire a su lado.... ¿Cómo es posible?
+[Character(name="char_002_amiya_1#7")] 
+[name="Amiya"]  ¡Es disociación por repulsión...!
+[Character(name="char_017_homura_3#9")] 
+[name="Blaze"]  ¿Los cristales de Originium atravesaron su piel para formar cristales de hielo negro con las moléculas de agua del aire?
+[name="Blaze"]  ¿Atravesaron....? ¡¿Le atravesaron la piel?!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ........Mierda........ ¡Mierdaa!
+[Character(name="char_017_homura_3#6",name2="char_002_amiya_1#7",focus=2)] 
+[name="Amiya"]  ¡Blaze!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡¿No le duele?! ¡¡¿Eso no le duele?!!
+[name="Blaze"]  ¿No sientes dolor, coneja blanca?
+[name="Blaze"]  Basta... Ya basta... ¿Por qué haces esto? ¡Detente!
+[Dialog]
+[Character(name="char_002_amiya_1#4")] 
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=30, randomness=30, fadeout=true, block=false)]
+[PlaySound(key="$flashback", volume=0.8)]
+[PlaySound(key="$e_atk_arrow_h", volume=0.8, Delay=0.4)]
+[PlaySound(key="$flashback", volume=0.8, Delay=0.3)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[delay(time=0.7)]
+[name="Amiya"]  Mmmng..... ¡Nnnng!
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=1)] 
+[name="Blaze"]  ¿Amiya? No me gusta esa cara que pones.... ¡Espera!
+[name="Blaze"]  ¡Amiya, no lo hagas! ¡No entres en su mente!
+[Character(name="char_002_amiya_1#4")] 
+[name="Amiya"]  Yo no... ¡No estoy usando Artes! Pero sus emociones.... ¡Sus emociones están entrando en mi conciencia...!
+[Character(name="char_1505_frstar_1#4")]
+[PlaySound(key="$d_gen_walk_n")]
+[name="FrostNova"]  ........
+[name="FrostNova"]  Los estaba esperando.
+[name="FrostNova"]  Quieren matar a la comandante de Reunion, ¿verdad?
+[name="FrostNova"]  Ahora está frente a ustedes.
+[name="FrostNova"]  Aquí tienen a su objetivo. Ardan, ardan con fuerza.
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¿Arder...?
+[Character(name="char_002_amiya_1#7")] 
+[name="Amiya"]  ¿Eso es....? ¡Sus emociones...!
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]   ¡Equipo, atentos!
+[name="Blaze"]   ¡FrostNova, no hace falta que gastemos saliva aquí!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Lungmen expulsó a los Infectados sin preocuparse por adónde podían ir. No vendrán.
+[name="FrostNova"]  Aunque aún quedaban miles de Infectados en la ciudad.... Lungmen los abandonó a su suerte.
+[name="FrostNova"]  Nadie interferirá en nuestra pelea.
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ¿Tantos de nosotros.... contra ti sola?
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Qué otra opción hay?
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#6",focus=1)]
+[name="Blaze"]  Sinceramente, estamos un poco en desventaja numérica. Nadie debería ser tan idiota como para enfrentarse de frente a una avalancha.
+[name="Blaze"]  Aunque, pensándolo bien, ¿creo que saldría ganando contra una avalancha?
+[name="Blaze"]  Pero tú eres como.... como si todo el frío del mundo se concentrara en un solo punto.
+[name="Blaze"]  Pensé que tu Yeti Squad llevaba tus habilidades al límite, haciendo que tus Artes fueran más poderosas y eficaces.
+[name="Blaze"]  Me equivoqué. Ellos no te hacían más fuerte.
+[name="Blaze"]  Tus Artes los hacían más fuertes a ellos.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Mientras mis hermanos y hermanas estén conmigo, no puedo arriesgarme a lastimarlos liberando todo mi poder.
+[name="FrostNova"]  Pero ahora. Todos están muertos.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Ya no queda ningún ser vivo a mi alrededor.
+[Dialog]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=3, block=false)]
+[Background(image="bg_undergroud_f",screenadapt="coverall",fadetime=3,block=true)]
+[delay(time=3)]
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ¡Hmm!
+[name="GreyThroat"]  La temperatura bajó muchísimo....
+[name="GreyThroat"]  ¡Esto es malo! Con una temperatura tan baja.... ¡mis instrumentos fallan!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Ya no tengo ningún motivo para contener el invierno que llevo dentro.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ¿Qué demonios? ¿Reunion tiene su propia Catástrofe andante?
+[name="Blaze"]  ¿Cuál es la temperatura más baja que se ha alcanzado con las Artes de Originium? Tengo la impresión de que ahora mismo está batiendo un récord tras otro...
+[name="Blaze"]  FrostNova, te lo pregunto otra vez, ¿hablas en serio?
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  ¿Algo más que quieras decir?
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  Sí.
+[name="Blaze"]  ——Ya basta, coneja blanca, te vas a morir.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Hmph.
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ¡De verdad te vas a morir! ¡Ya eres lo bastante fuerte! ¡No tienes que exigirte tanto!
+[name="Blaze"]  ¡No tienes que hacer esto para conseguir una pelea! ¡Si quieres pelear, después pelea todo lo que quieras!
+[name="Blaze"]  ¡No quiero ver a Infectados matándose entre sí!
+[name="Blaze"]  ¡No hay razón para que luchemos a muerte aquí!
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  No.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Blaze!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Prepárense!
+[name="Blaze"]  ¡Pfff!
+[Dialog]
+[Character]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=1, r=255, g=255, b=255, fadetime=0.3, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=2, block=true)]
+[Character(name="char_017_homura_3#9")] 
+[name="Blaze"]  Me congeló las uñas. Se están agrietando.
+[name="Blaze"]  ¿De verdad quieres matarnos?
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Tengo un motivo.
+[name="FrostNova"]  Como comandante, perdí.
+[name="FrostNova"]  ——pero como guerrera, sigo en la lucha.
+[Dialog]
+[Character]
+[Character(name="char_002_amiya_1#7")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Amiya"]  ...Amiya-1, Blaze-4, todas las unidades, ¿me reciben?
+[name="Amiya"]  Salgan de la zona. Ahora.
+[name="Amiya"]  ¡Tú también, Gavial!
+[name="Amiya"]  ¡Porque no podrás volver a salvarnos si no sales ahora!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¿Quién es el mejor francotirador de nuestra escuadra?
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ........Yo.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#4",focus=1)] 
+[name="Blaze"]  Podrías morir. ¿Estás segura de que quieres ofrecerte?
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#4",focus=2)] 
+[name="GreyThroat"]  Estoy segura. Soy la mejor, en este momento.
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  Bien, GreyThroat, tú te quedas. Los demás, salgan de una maldita vez.
+[name="Blaze"]  ¡Rápido!
+[Decision(options="¿Por qué retiraste a tu equipo en una batalla decisiva?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Contra FrostNova, la cantidad de escuadras no importa. No tienen cómo protegerse. Y ella puede matar en un instante.
+[name="Blaze"]  No hay mucho que hacer, ni siquiera con alguien tan hábil como Rangers. El problema no es la puntería, sino los materiales.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  Parece que mi ballesta ya es inútil.
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#4",focus=1)]
+[name="Blaze"]  Aguantará un poco más. Pero tú decides si sirve o no....
+[name="Blaze"]  Si por mí fuera, le dispararía unas cuantas veces con los cañones principales de Rhodes Island. Eso ayudaría bastante.
+[name="Blaze"]  O haría aparecer una docena de equipos de asalto para llenarla de munición y Artes y ver cuánto aguanta.
+[name="Blaze"]  En algún momento se le agotarán las fuerzas. Pero... quizá no antes que a nosotros.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)] 
+[name="Amiya"]  ¿Trajiste un torniquete?
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)] 
+[name="Blaze"]  Deberías preguntarme si traje anticoagulantes, de los que no fallan.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)] 
+[name="Amiya"]  Blaze....
+[name="Amiya"]  ...Antes preguntaste por qué FrostNova podía soportar el dolor de los cristales de Originium atravesándole la piel.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)] 
+[name="Blaze"]  ........
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)] 
+[name="Amiya"]  Sé por qué. Puedo sentirlo.....
+[name="Amiya"] Podía soportarlo porque el dolor que llevaba dentro era peor... Varias veces peor.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ........
+[name="Amiya"]  Ahora, Doctor, tú también tienes que irte.
+[Decision(options="No.;No.;No.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]  ¡Doctor!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+...¿Quieres seguir hasta el final...?
+...¿Ser un Doctor digno de confianza...?
+[Dialog]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Decision(options="Quiero seguir hasta el final.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)] 
+[name="Blaze"]  ...Amiya.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)] 
+[name="Amiya"]  Yo... El Dr. {@nickname} está.... decidido.
+[Character(name="char_1505_frstar_1#4")]
+[PlaySound(key="$d_gen_walk_n")]
+[name="FrostNova"]  Doctor de Rhodes Island.
+[name="FrostNova"]  Tu decisión no les hará ningún favor.
+[name="FrostNova"]  Entonces, ¿por qué lo haces?
+[Character]
+[Dialog]
+[Decision(options="Te lo dije, puedes venir a Rhodes Island.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Y lucharé hombro a hombro con mis operadores.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Entiendo.
+[name="Amiya"]  Blaze, GreyThroat, Dr. {@nickname}.
+[name="Amiya"]  Será una batalla difícil.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  Jum. Je, je.
+[name="Blaze"]  ¡Mira, coneja blanca, esos son nuestro Dr. {@nickname} y Amiya!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Ah....
+[name="FrostNova"]  ...No hagan esto...
+[Character(name="char_1505_frstar_1#3")]
+[name="FrostNova"]  Da igual.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Están listos?
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Empecemos!
+[name="Blaze"]  ¡Adelante! ¡Explosión!
+[Dialog]
+[Character]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Delay(time=1)]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Un buen ataque.
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ——¿Hojas de hielo?
+[name="Blaze"]  ¡Pfff!
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Gatita, ¿crees que soy una hechicera.... tan frágil?
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ¿Hablas en serio?
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Las corrientes de calor que se retuercen en los dientes de tu sierra no pueden con mi frío. No puedes detener mi escarcha.
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  No te subestimé, pero no pensé....
+[name="Blaze"]  Mi sierra puede atravesar la muralla de una ciudad, ¿y tú puedes bloquearla?
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Para mí, tus movimientos, tu fuerza, ni siquiera cuentan.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Ahora vamos por la garganta.
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¡Aire! ¡Compresión! ¡Demolición!
+[Character]
+[Dialog]
+[Character(name="char_1505_frstar_1#5")]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=2, block=true)]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  *Tos*, jajajajaja, *tos*.... ¡Pfff! ¡Eso estuvo cerca, casi me atraviesa la yugular una hoja de hielo!
+[name="Blaze"]  Ja, así es. Eres una guerrera, igual que yo.
+[name="Blaze"]  ¿Qué hago, Amiya? Se me están acabando las ideas.
+[name="Blaze"]  Es hora de que me releves.
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  Amiya... Tengo el dedo demasiado frío para apretar el gatillo.
+[name="GreyThroat"]  Tenemos que terminar esto rápido.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ........
+[name="Amiya"]  (¡Sus Artes de Originium son cien veces más poderosas que en las ruinas...!)
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  (¡Y todavía tiene más trucos!)
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  (No será suficiente.... ¡Si no aflojo mis anillos, todos morirán congelados!)
+[name="Amiya"]  FrostNova--
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Ni lo pienses.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Eh?
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[CameraShake(duration=1, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  ¿Mi dedo?
+[name="Amiya"]  Ugh.... ¡Gah!
+[Character(name="char_002_amiya_1#6",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Vi toda tu batalla contra Talulah. Ajustar esos anillos potencia tus Artes.
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1#4",focus=1)]
+[name="Amiya"]  Los diez anillos, todos.... ¿Congelados?
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Eres demasiado infantil para ser una guerrera.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ¿Así que enfriaste unos cuantos anillos? Vaya que hablas de más, ¿no?
+[name="Blaze"]  (¿Eh? ¿Qué...? ¡¿Subí tanto el calor y no se derriten en absoluto?!)
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Blaze.... Basta, no desperdicies sangre. Esto es..... ¡Esto es un Arte de Originium muy poderoso y muy preciso...!
+[name="Amiya"]  La corriente fría arrastró los cristales de Originium y nos envolvió cuando entramos en la zona.
+[name="Amiya"]  ¡Nos alcanzó antes de que tus corrientes de calor pudieran interrumpirla, sin que siquiera lo notáramos!
+[name="Amiya"]  Mmmf.... ¡Mis Artes no pueden atravesarlo!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  La batalla empezó en cuanto pusieron un pie en esta sala.
+[name="FrostNova"]  Estos diez anillos de escarcha absorberán tu calor corporal y restringirán tus Artes de Originium. Cuanto más poder uses contra ellos, más fuertes y fríos se volverán los cristales de hielo.
+[Character(name="char_1505_frstar_1#3")]
+[name="FrostNova"]  ........
+[name="FrostNova"]  Patético.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Una erupción? ¿Energía acumulada? ¿Reservas?
+[name="FrostNova"]  Intentar derrotarme con unos cuantos trucos.... ¿Saben a qué se enfrentan?
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡GreyThroat, virote perforante!
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ¡Entendido! ¡Seis disparos, lista!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  La Talulah que conocí planearía cómo acabar con ustedes mucho antes de que todo comenzara.
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Compresión de aire! ¡Fuego!
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ¡Disparo!
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0.1, r=1, g=1, b=1,  fadetime=0.25, block=true)]
+[delay(time=0.5)]
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.25, block=true)]
+[delay(time=0.3)]
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.05, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Y ahora Rhodes Island es como estos virotes....
+[Dialog]
+[Blocker(a=0.5, r=0.95, g=0.95, b=0.95, fadetime=1, block=true)]
+[delay(time=2)]
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  Qu....
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ¿Qu...? ¿Qué? ¿Por qué el virote...? ¿Se congeló en el aire?
+[Dialog]
+[Character(name="char_1505_frstar_1#4")]
+[Blocker(a=1, r=0.95, g=0.95, b=0.95, fadetime=0.2, block=true)]
+[PlaySound(key="$bottlebroken")]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.5, block=false)]
+[name="FrostNova"]  Realmente patético.
+[delay(time=1)]
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  (¡¿Lo desvió con sus corrientes de aire y luego lo rompió con el frío?!)
+[name="Blaze"]  (GreyThroat, ¿de qué están hechas tus flechas?)
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  (Son las estándar de Rhodes Island, un compuesto de fibra de carbono y aluminio.)
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  (Ay, no. Ugh, estamos en problemas.)
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Incluso algo vergonzoso.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  (Lo sepa o no, sus Artes han llegado a un nivel muy por encima de todo lo que los malditos académicos discuten hoy en día.)
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Basta con apretar un poquito.... Y se deshacen.
+[name="FrostNova"]  Piénsenlo.
+[name="FrostNova"]  Yo solo soy la líder del Yeti Squad. Reunion está bajo el control de esa mujer llamada Talulah, que los interceptó en Chernobog y mató a sus amigos.
+[name="FrostNova"]  ¿Qué creen que es Talulah...? ¿La líder de Reunion, la mesías de los Infectados?
+[Dialog]
+[Character]
+[Decision(options="¡No se ganó el título de mesías!;........;No existe tal cosa.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Hmph.
+[name="FrostNova"]  Sea cual sea la imagen que tengan de ella, si fuera una especie de 'mesías', el viejo y yo no estaríamos al frente de 'Reunion'.
+[name="FrostNova"]  Primero fue una oficial militar, luego una guerrera y, por último, una líder.
+[name="FrostNova"]  Pero nos traicionó.
+[name="FrostNova"]  La guerrera más decidida y comprometida que he conocido era en realidad alguien con una identidad falsa...
+[name="FrostNova"]  Y los últimos enemigos que le quedan son personas como ustedes, sin determinación, que nunca tuvieron que mirar a la muerte a la cara.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  Cuida tu tono, coneja blanca. No eres la única que se juega la vida.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Tú también llevas remordimiento en la mirada.
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ¡No tienes que decírmelo!
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  No estás lista para aceptar sus muertes.
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ¡Ya basta!
+[Dialog]
+[Character(name="char_017_homura_3#6")] 
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[Character(name="char_1505_frstar_1#5")]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_chixiaobadao")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_1505_frstar_1#3")]
+[name="FrostNova"]  *Tos*, jaja, *tos*....
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  ¿Estoy lista yo?
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  *Tos*.... ¡*Tos*!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Lo he pensado tantas veces, los he visto morir tantas veces en mis pesadillas, pero nunca pensé...
+[name="FrostNova"]  A ti te pasa lo mismo, gatita. Lo veo.
+[name="FrostNova"]  ——
+[name="FrostNova"]  'Imaginé mi muerte trágica, pero nunca pensé que sería tan solitaria.'
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ........
+[name="Blaze"]  Tú tenías hermanos. Yo también.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Todos los operadores de Rhodes Island que lucharon contra Talulah en Chernobog fueron muy heroicos.
+[name="FrostNova"]  El que llamaban Ace era un guerrero con una tenacidad que pocas veces he visto en mi vida. Luchaba con una emoción que pocos guerreros tienen.
+[name="FrostNova"]  ...'Tristeza.'
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  Todavía no tenemos la confianza suficiente como para que me sienta cómoda hablando contigo de mis antiguos compañeros de batalla.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Solo a un luchador que reflexiona sin cesar sobre sus batallas le preocuparía eso. Era un buen guerrero.
+[name="FrostNova"]  Igual que tú.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  Pff.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Murió solo.
+[name="FrostNova"]  ¿Te duele haberlo perdido?
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  Por supuesto.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  ¿Lamentas no haber tenido la oportunidad de salvarlo?
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ¡Por supuesto que sí!
+[Character(name="char_017_homura_3#6",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  ¿No vas a preguntarle a nadie?
+[name="FrostNova"]  Pregunta.
+[name="FrostNova"]  Haz esa pregunta que no sabes cómo formular, que no sabes a quién hacerle.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  Tú.....
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  '¿Por qué?'
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1#4",focus=1)]
+[name="Blaze"]  ........
+[Character(name="char_002_amiya_1#4")]
+[CameraShake(duration=0.3, xstrength=10, ystrength=10, vibrato=30, randomness=30, fadeout=true, block=false)]
+[PlaySound(key="$flashback", volume=0.8)]
+[PlaySound(key="$e_atk_arrow_h", volume=0.8, Delay=0.4)]
+[PlaySound(key="$flashback", volume=0.8, Delay=0.3)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.1, block=true)]
+[Blocker(a=0.1, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[name="Amiya"]  (.......¡Qué emociones tan fuertes.... FrostNova!)
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Por qué?
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  ¿Por qué no estuve ahí? ¿Por qué no fui más fuerte? ¿Por qué no lo impedí?
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.2, block=true)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.25, r=1, g=1, b=1, fadetime=3, block=true)]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  Ugh.... ¡La temperatura sigue bajando!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Quédense a mi lado! ¡Su frío es tan intenso que apenas puedo mantener caliente el aire que me rodea!
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ........
+[name="FrostNova"]  ...¿Por qué?
+[name="FrostNova"]  ¿Por qué caí al suelo cuando mis hermanos y hermanas más me necesitaban?
+[name="FrostNova"]  Todos son unos tontos. Unos tontos que solo saben ayudarse entre sí, que solo quieren sobrevivir, que solo quieren un lugar donde vivir.
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  ...¿Por qué ni siquiera puedo cumplir los deseos de un puñado de idiotas?
+[name="FrostNova"]  ¿Por qué Ursus es tan cruel con nuestra gente y tan insensible con los Ursus comunes?
+[name="FrostNova"]  ¿Por qué esa pequeña llama que podía encender el mundo tiene que apagarse en esta tierra extranjera?
+[name="FrostNova"]  ¿Por qué desperdicié más vidas en la guerra que libramos para acabar con el mal?
+[Character(name="char_1505_frstar_1#3")]
+[name="FrostNova"]  *Tos*, *tos*.... Unf, *tos*, ¡*tos*...!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Unf.... Ugh....
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  ¿Por qué entregamos nuestras vidas, *tos fuerte*, solo para lograr una mentira?
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Por qué...? ¿Por qué este mundo no me da un poco más de tiempo?
+[name="FrostNova"]  'Los Infectados deben estar orgullosos de lo que son y usar los medios más sencillos para arrebatarle la justicia al mundo'....
+[name="FrostNova"]  Al principio, lo veía solo como una parte del ideal de Reunion.
+[name="FrostNova"]  Y sí, les dio fuerza a los Infectados. Dejaron de verse como carne de cañón del Imperio....
+[name="FrostNova"]  Pero ahora me doy cuenta de que las creencias que Talulah nos enseñó, las ideas que necesitan el apoyo de la gente y los objetivos que deben reafirmarse y corregirse constantemente, todo eso desapareció.
+[name="FrostNova"]  Solo provocaciones. Solo permisividad. Nos lanzaron a las batallas más duras sin darnos voz en las filas, y todo llegó demasiado pronto....
+[name="FrostNova"]  Si todo esto es obra de Talulah, entonces nos engañó a todos desde el principio.
+[Dialog]
+[Character]
+[Decision(options="¡Puede que los haya engañado!;........;Las cosas muchas veces no son lo que parecen.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Si está dispuesta a llevar a los Infectados hacia el más oscuro de los futuros.... Para llevar a cabo su plan más perverso...
+[name="FrostNova"]  Entonces su maldad debe ser destruida.
+[name="FrostNova"]  Pero mis hermanos y hermanas, los innumerables Infectados y no infectados que murieron....
+[name="FrostNova"]  Nada puede traerlos de vuelta.
+[name="FrostNova"]  ...¿Qué la hizo cambiar así?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Ugh.... ¡Ugh...!
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  ¡No debería ser así, nunca debió ser así!
+[name="FrostNova"]  ¡Mi gente.... Mis hermanos y hermanas!
+[name="FrostNova"]  ——
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=0.5, block=true)]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=10, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.35, r=1, g=1, b=1, fadetime=3, block=true)]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Amiya
+[name="FrostNova"]  ¿Lo oyes, Amiya?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ¡FrostNova..!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  La corriente fría es demasiado fuerte.... ¡Hasta puede darle forma!
+[name="Blaze"]  ¡Está barriendo mi corriente de calor!
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  ¿Basta el frío para enfriar tu cuerpo? ¿Basta la muerte para hacerte flaquear?
+[name="FrostNova"]  ¡No lo harás, Amiya, y no puedes hacerlo!
+[name="FrostNova"]  Puedes leer mentes, ¿no, conejita?
+[name="FrostNova"]  ¡Entonces lee ahora mi rabia, el corazón que la amargura ha oprimido y que ha hervido en mi pecho durante más de una década, pero que nunca ha dejado de latir!
+[name="FrostNova"]  ¡Léelo, Amiya! ¡Léelo bien!
+[name="FrostNova"]  ¡Cuánta ira hay en este corazón, por los seres queridos muertos, por la corrupción de Ursus, por los Infectados, por el pueblo de Ursus, en este corazón que no se detendrá, que no morirá!
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ........
+[name="Amiya"]  ¿Alguna vez la odiaste, señorita FrostNova?
+[Character(name="char_1505_frstar_1#3")]
+[name="FrostNova"]  ...*Tos*.
+[name="FrostNova"]  Je.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ........
+[name="FrostNova"]  Nunca la odié.
+[name="FrostNova"]  Aunque ella haya causado todo este dolor de hoy, nunca la he odiado.
+[name="FrostNova"]  ¿Qué nos aporta el odio a ti y a mí?
+[name="FrostNova"]  Solo siento una rabia infinita y ardiente contra este planeta despreciable.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ......
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Y tú?
+[name="FrostNova"]  ¿No sientes esa ira en tu corazón?
+[name="FrostNova"]  ¿No tienes familiares que murieron de Oripatía? ¿Algún amigo que murió por la indiferencia de este mundo?
+[name="FrostNova"]  ¿No has perdido a las personas de las que dependes para sobrevivir, para tener un motivo para vivir?
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ........
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Solo proclamar cierta filosofía, solo adoptar cierto Arte, solo organizar unos cuantos equipos....
+[name="FrostNova"]  ¿Bastará eso para derrotar a Talulah?
+[name="FrostNova"]  Es hora de despertar de esos sueños fantasiosos.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ——
+[name="Amiya"]  Lo entiendo, señorita FrostNova.
+[name="Amiya"]  Sé lo que es todo eso que acaba de inundar mi mente.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Qué impulsa a Rhodes Island? ¿Qué los motiva a seguir luchando?
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Justo enfrente! ¡Una enorme corriente fría! ¡Tiene... más o menos... forma de daga!
+[name="Blaze"]  Si esto sigue así, tendré que dejar mi espalda desprotegida y reunir la corriente de calor frente a mí como un escudo....
+[name="Blaze"]  Pero su corriente fría le quitaba al aire la vibración de sus moléculas. ¡Aunque lograra formar el escudo, no podría mantenerlo por mucho tiempo!
+[name="Blaze"]  ¡Vamos, Doctor, alguna idea debes tener!
+[Dialog]
+[Character]
+[Decision(options="¡Como no podemos romperlo, tendremos que resistir!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ¡Eso es como no decir nada!
+[Character(name="char_017_homura_3#5",name2="char_367_swllow_1#4",focus=2)] 
+[name="GreyThroat"]  No... El Doctor tiene razón.
+[name="GreyThroat"]  A FrostNova no le queda mucha vida. Si resistimos, ganamos.
+[Character(name="char_017_homura_3#6",name2="char_367_swllow_1#4",focus=1)] 
+[name="Blaze"]  ¿De qué hablas? ¡Si hacemos eso, morirá!
+[Dialog]
+[Character]
+[Decision(options="¡Fue su elección y la única oportunidad que nos dejó!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#4")]
+[stopmusic(fadetime=2)]
+[name="FrostNova"]  ¿Y qué hay de sus elecciones?
+[Character(name="char_1505_frstar_1#5")]
+[name="FrostNova"]  Frente al mal que debe ser destruido, frente a la traidora que se ha apropiado de los ideales de los Infectados, ¿qué hay en tu corazón? ¿Por qué late?
+[name="FrostNova"]  *Tos*, *tos*.... Si ni siquiera pueden derrotarme, ¿cómo van a enfrentarse a ella? ¿Cómo van a guiar a los innumerables Infectados? ¡¡¡Cómo van a luchar contra este mundo maligno!!!
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#5",focus=1)]
+[name="Amiya"]  FrostNova...
+[name="Amiya"]  Gracias.
+[name="Amiya"]  Pero no puedo enojarme contigo.
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  Tú.....
+[name="FrostNova"]  Estás haciéndome perder el tiempo.
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=1)]
+[name="Amiya"]  No, FrostNova... Sé lo que voy a hacer.
+[name="Amiya"]  En realidad, no puedo leer mentes. Y leer los corazones no significa que pueda comprender a alguien mejor que quienes no tienen esta habilidad.
+[name="Amiya"]  Simplemente no puedo negarme.... No puedo bloquear las emociones que brotan de ti.
+[name="Amiya"]  Que inundan mi mente de dolor y preocupación, y....
+[name="Amiya"]  Rabia.
+[name="Amiya"]  Estás lúcida y tranquila, pero la rabia arde con tanta fuerza que quiero retroceder...
+[name="Amiya"]  Pero no puedo. FrostNova, sé exactamente lo que tengo que hacer. No te rechazaré.
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  ........
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=1)]
+[name="Amiya"]  Señorita FrostNova, lo sentí.
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  ¿Por qué lloras?
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=1)]
+[name="Amiya"]  Yo....
+[name="Amiya"]  FrostNova... Tú.....
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=2)]
+[name="FrostNova"]  No. ¡Sécate las lágrimas! No llorarás frente a tu enemiga.
+[name="FrostNova"]  Amiya, dime tu respuesta.
+[Character(name="char_002_amiya_1#4",name2="char_1505_frstar_1#4",focus=1)]
+[name="Amiya"]  ........
+[PlayMusic(intro="$frostnovaevolution_intro", key="$frostnovaevolution_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Dialog]
+[Character]
+[Decision(options="...Adelante, Amiya", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Dr. {@nickname}...
+[name="Amiya"]  ...Ajá.
+[name="Amiya"]  'Si debemos luchar, lucharemos hasta el final.'
+[name="Amiya"]  Doctor, vamos a luchar contra FrostNova.
+[name="Amiya"]  Solo un bando saldrá de aquí.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Background]
+[Image(image="avg_6_1",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=-30, yTo=0, xScale=1.1, yScale=1.1, duration=10, block=false)]
+[name="FrostNova"]  Sí. Ahora... lucharán contra mí.
+[name="FrostNova"]  Solo uno de nosotros saldrá.
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=1, block=true)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_2",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=30, yTo=0, xScale=1.1, yScale=1.1, duration=10, block=false)]
+[delay(time=1.5)]
+[name="FrostNova"]  Si puedes derrotarme, significa que algunos podrán sobrevivir——
+[delay(time=1)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_undergroud_f",screenadapt="coverall",block=true)]
+[Blocker(a=0.35, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="char_1505_frstar_1#6")]
+[name="FrostNova"]  Estoy dispuesta a unirme a Rhodes Island. Estoy dispuesta a luchar junto a ustedes contra los enemigos de los Infectados, a su manera.
+[name="FrostNova"]  Esta es la carga que debo llevar.
+[Decision(options="Espero que cumplas tu palabra.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Cuando hago una promesa, la cumplo.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Y.... Señorita FrostNova.
+[name="Amiya"]  Los Infectados no necesitan que nadie los guíe.
+[name="Amiya"]  Solo luchamos por las mismas convicciones, no por una sola persona.
+[name="Amiya"]  Nunca por una sola persona.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ——Así es. La corrupción debe ser erradicada. Derrótenme a mí y derroten a Talulah.
+[name="FrostNova"]  ¿Qué eres?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Puedo ser cualquiera.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  ¿Por quién luchas?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Por todos.
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Bien. Amiya...
+[name="FrostNova"]  *Tos fuerte*.... Gracias.
+[name="FrostNova"]  'Hasta el tiempo mismo se congelará aquí.... ♪'
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡El frío se nos viene encima! ¡GreyThroat!
+[Character(name="char_017_homura_3#6",name2="char_367_swllow_1#4",focus=2)] 
+[name="GreyThroat"]  ¡Lista!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Doctor, quédate a mi lado. Intentaré protegerte.
+[Dialog]
+[Character]
+[Decision(options="¡FrostNova!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#4")]
+[name="FrostNova"]  Morirán aquí en combate y apagaré sus fantasías absurdas.
+[name="FrostNova"]  O derrótenme.
+[name="FrostNova"]  ...Derrótenme. Y muéstrenme la esperanza.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

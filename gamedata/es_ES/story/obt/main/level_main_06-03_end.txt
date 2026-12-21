@@ -1,0 +1,176 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 3 (después)
+[Delay(time=1)]
+[Background]
+¿Cuántos hombres han caído ante ti?
+[Dialog]
+[Background(screenadapt="coverall", image="bg_uptown_2",fadetime=2,block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ......
+[Character]
+[name="Miembro de Reunion"]  (Habla en la lengua de Ursus).
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Claro. Te lo traeré de vuelta.
+[Character]
+[name="Miembro de Reunion"]  ...... (Habla en la lengua de Ursus)......?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  No. No voy a Chernobog.
+[name="Faust"]  Descansa.
+[Character]
+[name="Miembro de Reunion"]  ......
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Aquí estarás a salvo.
+[name="Faust"]  Descansa un poco.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+¿Cuántos hombres han caído ante mí?
+[Dialog]
+[Blocker(a=0,fadetime=1, block=true)]
+[Character]
+[stopmusic(fadetime=1)]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_367_swllow_1#2")]
+[name="???"]  ¡Suelta el arma!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_8",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=-20, yTo=0, xScale=1.1, yScale=1.1,  duration=10, block=false)]
+[name="GreyThroat"]  ¿Solo tú...?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ......
+[Character(name="char_367_swllow_1#4",name2="char_1508_Faust_1#1",focus=1)]
+[name="GreyThroat"]  ¡Si te mueves, disparo!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Delay(time=1)]
+[Character(name="char_367_swllow_1#4",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Dispara primero. Después pregunta.
+[Dialog]
+[Character(name="char_1508_Faust_1#1")]
+[Delay(time=0.7)]
+[Character(fadetime=1,block=true)]
+[Delay(time=1)]
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ¿Qué? ¿Él... desapareció?
+[name="GreyThroat"]  No... Vi tu expediente. Eres Faust, uno de sus líderes. ¡Tus Artes no me engañarán!
+[name="GreyThroat"]  Sé que esto es solo un truco óptico. Si disparo, igual terminarás con un virote en la cabeza.
+[Character]
+[name="Faust"]  Te equivocas.
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ——!
+[Dialog]
+[CameraShake(duration=0.2, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Delay(time=1)]
+[Character]
+[name="Faust"]  ¿Puedes predecir mis movimientos?
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ......
+[Character]
+[name="Faust"]  Dos ballesteros, solos tú y yo. Si apretamos el gatillo al mismo tiempo, ambos morimos.
+[name="Faust"]  ¿Cómo te llamas?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Mi nombre en clave es GreyThroat. ¿Cuándo te pusiste detrás de mí?
+[Dialog]
+[Character]
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  La tercera vez que parpadeaste.
+[name="Faust"]  Eres bastante directa...
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Te separaste de tu escuadrón. No estoy aquí para matar a quienes no quieren pelear.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Somos enemigos.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Rhodes Island está aquí para salvar a los Infectados. Te vi ayudándolos.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Ellos eran mis compañeros. Tú eres mi enemiga.
+[name="Faust"]  ¿Cuándo contrató Rhodes Island a una persona tan ingenua?
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Sí, soy ingenua. Solo sé seguir órdenes. Me paralizo cada vez que tengo que tomar una decisión por mi cuenta.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Debes tener cuidado.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  ¡Cuidado con ese dedo!
+[name="GreyThroat"]  Esa ballesta es de un solo disparo. Si esquivo tu virote, estás muerto. No aprietes el gatillo.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=1)]
+[name="Faust"]  Si solo sigues órdenes y dependes de que los demás te digan qué hacer, eso solo puede acabar mal.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  ¿Por qué?
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=1)]
+[name="Faust"]  La mayoría de los borregos que siguen órdenes a ciegas en realidad no dependen de nadie. Simplemente no han empezado a pensar por sí mismos...
+[name="Faust"]  Y los que no tienen un rumbo en la vida son solo máquinas vacías que buscan sentir que han logrado algo y que su existencia tiene sentido.
+[name="Faust"]  Te activas y cumples tu función, introduces un objetivo y lo cumples, hasta que consumes todo lo que te rodea y consumes a quienes sirves.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  No lo haré.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Te falta experiencia.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Vi cómo trataste a los Infectados hace un momento. Estás haciendo lo correcto.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Tu opinión no me importa.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Faust, has estado evitando a la L. G. D. Ni siquiera les has disparado a los que andan solos por aquí. Te he estado observando.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  No confundas mi paciencia con debilidad. Si te hubiera atacado por sorpresa, estarías muerta.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Pero no lo hiciste.
+[name="GreyThroat"]  Estás agotado. Te lo dice una ballestera: tu cuerda está demasiado tensa. Seguro va a romperse. 
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Te lo dice un ballestero: hablas demasiado.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  Tú también has visto a esos... Infectados especiales. Podemos resolver esto juntos.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Faust"]  Tal vez tengas razón.
+[Character(name="char_1508_Faust_1#1",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  ¡Espera!
+[Dialog]
+[Character(name="char_1508_Faust_1#1")]
+[Delay(time=0.7)]
+[Character(fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Faust"]  Pero no hay nada que pueda hacer.
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  (¿Desapareció en cuanto se movió...? ¡No puedo ubicarlo!)
+[name="GreyThroat"]  ......
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ......¿Hm?
+[name="GreyThroat"]  ¿Por qué no me has matado?
+[Character]
+[name="Faust"]  No disparaste. Yo tampoco lo haré.
+[name="Faust"]  ¿Pero la próxima vez? Si tú no me matas, yo te mataré.
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ¡No quiero hacerte daño!
+[Character]
+[name="Faust"]  Qué lástima.
+[name="Faust"]  Supongo que necesitas que alguien te dé una respuesta. Sin ella, no puedes entenderlo.
+[name="Faust"]  No te preocupes por eso. Matar y morir son cosas de todos los días. Incluso en Rhodes Island.
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ¿Por qué no podemos trabajar juntos para salvarlos?
+[Character]
+[name="Faust"]  De verdad quisiera poder hacerlo. Pero sé que no puedo.
+[name="Faust"]  No me sigas.
+[name="Faust"]  Todavía no los conoces. Aún no sabes todo lo que está pasando.
+[name="Faust"]  ...¿Y yo? Ya no hay nada que pueda hacer.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+¿Cuántos hombres han caído por lo que hice? ¿Cuántos hombres han caído por lo que no hice?
+[Background]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

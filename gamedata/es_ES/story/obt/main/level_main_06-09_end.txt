@@ -1,0 +1,255 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 4 (después)
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1, fadetime=2)]
+[Delay(time=2)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad A"]  *Jadea* *jadea*... ¡Impresionante!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad B"]  ¡Los de los impermeables negros se están retirando! ¡Corran mientras puedan!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¡Gracias!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad B"]  No nos den las gracias. ¡Si tienen fuerzas, luchen a nuestro lado!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  ¿Viste cómo se lanzó desde el cuarto piso y me rozó la cabeza? ¡Si no hubiera congelado su arma con el Originium que FrostNova dejó en mi mochila, no estaría aquí!
+[name="Miembro del Yeti Squad A"]  Muy impresionante. Son como los espadachines con máscaras de gas de Ursus. ¡Incluso más fuertes!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Casi mueres, ¿por qué estás tan emocionado? ¡Esos espadachines enmascarados eran de la Guardia Real de Ursus! ¡Aquella vez solo nos encontramos con cinco!
+[name="Miembro del Yeti Squad B"]  ¿Contaste cuántos de esos impermeables hay?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  ¿Eso significa que somos todavía más increíbles que antes?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  No es momento de bromear. Por sus técnicas y su equipo, deben tener una ciudad... Incluso artesanos de varias ciudades abasteciéndolos.
+[name="Miembro del Yeti Squad B"]  No podemos rechazarlos solos. ¡Ni se te ocurra intentar matarlos!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  Yo solo... Solo creo que lo hice bastante bien.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  El problema es que esta situación nos supera por mucho... ¡No podremos resistir demasiado!
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad C"]  ¡Silencio!
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  Vengo a informar.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad C"]  Hermana, estos son... los hombres de Faust.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  *Tose* *tose*... Los reconozco.
+[Character(name="char_1505_frstar_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  FrostNova, recibimos tu mensaje, y...
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_17",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="FrostNova"]  ¿Por qué Mephisto está con ustedes? ¿Qué le pasó?
+[name="Ballestero Fantasma"]  Mephisto sufrió algunos... golpes psicológicos.
+[name="FrostNova"]  ¿Él? ¿Traumatizado?
+[name="FrostNova"]  Espera, ¿dónde está Faust?
+[name="Ballestero Fantasma"]  Faust se quedó atrás para darnos a nosotros y a otros una oportunidad de escapar. Lo dejamos fuera de los barrios bajos.
+[name="FrostNova"]  ......
+[name="FrostNova"]  Es difícil regresar de algo así.
+[name="FrostNova"]  Faust era un guerrero valiente.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_1505_frstar_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  FrostNova, si fuera posible, nos gustaría luchar junto a los Yetis.
+[Character(name="char_1505_frstar_1",name2="avg_npc_016",focus=1)]
+[name="FrostNova"]  Pueden hacerlo. Debemos sacar al resto de nuestra gente de forma segura.
+[name="FrostNova"]  Busquen una posición de tiro y esperen órdenes. Necesitaremos su apoyo en la batalla que se aproxima. No sabemos cuándo volverá a atacar el enemigo.
+[Character(name="char_1505_frstar_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ¡Entendido!
+[Character(name="char_1505_frstar_1#9")]
+[name="FrostNova"]  Comuniquen nuestra ubicación a todos los equipos: ¡garantizaremos una ruta segura para que puedan retirarse desde aquí!
+[name="FrostNova"]  Sigan evacuando.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad C"]  ¡Entendido!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0,g=0, b=0,fadetime=1, block=true)]
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¿Son como los soldados de Ursus, que no se preocupan por los daños colaterales?
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad"]  No lo creo. ¡Los de Ursus estaban dispuestos a disparar directamente su artillería contra la ciudad alta!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  Sabía que eran brutales. ¿Pero tanto?
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad"]  Lo vimos con nuestros propios ojos.
+[name="Miembro del Yeti Squad"]  Los de los impermeables son muy distintos.
+[name="Miembro del Yeti Squad"]  Ven a los civiles como objetivos porque no pueden distinguir entre Infectados y no infectados. No saben si nos estamos haciendo pasar por civiles.
+[name="Miembro del Yeti Squad"]  A los de Ursus simplemente no les importaba, pero estos no dejan pasar a nadie.
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¡Hay tanta gente huyendo que mantener el orden es casi imposible! ¡FrostNova está en una situación difícil!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad"]  Nuestra hermana no dejará que nadie muera. Sean de Reunion o no.
+[name="Miembro del Yeti Squad"]  Vinimos a Lungmen a pelear. ¿Cómo acabamos rescatando gente? Es curioso.
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  Los combates prácticamente terminaron. ¡Si ustedes no hubieran aparecido, estaríamos todos muertos!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad"]  Vaya locura. ¿De verdad cuentan con nosotros?
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¿Podrías no hablar así...? Antes creía que eran muy imponentes, pero ahora parecen un montón de payasos.
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad"]  Nos entendiste mal. Solo somos de pocas palabras. No deberíamos parecer imponentes.
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  En fin, ¿no se supone que debemos defender este lugar con ustedes?
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=1)]
+[name="Miembro del Yeti Squad"]  ¡Tienes toda la razón! ¡Hermano, defendamos este lugar juntos!
+[Dialog]
+[Character]
+[Blocker(a=1,r=0,g=0,b=0,fadetime=1, block=true)]
+[Blocker(a=0,r=0,g=0,b=0,fadetime=1, block=true)]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ¿Qué está pasando?
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  Nosotros... encontramos a unos habitantes encerrados aquí.
+[name="Miembro del Yeti Squad"]  Una madre y su hija. Íbamos a usar el lugar como posición de tiro, pero no sabemos cómo comunicarnos con ellas... Parecen tenernos mucho miedo.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  ......
+[Character]
+[name="Habitante de Lungmen"]  ¡(Idioma local)!
+[name="Habitante de Lungmen"]  ¡(Idioma local) ...... (idioma local) ......!
+[Character(name="char_1505_frstar_1#8")]
+[name="FrostNova"]  Es tu hija, ¿verdad?
+[Character]
+[name="Niña"]  ¡Buaaa!
+[Character(name="char_1505_frstar_1#8")]
+[name="FrostNova"]  Qué niña tan sana.
+[name="FrostNova"]  No tengas miedo. No llores. Tu mamá está aquí.
+[name="FrostNova"]  Mamá está aquí.
+[Character]
+[name="Niña"]  Buaaa...
+[name="Niña"]  Mm... Em... Mm.
+[name="Niña"]  Je, je.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Oh, la niña está sonriendo...
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Sáquenla de aquí.
+[Dialog]
+[Character]
+[name="Habitante de Lungmen"]  ...... ¿(Idioma local)?
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  Tú, *tose*, escóltala. Llévala a un lugar seguro.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  No están infectadas. Hay tantos de los nuestros que necesitan ser evacuados. No tenemos tiempo.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  ¿Ah, sí?
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  ...Cierto. ¿A quién le importa ahora si son Infectados o no? Entendido.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Eh, este, señora, eh... ¿Venir por aquí?
+[Character]
+[name="Habitante de Lungmen"]  Neidei, neidei... hou.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  FrostNova, hermana, espera a que volvamos. No intentes resistir sola.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  Ten un poco de fe en tu hermana mayor.
+[Character(name="char_1505_frstar_1#9")]
+[name="FrostNova"]  ¡Rápido! ¡Ya vienen!
+[name="FrostNova"]  Están desplegando unidades con otros uniformes... ¡Podrían ser de la L. G. D. de Lungmen!
+[name="FrostNova"]  *Tose* *tose* ... *tose con fuerza*.
+[name="FrostNova"]  ¡Ve!
+[Dialog]
+[Character]
+[Blocker(a=1, a=1, r=0,g=0, b=0,fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_f", width=1, height=1)]
+[Blocker(a=0, a=1, r=0,g=0, b=0,fadetime=1, block=true)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad A"]  ¡La temperatura ya bajó hasta su límite!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  ¡Los uniformados no pueden con nosotros, pero tengan cuidado con los de los impermeables!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad C"]  ¿Dónde está Nesti? Necesitamos más potencia de fuego. ¡Necesitamos fuego de supresión!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ¡Dice que está bien!
+[name="Miembro del Yeti Squad A"]  Creo que el cuerpo de nuestra hermana no resistirá mucho más. ¡No puede mantener baja la temperatura!
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad B"]  ¿No podemos romper el pavimento?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad C"]  ¡De ninguna manera! Si lo hacemos, ¿cómo llegarán a la salida los nuestros y los habitantes?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  ¿Estamos seguros de que esta es la única salida?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad C"]  Sí. Todas las demás están destruidas. Solo queda la que excavamos.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad A"]  ¿Cuánto tiempo nos queda? ¿O cuánto tiempo le queda a nuestra hermana?
+[name="Miembro del Yeti Squad A"]  ¿Por qué siempre termina sufriendo tanto?
+[name="Miembro del Yeti Squad A"]  ¡Ya casi terminan!
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad C"]  ¡Voy a buscar a nuestra hermana!
+[Dialog]
+[Character]
+[Blocker(a=1, a=1, r=0,g=0, b=0,fadetime=1, block=true)]
+[Blocker(a=0, a=1, r=0,g=0, b=0,fadetime=1, block=true)]
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad C"]  ¡Hermana, ya casi terminamos de evacuar a este grupo!
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  ¿Y los combates... cómo van?
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad C"]  Tenemos a la L. G. D. completamente contenida. El terreno nos favorece y no pueden aprovechar su superioridad numérica.
+[name="Miembro del Yeti Squad C"]  Pero...
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  No tienes nada que ocultar.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad C"]  A la brigada de los impermeables de Lungmen no le importan ni el terreno ni la gente. Ellos... van a arrasarlo todo.
+[name="Miembro del Yeti Squad C"]  Están purgando los barrios bajos
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  ¿Y esos habitantes de Lungmen no infectados que vimos...?
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad C"]  Me temo que fue obra suya.
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  ......
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad C"]  ¡Hermana, deja de usar tus Artes! Podemos encargarnos de estos por nuestra cuenta. ¡Descansa un poco!
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  *Tose* *tose*...
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad C"]  ¡Hermana!
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=1, block=true)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad A"]  ¡La temperatura acaba de bajar más allá del límite!
+[name="Miembro del Yeti Squad A"]  ¡Lo está haciendo...! ¡La estructura se está debilitando!
+[name="Miembro del Yeti Squad A"]  ¡Destruyan el suelo bajo sus pies y háganlos retroceder! ¡Fuego!
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_038",name2="avg_npc_038")]
+[name="???"]  ......
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  ¡Se están retirando! ¡Sigan así!
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad A"]  ¡Más rápido! ¡Más! ¡Más rápido!
+[Character(name="avg_npc_037",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¡S- sí!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  ¡Esa es nuestra hermana mayor! ¡Lo logró!
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad C"]  ......
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Petrova, ¿qué pasa? ¿Por qué esa cara tan triste?
+[name="Miembro del Yeti Squad A"]  ...¿Hermana?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Petrova"]  Young, ven aquí.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Young"]  No.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Petrova"]  ¡Ven!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Young"]  ¡No puedo!
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Tienes que hacerlo. A nuestra hermana no le queda mucho tiempo.
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

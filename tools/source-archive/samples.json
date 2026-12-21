@@ -1,0 +1,66 @@
+{
+  "v": 1,
+  "captured": "2026-12-07",
+  "files": [
+    {
+      "key": "obt/rogue/rogue_2/endbook/endbook_rogue_2_1_1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/rogue/rogue_2/endbook/endbook_rogue_2_1_1.txt"
+      },
+      "archive": "samples/en/obt/rogue/rogue_2/endbook/endbook_rogue_2_1_1.txt",
+      "sha256": "b83a978a331485eccc0055902e65599a7d8e8ffeb78f5ab21777f892f030c393",
+      "bytes": 4754
+    },
+    {
+      "key": "obt/rogue/rogue_3/monthrecord/month_record_rogue_3_1_1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/rogue/rogue_3/monthrecord/month_record_rogue_3_1_1.txt"
+      },
+      "archive": "samples/en/obt/rogue/rogue_3/monthrecord/month_record_rogue_3_1_1.txt",
+      "sha256": "bfa5fea89eb0ac75fd241c3f2f4a2c35384bdd09e17a934193a4096863fe6009",
+      "bytes": 2020
+    },
+    {
+      "key": "obt/rogue/rogue_2/monthrecord/month_chat_rogue_2_1_1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/rogue/rogue_2/monthrecord/month_chat_rogue_2_1_1.txt"
+      },
+      "archive": "samples/en/obt/rogue/rogue_2/monthrecord/month_chat_rogue_2_1_1.txt",
+      "sha256": "5b428c2d1d584598e657b6c34076c19848442bb8d45b8bb9478e36e4b65b3244",
+      "bytes": 2203
+    },
+    {
+      "key": "obt/rogue/month_chat_rogue_1_1/month_chat_rogue_1_1_1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/rogue/month_chat_rogue_1_1/month_chat_rogue_1_1_1.txt"
+      },
+      "archive": "samples/en/obt/rogue/month_chat_rogue_1_1/month_chat_rogue_1_1_1.txt",
+      "sha256": "03311cdf3e024ec07315deae06f42cb2f859a5662198b8596bbe0bf573faf823",
+      "bytes": 1346
+    },
+    {
+      "key": "obt/roguelike/ro1/level_rogue1_entry",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/roguelike/ro1/level_rogue1_entry.txt"
+      },
+      "archive": "samples/en/obt/roguelike/ro1/level_rogue1_entry.txt",
+      "sha256": "2957977b5ee91085a508dceddf832dda052d56d25b581fbfc5360aadf58acd31",
+      "bytes": 1274
+    }
+  ]
+}

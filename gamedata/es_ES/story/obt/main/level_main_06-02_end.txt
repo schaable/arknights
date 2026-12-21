@@ -1,0 +1,101 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 2 (después)
+[Background(image="bg_building_3",screenadapt="coverall")]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_017_homura_3#4",name2="char_1002_nsabr_1",fadetime=1,focus=2)]
+[Delay(time=1)]
+[name="Miembro de Reunion"]  Nnnng...
+[Character(name="char_017_homura_3#4",name2="char_1002_nsabr_1",focus=1)]
+[name="Blaze"]  Lo siento.
+[name="Blaze"]  Que te haya dado una paliza no significa que no estemos del mismo lado.
+[Character(name="char_017_homura_3#8")]
+[name="Blaze"]  ¡Jaja! Sí, no, en serio. Sí lo significa. No estamos del mismo lado.
+[Character(name="char_017_homura_3#4")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Blaze"]   Aquí Blaze. Respondan, equipo Blaze-4. Capturé a una docena de miembros de Reunion, más o menos.
+[name="Blaze"]   Vengan a recogerlos cuando puedan. Si no, entréguenselos a Lungmen.
+[name="Blaze"]   Oye, tú, el de Lungmen, hazme el favor de bajar las ballestas. Aquí todos somos amigos.
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ......
+[Character(name="char_017_homura_3#9",name2="char_015_lmg",focus=1)]
+[name="Blaze"]  ¿Todavía no confías en mí? Te salvé la vida.
+[Character(name="char_017_homura_3#8",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡Aléjate...! Es que t- tú... ¡eres Infectada...!
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Sí. Sí, lo soy.
+[name="Blaze"]  Agh.
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Vamos, Doctor.
+[Decision(options="......", values="1")]
+[Predicate(references="1")]
+[name="Blaze"]  ¡Muévete!
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="Blaze"]  Ay. Está bien, Dr. {@nickname}. Súbete. Así es más rápido.
+[Decision(options="¿Estás segura?", values="1")]
+[Predicate(references="1")]
+[name="Blaze"]  Ja. ¿Ya te acostumbraste a que te lleve en la espalda?
+[name="Blaze"]  No me mires así. ¿Cuántas veces nos han tratado de esta manera? No es para tanto.
+[name="Blaze"]  Vamos a la plaza Waang Saan, en el distrito 16. Si Reunion quiere atravesar la línea, tendrá que hacerlo por ahí.
+[name="Blaze"]  Si vamos a acabar con las fuerzas principales de Reunion, no podemos dejar que ninguno se escape de nuestra zona de control.
+[name="Blaze"]  Según el plan que hicieron Amiya y la vieja policía malhumorada, iremos desgastándolos poco a poco hasta poder acabar con todos de un solo golpe.
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  Así que sacamos a los malos de la torre Waang Saan, los empujamos hacia un ataque de pinza, nos reunimos con Amiya y aplastamos a Reunion de una vez por todas. Pan comido, ¿no?
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  ...Tú y tus caras. Ya te dije que estoy bien.
+[name="Blaze"]  Muy bien. Si sigues mirándome así, no doy un paso más.
+[name="Blaze"]  Agárrate fuerte.
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Eh... Mira allá.
+[stopmusic(fadetime=1)]
+[Character]
+[Dialog]
+[Character(name="avg_npc_015",name2="avg_npc_015",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¿Ese no es el rebaño de Mephisto? Pero ¿cómo? Necesitan que Mephisto esté cerca, ¿no?
+[name="Blaze"]  Un momento. ¿Están... están matando a los suyos?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_uptown_2",fadetime=1,screenadapt="coverall")]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0,fadetime=2,block=true)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ...¿Qué está pasando?
+[name="Ch'en"]  Recibo sus signos vitales, ¿pero ningún informe? Y tampoco hay señales de auxilio.
+[name="Ch'en"]  Algo anda mal...
+[Character(name="char_308_swire_1#1",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿No se supone que deberías estar al mando? ¿Qué haces parada aquí mirando?
+[Character(name="char_308_swire_1#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  No es asunto tuyo, 'señoritita'.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Oye, ¿no deberíamos compartir información?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Esta vez no.
+[Character(name="char_308_swire_1#1",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Me parece que perdiste contacto con un espía.
+[Character(name="char_308_swire_1#1",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿Podrías no desperdiciar tu intuición en cosas como esta?
+[Character(name="char_308_swire_1#1",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Al menos lo admites cuando acierto. ¿Infectado?
+[Character(name="char_308_swire_1#1",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Sí.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  ¿Crees que cambió de bando?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Imposible.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  ¿Crees que pasó lo imposible?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Si ella cambió de bando... Bueno, ni siquiera quiero pensarlo.
+[name="Ch'en"]  Si nos traicionó, entonces no queda absolutamente nadie en Lungmen en quien podamos confiar.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  Creo que sé quién es.
+[name="Swire"]  Espera... ¿De verdad estaría dispuesta a hacer esto?
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  ¡¿Ella?! ¡¿En serio?!
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

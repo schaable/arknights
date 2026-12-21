@@ -1,0 +1,365 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 1 (después)
+[Background(image="bg_cher_11", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=2)]
+[Character(name="char_002_amiya_1#7")] 
+[name="Amiya"]  ......
+[name="Amiya"]  (Blaze. Necesito que dirijas al equipo para tomar la ventaja.)
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)] 
+[name="Blaze"]  (¿Quieres organizar un ataque sorpresa?)
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)] 
+[name="Amiya"]  (Me preocupa mucho nuestra situación actual.)
+[name="Amiya"]  (Tanto nosotros como los Yetis usamos nuestras respectivas habilidades para localizar al Doctor y a FrostNova. Gracias a tus Artes, ahora están a salvo.)
+[name="Amiya"]  (Y... Los dos están muy cerca. Si puedes salvar a uno, puedes salvar al otro.)
+[name="Amiya"]  (Hay dos cosas de las que no podemos estar seguros ahora mismo.)
+[name="Amiya"]  (Primero, ¿quién llegará antes hasta ellos...?)
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)] 
+[name="Blaze"]  (Segundo, la actitud de FrostNova.)
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)] 
+[name="Amiya"]  (Exacto.)
+[name="Amiya"]  (Si tomamos la iniciativa, tendremos que someter a FrostNova de inmediato. Pero también tendremos que usarla para conseguir la cooperación del Yeti Squad.)
+[name="Amiya"]  (Así evitamos pelear y también abrimos más posibilidades de diálogo.)
+[name="Amiya"]  (Pero si ellos llegan primero...)
+[Character(name="char_259_Jessica_1#3")]
+[name="Jessica"]  Eh, Amiya, el detector de latidos encontró algo. Tenemos la posición, pero no sabemos a qué profundidad...
+[Character(name="char_002_amiya_1#7")] 
+[name="Amiya"]  ¡Entendido!
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Oye... ¡Espera!
+[name="Blaze"]  ¿Cuál es la prisa? Ay.
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=2)] 
+[name="Meteorite"]  En cuanto se menciona al Doctor, se altera y se olvida de todo.
+[name="Meteorite"]  No sé si eso es un defecto de Amiya o simplemente parte de cómo es...
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)] 
+[name="Blaze"]  Sabes, lo que acaba de decir no es propio de ella. Se le ocurrió demasiado rápido.
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=2)] 
+[name="Meteorite"]  Al menos no se decidió por un ataque sorpresa. La culpa de esto es nuestra.
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)] 
+[name="Blaze"]  No exactamente. Si les tendiéramos una emboscada, los Yetis lucharían hasta la muerte.
+[name="Blaze"]  Estoy aquí para rescatarlos a todos, no para causar más bajas. Ella no renunció a conseguir la victoria que buscaba.
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=2)] 
+[name="Meteorite"]  ...Supongo que debería disculparme. Me salió lo mercenaria.
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)] 
+[name="Blaze"]  Pero no lo hiciste, ¿verdad?
+[name="Blaze"]  Que mantenga la cabeza fría después de sus victorias y se atenga a sus objetivos tácticos es lo que me hace confiar en Amiya como comandante en el campo.
+[name="Blaze"]  Voy a ver cómo van los Yetis.
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=2)] 
+[name="Meteorite"]  ¿Eh?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  Esta estructura... Es muy complicada. Me da dolor de cabeza.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  Descríbemela y la dibujaré.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)] 
+[name="Yeti #1"]  ¿Eh? Ni siquiera terminé mi libro de octavo grado en la secundaria. No me pidas tanto.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  Recuérdame, ¿qué hacías en vez de ir a clases?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)] 
+[name="Yeti #1"]  Me iba a entrenar.
+[name="Yeti #1"]  ¿Por qué no dejamos que Nesti lo intente? Sabe algo de Artes, ¿no?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  Lo suyo es recitar poesía y escribir ensayos. No lo de sondear estructuras como tú.
+[name="Miembro del Yeti Squad B"]  Bueno, ¿por qué no intentas expresarlo con números?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)] 
+[name="Yeti #1"]  Buena idea. Soy bastante bueno en matemáticas. Intentémoslo.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  ¿Tienes calor?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)] 
+[name="Yeti #1"]  No. Llevo puesta esta cosa tan gruesa y pesada, y aun así siento que el Originium de nuestra hermana me congela la piel...
+[name="Yeti #1"]  Ah.
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  Hola, gata de Rhodes Island.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  Perdón, pero cuando sudo, el aire a mi alrededor se calienta, y entonces sigo sudando.
+[name="Blaze"]  Gracias a ustedes, me siento mucho más fresca de lo normal.
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  ¿Estás nerviosa?
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=1)] 
+[name="Blaze"]  Un poco. Nunca pensé que trabajaría con el enemigo.
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  Por ahora, al menos, no somos enemigos. Cuando saquemos a nuestra hermana de entre los escombros, haremos lo que ella diga. Pero ya veremos cuando llegue el momento.
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=1)] 
+[name="Blaze"]  ...De verdad no se parecen en nada a los demás de Reunion.
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  ¿Crees que los demás de Reunion son todos iguales? ¿Tú y la conejita son iguales?
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=1)] 
+[name="Blaze"]  Oye, sí. Tienes razón. En nuestro bando hay de todo.
+[Character(name="char_017_homura_3#4",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  En todos los bandos hay de todo.
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  Al menos ustedes están dispuestos a escucharnos. Los soldados de Ursus nos disparan en cuanto nos ven.
+[name="Yeti #1"]  Las flechas empiezan a volar y no paran hasta que uno de los bandos muere.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  Menos mal que somos una compañía farmacéutica y no un grupo de soldados de Ursus.
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ¿Todas las compañías farmacéuticas tienen equipo como el suyo?
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  El mundo es peligroso y tenemos que protegernos, ¿no?
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  Sería bueno que dedicaran su tiempo a cultivar en vez de luchar.
+[name="Yeti #1"]  Con una cosecha de trigo rojo podrían alimentar a la mitad de los Infectados hambrientos de un pueblo.
+[name="Yeti #1"]  Si no hubieran estado muriéndose de hambre, no habrían entrado en ese pueblito. Y no les habrían disparado.
+[name="Yeti #1"]  Si tan solo hubiera sido así.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  Basta con eso.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  Es bastante sentimental. Sabes, creo que todos los Ursus son bastante sentimentales.
+[Character]
+[name="Miembro del Yeti Squad C"]  ¡No pierdan el tiempo!
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  Uy, perdón. Hora de volver al trabajo.
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  No pasa nada. Vuelvan a lo suyo.
+[name="Blaze"]  Pero eso que llevas tiene un olor fuerte.
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ¿Ah? ¿Esto...? Yo...
+[Character]
+[name="Miembro del Yeti Squad C"]  ¿De qué está hablando?
+[Character(name="char_017_homura_3#4")] 
+[name="Blaze"]  De nada. No te preocupes.
+[name="Blaze"]  Oye, me dio un poquito de hambre. 
+[Character]
+[name="Miembro del Yeti Squad C"]  ¿Oh...?
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ¿Por qué me miras?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+15:22 p. m.
+Ruinas del 'Distrito 14' de Chernobog
+Superficie del sector
+3 horas después de comenzar la excavación
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  ¡Amiya, detente!
+[name="Meteorite"]  ¡Te sangran los dedos! ¡Deja de cavar con las manos!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Pero... siento algo ahí abajo... ¡Justo aquí abajo!
+[name="Amiya"]  No puedo sentirlo si uso una herramienta... Tengo que usar los dedos para captar esa sensación tan tenue...
+[Character(name="char_219_meteo_1",name2="char_002_amiya_1#7",focus=1)]
+[name="Meteorite"]  ¡Amiya!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Está cerca!
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)]
+[name="Blaze"]  (Meteorite...)
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  (Pero...)
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)]
+[name="Blaze"]  (Déjala.)
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Si dejamos que lleguen primero...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ¡Tranquilo, puedes hacerlo!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad D"]  ¡Usa Artes! ¡N-no puedo! ¡De verdad que no puedo!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)] 
+[name="Yeti #1"]  Podemos hacerlo incluso sin nuestra hermana, ¿verdad? Rápido, haz que las temperaturas sean bien distintas. ¡Cuanto mayor sea la diferencia, mejor!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad D"]  Lo intentaré... ¡Pero no me culpen si no funciona!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)] 
+[name="Miembro del Yeti Squad B"]  ¿A quién más vamos a culpar, aparte de ti...?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad C"]  No te burles de él. Tiene que concentrarse. 
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[stopmusic(fadetime=2)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Aquí! ¡Justo aquí!
+[name="Amiya"]  ...¿Una pared? ¿Me equivoqué?
+[name="Amiya"]  ¡Solo rómpela! ¡Ábrete paso...!
+[name="Amiya"]  Pero si se derrumba, yo...
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Yo... me equivoqué.
+[Character]
+[name="Yeti #1"]  ¡Ya se abrió!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ......!
+[name="Amiya"]  ¡Blaze! ¡Meteorite!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  Ya voy.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Prepárense.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Decision(options="Ganaste.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Te dije que no perdería.
+[Decision(options="No me diste ninguna opción con la que pudiera ganar.", values="1")]
+[Predicate(references="1")]
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ¡Hermana!
+[name="Yeti #1"]  .....Este......
+[name="Yeti #1"]  Este es al que llaman el Doctor.
+[Decision(options="Entonces, ¿me van a fusilar o a ahorcar?;......!;Hola.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  El líder de Rhodes Island.
+[Character]
+[Dialog]
+[Character(name="char_002_amiya_1#7",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Amiya"]  Soy yo. Puedes llamarme Amiya.
+[Character]
+[name="Meteorite"]  (Sus anillos... ¿se están poniendo rojos?)
+[name="Blaze"]  ......!
+[name="Meteorite"]  (¿No vas a detenerla?)
+[name="Blaze"]  (¿Por qué detendría nuestra única oportunidad de ganar?)
+[name="Meteorite"]  ¡Blaze!
+[name="Blaze"]  Respeto la decisión de Amiya.
+[Dialog]
+[Decision(options="Amiya, no.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  ¡Doctor!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Nesti, ¿Rhodes Island no está luchando contra ustedes?
+[Character]
+[name="Nesti"]  No.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Entonces, aquí, en este campo de batalla, no somos enemigos.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  FrostNova...
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  No hay razón para luchar si no somos enemigos.
+[name="FrostNova"]  Vuelve, Doctor, con los tuyos.
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ...Nuestra hermana es muy generosa.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad B"]  Como si necesitara tu aprobación.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Guarden silencio.
+[name="FrostNova"]  Conejita.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  Eh, me llamo Amiya...
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Ustedes también van a Lungmen, ¿verdad?
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  ...Así es.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Entonces pronto seremos enemigas, conejita. Solo que todavía no.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  FrostNova, tú y tu equipo no son tan destructivos como las demás unidades de Reunion.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  No culpes a los míos. No sabes por lo que han pasado.
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  ¡Pero no quieres que sigan así!
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ...¿Ah, sí?
+[name="FrostNova"]  ¿Parece que puedes leerme la mente?
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  No puedo. Pero sí percibo tu inquietud y tu consternación.
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Todo eso desaparecerá cuando caiga Lungmen.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  En Rhodes Island, de verdad podemos comprenderte a ti y a tu escuadra.
+[name="Amiya"]  Quizá creas que me equivoco y que no los comprendemos en absoluto...
+[name="Amiya"]  Pero, señora FrostNova, sé exactamente por lo que has pasado.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ......Qué infantil.
+[Decision(options="FrostNova, esa ropa no es tuya, ¿verdad?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ......
+[name="FrostNova"]  No. Antes era la capa de 'Patriot'. La tejí para hacer un abrigo.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  ......Ah......
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ¿Cómo lo supiste?
+[name="FrostNova"]  No importa...
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  ......
+[name="FrostNova"]  Supongo que todos tenemos cosas que no podemos decir.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1#7",focus=1)]
+[name="Amiya"]  FrostNova, Rhodes Island no busca conflictos. Queremos evitar el derramamiento de sangre innecesario.
+[Character(name="char_002_amiya_1#1",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ¿Y qué derramamiento de sangre fue necesario?
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  ¡Al menos no queremos luchar contra tu escuadra!
+[name="Amiya"]  Todos son personas buenas y decentes. ¡No podemos hacerles daño ni dejar que lastimen a inocentes!
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ...Entonces debes rezar para que no volvamos a encontrarnos.
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1",focus=1)]
+[name="Amiya"]  ¡FrostNova!
+[Character(name="char_002_amiya_1#7",name2="char_1505_frstar_1#7",focus=2)]
+[name="FrostNova"]  Creo que yo tampoco tengo muchas ganas de hacerles daño. Pero si tengo que hacerlo, los mataré a todos.
+[Decision(options="Puedes venir a Rhodes Island. No tenemos que luchar.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1#8")]
+[name="FrostNova"]  Entonces puedes intentar vencerme.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Derrótenme en combate y lo consideraré.
+[name="FrostNova"]  Pero, por supuesto, cuando nos encontremos en el campo de batalla, seremos enemigos. Y como enemigos, lucharemos hasta la muerte.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ......
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  Ah, sí. Esto es para la zorra.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  ...¿Qué?
+[Character(name="char_193_frostl_1",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Un remedio especial para las quemaduras por frío. Una fórmula única. Alivia el ardor y el dolor.
+[name="FrostNova"]  Llevo mucho tiempo estudiando estas cosas. Y luchaste muy bien allá atrás.
+[name="FrostNova"]  Para mí, los guerreros dispuestos a sacrificarse son los más fuertes.
+[Character(name="char_193_frostl_1",name2="char_1505_frstar_1",focus=1)]
+[name="Frostleaf"]  ......
+[name="Frostleaf"]  Gracias.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  FrostNova...
+[Character(name="char_017_homura_3#8")] 
+[name="Blaze"]  Oye, espera. Yo también tengo algo que decir.
+[name="Blaze"]  ¡Yeti #1!
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  Ah... ¿eh?
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ......?
+[name="FrostNova"]  ¿Qué está pasando?
+[Character(name="char_017_homura_3#8",name2="avg_npc_037",focus=1)] 
+[name="Blaze"]  ¡La próxima vez vamos a beber juntos! ¡Tu vodka huele muy bien!
+[Character(name="avg_npc_037")] 
+[name="Yeti #1"]  ¡No lo digas en voz alta!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ......
+[name="FrostNova"]  Hm.
+[Character(name="char_1505_frstar_1#8")]
+[name="FrostNova"]  Jaja...
+[name="FrostNova"]  Adiós, Rhodes Island.
+[name="FrostNova"]  Espero que no volvamos a encontrarnos.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background(image="bg_undergroud_n",fadetime=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+Subestructura de Lungmen
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ......
+[name="Amiya"]  Al final, aquí estás.
+[Dialog]
+[Character]
+[Decision(options="Hola, FrostNova.", values="1")]
+[Predicate(references="1")]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_1505_frstar_1#4",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="FrostNova"]  ......
+[name="FrostNova"]  Hola, Rhodes Island.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]

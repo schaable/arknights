@@ -1,0 +1,104 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 4 (después)
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1, fadetime=2,block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_loop", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_1002_nsabr_1")]
+[name="Miembro de Reunion"]  Todo se fue al infierno allá afuera.
+[name="Miembro de Reunion"]  Dicen que Mephisto usó sus Artes para crear unos monstruos que hasta nos atacan a nosotros. Devoran a los Infectados igual que a cualquiera.
+[name="Miembro de Reunion"]  Ja. Se acabó. Perdimos.
+[name="Miembro de Reunion"]  Alguien encontró a uno de los equipos de Mephisto en un cuarto de un sótano de los barrios bajos.
+[name="Miembro de Reunion"]  Dicen que los cadáveres estaban cubiertos de plantas que seguían creciendo, tanto que ya no se los podía reconocer. ¿Tienes alguna idea de qué pasó?
+[Dialog]
+[Character]
+[Character(name="avg_npc_043_1",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="???"]  No lo sé con certeza.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Es muy raro. ¿Por qué todo es tan raro?
+[name="Miembro de Reunion"]  Tomamos Chernobog, pero no hemos podido doblegar a Lungmen. Debe ser porque Talulah no ha aparecido.
+[name="Miembro de Reunion"]  Hicimos bien en no ir con el grupo de Crownslayer. Nadie ha logrado comunicarse con ellos por radio.
+[name="Miembro de Reunion"]  Somos los únicos que quedamos aquí. Ay...
+[name="Miembro de Reunion"]  ¿Y tú, Infectada de Lungmen?
+[name="Miembro de Reunion"]  Ay... Sabes, quizá a ti, que eres de Lungmen, te vaya mejor que a nosotros solo por no unirte a Reunion.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  No nos irá mejor por no unirnos.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ¿Fue el discurso de Talulah lo que te animó a unirte?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  No. A mí no me convencen las palabras bonitas.
+[name="???"]  Si me preguntas algo así... Supongo que no te interesa mucho la política que gira en torno a nuestra identidad como Infectados.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Ah. Parece que no crees mucho en esas cosas.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  Entonces, ¿por qué sigues en Reunion?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Porque no tengo adónde ir. Pero si nunca hubiéramos venido, ¿ustedes todavía podrían llevar una vida normal?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  La purga de Infectados iba a ocurrir de todos modos. Reunion solo la adelantó.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Lo tienes muy claro.
+[name="Miembro de Reunion"]  Y tienes razón. Mi pueblo era pequeño y quedaba lejos de las grandes ciudades. Tampoco trataban tan mal a los Infectados.
+[name="Miembro de Reunion"]  La familia noble que gobernaba tenía una hija Infectada. Nos dejaban llevar una vida bastante normal en el gueto. El trabajo en las minas no era tan duro.
+[name="Miembro de Reunion"]  Y los no infectados nos trataban bien. Al menos comerciaban un poco con nosotros y a veces hasta se sentaban en cuclillas junto al muro a compartir un trago.
+[name="Miembro de Reunion"]  Luego, unos años después, el duque perdió una batalla o algo así y se lo llevaron. Nos mandaron a un nuevo alcalde.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  ¿'La Gran Rebelión'?
+[name="???"]  Les quitaban sus títulos a los nobles por todas partes.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Tal vez. Nunca entendí de política. Solo nos llegaban rumores de vez en cuando.
+[name="Miembro de Reunion"]  Dicen que hay Mensajeros Infectados por ahí, pero nunca los hubo en Ursus. No sabíamos nada.
+[name="Miembro de Reunion"]  Al principio, todos vivían más o menos como antes. Pero se sentía un ambiente más pesado. Y cada día quedaban menos reservas de comida.
+[name="Miembro de Reunion"]  Poco a poco, todo empezó a empeorar. Cuando los suministros comenzaron a escasear de verdad, los no infectados empezaron a arrojarnos piedras. Después empezamos a desaparecer.
+[name="Miembro de Reunion"]  Y tras unas cuantas decenas de discursos en la plaza del pueblo, nadie mencionaba el dinero que se robaba el alcalde ni cómo remodelaba el centro del pueblo para su propio beneficio.
+[name="Miembro de Reunion"]  Quiero decir, nosotros los Infectados nos dábamos cuenta. Los demás habitantes tenían que saberlo.
+[name="Miembro de Reunion"]  Desde el otro lado del muro del gueto, los oíamos gritar cosas como 'purificar el pueblo' y 'exterminar a los Infectados'.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  Ustedes eran su chivo expiatorio.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Hay que sacar provecho de lo que se tiene, ¿no? Pero ¿acaso no fuimos siempre chivos expiatorios? Sé que dije que el pueblo nos trataba bastante bien, pero eso fue solo en las últimas décadas.
+[name="Miembro de Reunion"]  El resto de la historia es bastante simple. Entraron y mataron a la mayoría de los Infectados. Los demás huimos a las tierras salvajes, donde cerca de la mitad murió de hambre.
+[name="Miembro de Reunion"]  Ahora, aquí en Lungmen, murieron más de los nuestros. Todos los de mi pueblo ya están muertos.
+[name="Miembro de Reunion"]  Así que sí, tienes razón. Así son las cosas. No hay lugar en este mundo para los Infectados. Lo único que nos permite seguir teniendo esperanza es no haberlo visto con nuestros propios ojos.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  ¿Por qué me cuentas esto?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Tengo la sensación de que no me queda mucho tiempo. ¿No conocerás una buena forma de matar a alguien sin dolor?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  ¿Qué estás diciendo...?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ¿Eh?
+[name="Miembro de Reunion"]  Oh...
+[name="Miembro de Reunion"]  ¿Perdón? Quizá entendí mal la situación.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  Los habitantes de Lungmen todavía los odian. Ustedes atacaron nuestra ciudad.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Claro. ¿Pero dónde está la ciudad de los Infectados?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  ......
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ¿Eh? ¿Fuego?
+[name="Miembro de Reunion"]  Oye, no perdamos la calma... Bastaba con decir que querías el asiento junto a la ventana. No hace falta recurrir a la violencia.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  El fuego se propaga muy rápido. Qué extraño. No es una llama natural.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ¿Por qué?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  No se propaga como una 'llama verdadera'.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Entonces salgamos de aquí. Quién iba a pensar que este lugar también se iría al infierno.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  ¿Y adónde vamos?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Ya veremos cuando llegue el momento. Ven con nosotros. A ustedes, los de Lungmen, no les gusta dejar su hogar, ¿verdad? Ya que tienes que irte, podrías venir con nosotros.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="???"]  ¿Ir con ustedes?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Claro, ¿por qué no? No tienes que hacerlo si no quieres.
+[Character(name="avg_npc_043_1")]
+[name="???"]  ...Lo pensaré.
+[name="???"]  Pero, mi hogar...
+[name="???"]  ¿Dónde está mi hogar?
+[delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

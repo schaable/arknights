@@ -1,0 +1,424 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Dialog(fadetime=2,block=true)]
+Meses atrás, después de contactar a Reunion
+10:14 P.M. \ Despejado
+Ursus, periferia desértica sin nombre
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_wild_a",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness01_intro", key="$darkness01_loop", volume=0.4)]
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...Ya conocieron a todos los líderes de Reunion.
+[name="Hoederer"]  ¿Qué les parecieron?
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Me preguntas a mí o a ella?
+[name="W"]  Si me preguntas a mí, nada fuera de lo común. Lo que hacen es bastante normal para gente así.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Un grupo extraño. Hay un niño al que parecen haber empujado a propósito a esa posición hasta volverlo cruel, y un guerrero cuya fortaleza supera lo imaginable.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Hay gente increíble, pero también unos villanos de poca monta.
+[name="W"]  Solo puedo decir que, después de tantos años en la guerra, hemos visto de todo.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Pero hubo alguien que me llamó la atención...
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ah, debes de hablar de aquel. El que esperaba a un lado con la otra conejita.
+[Character(name="avg_npc_052", name2="avg_npc_046#2", focus=1)]
+[name="Ines"]  Su escuadrón parecía estar a un nivel completamente distinto del de esos Infectados comunes. Un guerrero Sarkaz así sí que lleva la marca de la guerra.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ¿Sarkaz...?
+[Character(name="avg_npc_046#2")]
+[name="W"]  Sí, pero no ves Sarkaz así todos los días. Dice que está con Ursus y que cortó sus lazos con Kazdel hace mucho.
+[name="W"]  Qué lástima. Nunca tuvo por qué llevar una vida tan agotadora.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Quizá deberíamos ir todos a conocerlo.
+[name="Ines"]  La impresión que me dio... es que se convirtió en mucho más que un 'guerrero'.
+[name="Ines"]  Y a ti, ¿no te encanta pensar? En vez de filosofar, ¿por qué no hablas con alguien así?
+[name="Ines"]  Todos podríamos aprender mucho de él.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Estás hablando de...
+[Character]
+[Dialog]
+[Delay(time=1)]
+[name="???"]  Disculpen. Quisiera. Hablar con ustedes a solas.
+[Character(name="avg_npc_046#2")]
+[name="W"]  ...Hablando del diablo. ¿Qué pasa?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ¿A quién le debo el honor?
+[Character]
+[Dialog]
+[Character(name="avg_npc_025_1",fadetime=1,block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=1)]
+[name="???"]  Mi nombre. No importa. Por ahora.
+[name="???"]  No se preocupen. Ahora, no estoy. Aquí en nombre de la líder.
+[name="???"]  Solo quiero saber...
+[name="???"]  De mis compatriotas. De mi tierra. Qué ha sido de ellos.
+[name="???"]  Sé que, en Kazdel. Pasaron muchas cosas.
+[name="???"]  Algunas cosas, he oído. Pero detalles, no.
+[Character(name="avg_npc_025_1", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Tú solo eres de Ursus.
+[Character(name="avg_npc_025_1")]
+[name="???"]  Estas dos identidades. No se contradicen.
+[name="???"]  La sangre. No ha cambiado. Oscura, de raíces profundas.
+[name="???"]  No me importa. ¿Pero huir de ella? No puedo.
+[Character(name="avg_npc_025_1", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Aunque te lo dijera, ¿qué piensas hacer?
+[name="W"]  Para mí, esas cosas pasaron hace mucho—
+[Character(name="avg_npc_025_1")]
+[name="???"]  Nada. No hay nada. Que pueda hacer.
+[name="???"]  Pero hace tanto. Que no veo a Theresa.
+[Character(name="avg_npc_025_1", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Uuuh...
+[Character(name="avg_npc_025_1")]
+[name="???"]  Por sus reacciones. Lo veo. Ella está con ustedes. Su huella está aquí. Después de todo, son Sarkaz.
+[name="???"]  Cubiertos de lodo. Empapados de sangre.
+[name="???"]  Es una heroína, al menos. Muy respetada. Una gran guerrera. Una gobernante digna.
+[name="???"]  Mi carne. Leal a Ursus. De mi pueblo, me exilié. Pero yo, sigo siendo Sarkaz.
+[name="???"]  Quiero saber. Qué le pasó a su Kazdel.
+[name="???"]  Solo, quiero saber.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_wild_a",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+En ruta a Chernobog
+5:22 A.M. \ Despejado
+Chernobog, guarnición de mercenarios Sarkaz
+[Dialog]
+[Character(name="avg_npc_046#2",fadetime=1,block=true)]
+[delay(time=1)]
+[name="W"]  ......
+[name="W"]  ...¿Necesitas algo?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  Esperamos que tus mercenarios nos den una explicación.
+[name="Soldado de Reunion"]  Primero, tu equipo desertó. Quienes fueron tras ellos informaron que ni siquiera se esforzaron.
+[name="Soldado de Reunion"]  Hace unas horas, algunos enemigos lograron infiltrarse en Chernobog. Otra vez, por su negligencia.
+[name="Soldado de Reunion"]  Sumado a que, cuando tomamos Chernobog, alguien nos informó que dejaste—
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Bueno, bueno, ya entendí. El cliente no está satisfecho con nuestro desempeño. ¿Puedes decirlo con menos palabras?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Simplemente tenemos una relación de 'cooperación', y ahora yo soy la líder. Si me subo a esta mesa y empiezo a suplicar, ¿Talulah estará contenta?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿O tener a papá Patriot cerca les hizo creer... que Reunion de verdad sabe hacer la guerra?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Que les quede claro quiénes son los que realmente pueden darles la victoria.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  ...
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Si ya lo entendiste, apúrate y vuelve arrastrándote con esa chica dragón. Pronto le diré lo que quiere saber, así que no me apresures.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  Hay otra cosa.
+[name="Soldado de Reunion"]  Hace un momento detectamos dentro de la ciudad a rezagados de un grupo enemigo. Esa mercenaria, Ines, murió después de enfrentarse a ellos.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ......
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  Reunion también participó en esa batalla. Los enemigos eran muy fuertes y todos sufrimos pérdidas.
+[name="Soldado de Reunion"]  Todo esto se debe a su negligencia.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...No hace falta que me presiones.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Parece que pasó algo al este de aquí hace poco.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  Exactamente.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Entonces... ¿dónde está el cuerpo?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  Por desgracia, tengo malas noticias.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Hablo de los cadáveres enemigos. Ines no usaría unas Artes tan llamativas y destructivas.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  Nuestros hechiceros también participaron en la batalla. Toda la calle quedó destruida. 
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿No crees que estás siendo demasiado descarado?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  No sé de qué hablas.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...Entonces, desde su punto de vista, ¿cómo deberíamos manejar esta situación?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  ...Nuestra fuerza principal está concentrada en la batalla que tendrá lugar en Lungmen. No tenemos tiempo que perder aquí.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  La líder no investigará su responsabilidad en esto por ahora, así que resuélvelo tú.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Mmm... Tienes un acento de Ursus bastante marcado.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  ...¿Y qué?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ustedes...
+[Character(name="avg_npc_046#2")]
+[Dialog]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[name="W"]  ...No creyeron de verdad que aceptaría cualquier excusa, ¿o sí?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  W, detente.
+[name="Hoederer"]  (Guarda esa varita y cálmate primero.)
+[Character(name="avg_npc_046#2")]
+[name="W"]  ... 
+[Character(name="avg_npc_046#2")]
+[name="W"]  Perdón, me dejé llevar un poco. Puedes respirar aliviado y agradecer que sigues vivo.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  ¡¿Qué significa esto?!
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...No me malinterpretes. La muerte de un Sarkaz no cambiará el resultado de la próxima batalla.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Y la muerte de todo el Movimiento Reunion tampoco.
+[name="W"]  Si no me crees, puedes ponerme a prueba.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_046#2", focus=1)]
+[name="Soldado de Reunion"]  ...Me aseguraré de que nuestra líder conozca tu verdadera actitud.
+[name="Soldado de Reunion"]  No habrá una próxima vez.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_wild_a",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ya los oíste.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Desde que dejaste escapar a ese escuadrón de Rhodes Island, Reunion no nos ha permitido actuar solos.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Si pusieran la mitad de ese esfuerzo en sus batallas de verdad, no les estarían dando semejantes palizas.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Aun así, dejaste escapar a propósito a ese maestro de la espada traidor. 
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...No lo dejé ir a propósito. Solo no quería que esos Infectados idiotas mataran a un Sarkaz al que yo traje aquí.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...La W de antes habría matado a Flamebringer en el acto para quitarse a Reunion de encima.
+[name="Hoederer"]  Sin importar lo que quisieras.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Eh? ¿Era la única que no recordaba su nombre clave? Qué vergüenza.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ......
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Entonces, ¿Ines de verdad está...?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ahora no es el momento...
+[name="W"]  Ella... Enviaré a alguien a identificarla, a identificar su c— ...Tch.
+[name="W"]  Hablemos primero de trabajo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...Tres cosas.
+[name="Hoederer"]  Primero, Ines quería advertirte que algo anda mal con Talulah. Debió de ver algo más concreto, pero no sé qué.
+[name="Hoederer"]  Solo me dijo que al parecer Talulah tenía 'dos sombras'. Por su reacción, esto no es un efecto común de la interferencia de Artes.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Esa maldita cobarde... ¿Por qué nunca hablaba claro...?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Segundo, el viejo se fue. Recibió la orden de ir a buscar algo. Talulah ni siquiera intentó ocultarlo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ......
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...Por último, un mensajero ya partió hacia Victoria. Pronto, el regente sabrá todo lo que pasó aquí.
+[name="Hoederer"]  Theresis sabe muchas cosas y tiene a su alrededor otros tantos monstruos.
+[name="Hoederer"]  Si se le permite intervenir, esto dejará de ser un simple asunto entre Reunion y Ursus...
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ......
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ¡W! ¿Me estás escuchando?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...Demasiado ruido. Como de todos modos son puras buenas noticias, déjame un poco de paz y silencio.
+[name="W"]  Tienes la mano en la empuñadura de tu espada... desde que cruzaste la puerta.
+[name="W"]  Estabas igual cuando nos conocimos, como si fueras a matarme en cualquier momento.
+[name="W"]  Pero la forma en que mantuviste la calma hace un rato fue igual que Patriot—
+[name="W"]  ¿Qué piensas de verdad de todo esto?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Eso no importa.
+[Character(name="avg_npc_046#2")]
+[name="W"]  Y ninguno de nosotros importa. Todos lo sabemos, y las malas costumbres son difíciles de dejar.
+[name="W"]  Ines, ella...
+[name="W"]  Tengo derecho a escuchar lo que dijo, ¿no? ...Para respetar su sacrificio.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...Ustedes dos se parecen. Nunca piensan en las consecuencias de lo que hacen.
+[name="Hoederer"]  El regente no se quedará de brazos cruzados viendo cómo pierden el control. Si no puedes darle una respuesta adecuada, una convocatoria de Londinium destruirá todo lo que tanto te costó construir.
+[name="Hoederer"]  Irónicamente, todavía no sé qué intentas lograr, ni siquiera ahora.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...Quién sabe.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Solo no creas que puedes encargarte de todo tú sola, W. Tarde o temprano te arrepentirás, igual que yo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Tienes derecho a hacer preguntas porque evitaste el centro del remolino.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ¿De verdad? ¿Quién queda ahora en Rhodes Island?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...¿Por qué preguntas eso?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  He visto tus intercambios con el mensajero. Has estado siguiendo el rastro de Rhodes Island.
+[name="Hoederer"]  Esa compañía farmacéutica... Creí que solo había quedado atrapada en aquella guerra, pero resulta que la verdad no es tan simple.
+[name="Hoederer"]  Sobre todo, Scout...
+[name="Hoederer"]  ...Según tu plan, nos encargamos de todos los demás frentes durante la batalla para mantener Chernobog.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Sí, e hicieron un trabajo excelente—
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Pero alguien lo encontró de todos modos, al fantasma de Babel. Tú decidiste buscarlo en persona y luego lo dejaste ir.
+[name="Hoederer"]  Antes, habría visto eso como una señal de que no se podía confiar en ti.
+[name="Hoederer"]  Pero, por lo que parece, tampoco pensabas guardar el secreto mucho tiempo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ugh, ¿qué sentido tiene ocultarlo?
+[name="W"]  Si alguna vez has peleado en una batalla, seguro conoces a gente con cierta reputación.
+[name="W"]  Después de todo, si esas personas han luchado con uñas y dientes para seguir adelante, es inevitable.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ¿Cuál es tu plan ahora? Para empezar, no tendríamos que haber peleado contra ellos.
+[name="Hoederer"]  Si esa Kal'tsit sigue al mando de Rhodes Island,  esta podría ser una oportunidad...
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  No.
+[name="W"]  ¿Cuál crees que es mi objetivo?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...Ya veo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Dijiste que me ayudarías con esto. Lo acordamos.
+[name="W"]  Los mercenarios deshonestos valen lo mismo que los muertos, así que no me importa hacer unos arreglos adicionales.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Ines ya no puede ayudarte.
+[name="Hoederer"]  Y pronto... yo también tendré que irme.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ah, de eso no me había enterado. ¿Adónde?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Volveré a Victoria con el mensajero. El viaje durará unos tres o cuatro meses. Saldremos mañana antes del amanecer.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...¿Tanta prisa tienes por reunirte con Ines en la muerte? ¿Con tu reputación, piensas volver a Londinium cargando con todos esos pecados?
+[name="W"]  Probablemente te iría mejor huyendo de vuelta a Kazdel.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Mataste a Garcin y reorganizaste a los mercenarios. Alguien tiene que informárselo al regente.
+[name="Hoederer"]  Si nadie va a informarlo, nos tratará como hijos repudiados y nos arrojará directamente a la siguiente zona de guerra. A un campo de batalla a su alcance.
+[name="Hoederer"]  Cuando eso pase, de verdad no tendremos adónde huir.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Te arriesgas para cubrirme? ¿Por qué harías eso?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Su Majestad Theresa... Recordaba mi nombre. Y a mi familia.
+[name="Hoederer"]  Aunque Su Majestad ya no está, una parte de ella permanece en este escuadrón de mierda que no sirve para nada.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Cómo es que nunca la he visto?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Mmm. Por retorcidos que sean el carácter y los métodos de los Sarkaz, a juzgar por los resultados, siguen luchando por ese ideal tan elevado y poco realista.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...¿Siquiera sabes lo que estás diciendo?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Nos conocemos desde hace mucho, W.
+[name="Hoederer"]  Eso es todo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Por compasión, déjame recordarte algo también.
+[name="W"]  Esta es tu mejor oportunidad para escapar de Kazdel. Vete de aquí, pasa más allá de Lungmen y Ursus, a las tierras lejanas. Estoy dispuesta a hacer la vista gorda.
+[name="W"]  Pero si vuelves, ten claro que morirás.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Ja... Hace un momento dijiste que querías que te ayudara con lo tuyo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Si tu idea de ayudarme es suicidarte, te sugiero que conserves la vida.
+[name="W"]  Cuando me toque cobrar, me gustaría que algunos de mis deudores siguieran vivos.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  No necesariamente iría a morir. Según el humor del regente, hay muchos resultados posibles.
+[name="Hoederer"]  Han manipulado a Reunion hasta convertirlo en algo que va mucho más allá de lo que imaginas. Es muy posible que el regente cambie de idea.
+[name="Hoederer"]  ...En cualquier caso, ya no puedo darme el lujo de huir.
+[name="Hoederer"]  Dejé Kazdel. Y estoy por dejar este lugar. ¿Qué es lo peor que puede pasar? Patriot ya me enseñó bastante.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Te ha influido mucho en el poco tiempo que llevamos aquí.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Igual que a ti te influyó Theresa. Es lo mismo, ¿no?
+[name="Hoederer"]  Theresis está sentado en su trono. Aunque solo pueda llegar arrastrándome con la cabeza contra el suelo, tengo que llegar hasta él y averiguar qué piensa.
+[name="Hoederer"]  De lo contrario, si seguimos actuando con tanta imprudencia, eso sí será un suicidio.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Sabes, también podrías someterte a él.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Ya lo he pensado. Para que lo sepas, Garcin siempre sospechó de ti. Incluso una vez me ordenó matarte.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Ah, sí? Parece que las cosas habrían sido más entretenidas si le hubieras hecho caso.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Lo siento, pero no me gustan las mismas cosas que a ti.
+[name="Hoederer"]  Ahora, decidamos.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Mmm... No negaré que tengo curiosidad por saber qué se trae Theresis entre manos.
+[name="W"]  Aunque parece que no tengo opción.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Así es. Aunque rechaces mi propuesta, no pienso dejar que sigas dirigiendo todo.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  No vas a decir que es por mi bien, ¿verdad?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Claro que no. ¿Qué clase de Sarkaz anda cuidando de los demás?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ...Qué decepción, volviste a tus viejas costumbres. Pensé que seguirías cayendo.
+[name="W"]  Entonces, ¿ya tienes un plan?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ¿Por qué no le preguntas a Ines?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Ese chiste no tiene ninguna gracia.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Entonces, antes de irme, déjame contarte otro.
+[name="Hoederer"]  Ines me dijo una vez que parecías cada vez más lunática, pero actuabas con cada vez menos decisión.
+[Character(name="avg_npc_046#2")]
+[name="W"]  ¿Quién, yo? ¿De verdad crees eso?
+[name="W"]  ¿He estado usando menos bombas últimamente?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Tal vez. Por muy buena que seas para ocultarlo, llevamos demasiados años trabajando juntos.
+[name="Hoederer"]  Quién sabe, quizá confiamos en ti todo este tiempo.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[name="W"]  ...Entonces, ¿qué parte era el chiste?
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_cher_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$frontline_intro", key="$frontline_loop", volume=0.4)]
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  ...Ah, eres tú. Hoederer, el mercenario Sarkaz, ¿eh?
+[name="Soldado de Reunion"]  Oí que te ibas. ¿Qué quieres de nosotros?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Antes de irme, hay algo que quisiera confirmar...
+[name="Hoederer"]  ¿Alguno de ustedes vio personalmente a Ines caer en combate?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_047", focus=1)]
+[name="Soldado de Reunion"]  No.
+[name="Soldado de Reunion"]  Para cuando recibimos la solicitud de apoyo, la batalla ya había terminado.
+[name="Soldado de Reunion"]  La calle había quedado destrozada, y los cristales de Originium que dejó la Catástrofe provocaron una violenta reacción en cadena.
+[name="Soldado de Reunion"]  Controlamos la situación con unas pérdidas bastante mínimas—
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=2)]
+[Character(name="char_1002_nsabr_2", name2="avg_npc_047", focus=1)]
+[name="Soldado de Reunion"]  ...¿Qué estás haciendo?
+[Character(name="char_1002_nsabr_2", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Tú, el de Ursus, estás bastante tranquilo para alguien que acaba de ver caer a un compañero frente a sus ojos.
+[Character(name="char_1002_nsabr_2", name2="avg_npc_047", focus=1)]
+[name="Soldado de Reunion"]  ...
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Apestas a conspiración y a guerra. Un olor demasiado familiar—
+[name="Hoederer"]  Si Ines estuviera aquí, seguro diría eso.
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  Así que de eso se trata. Es muy común que la gente descargue su rabia contra los Infectados por la muerte de un compañero.
+[name="Soldado de Reunion"]  Solo pensé que serías un poco más inteligente que W.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...Un poco más inteligente, ¿eh?
+[name="Hoederer"]  Sí, ahora que lo pienso, he sido un poco sobreprotector con ella. Siempre lo he sido.
+[name="Hoederer"]  Pero no porque temiera que se metiera en problemas. Verás, me preocupaba más quedarme sin nadie a quien matar.
+[name="Hoederer"]  Después de todo, yo también soy un Sarkaz... uno de verdad.
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  ¡Tú——!
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

@@ -1,0 +1,203 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 4 (antes)
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1, fadetime=2,block=true)]
+[PlayMusic(intro="$mist_loop", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=0.6)]
+Buaaa...
+¡Tengo hambre!
+¿Dónde está papá? ¿Adónde se fue?
+¡Quiero a mi papá...! ¡Papá! ¡Papááá!
+¡Papá vendrá a buscarme!
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ......!
+[name="GreyThroat"]  ¿Un niño?
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="GreyThroat"]  Blaze-4, Amiya-1, respondan. Estoy en los barrios bajos. Calle 4, edificio número 10. Hay un niño sobreviviente, Infectado.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character]
+[name="Niño"]  Buaaa...
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ...Hola.
+[Character]
+[name="Niño"]  ¿Q- quién eres?
+[Character]
+[name="Niño"]  ¿Eres de Lungmen?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  No te haré daño. No hablo bien la lengua de Ursus. No soy una enemiga.
+[Character]
+[name="Niño"]  ¿Qué dijiste?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Ven conmigo. Aquí es peligroso.
+[Character]
+[name="Niño"]  No puedo... El tío dijo que me quedara aquí.
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Pero te llevaré a buscar a tu papá.
+[Character]
+[name="Niño"]  ¿Puedes hacerlo?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Puedo hacerlo.
+[name="GreyThroat"]  Tú, que te escondes detrás de mí, sal.
+[Character(name="char_1002_nsabr_1")]
+[name="Miembro de Reunion"]  Tú eres...
+[name="Miembro de Reunion"]  No estás con ellos.
+[name="Miembro de Reunion"]  ¿Eres... de Rhodes Island?
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  Niño, quédate atrás. No te acerques.
+[name="GreyThroat"]  Suelta tu arma y sal con las manos en alto.
+[Character(name="char_367_swllow_1#4",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¿Qué?
+[name="Miembro de Reunion"]  ¿No viniste a salvarnos?
+[name="Miembro de Reunion"]  ¿Ustedes, los de Rhodes Island, no saben qué se esconde aquí?
+[name="Miembro de Reunion"]  Nos costó mucho preparar esta emboscada... Si no logramos atraerlos y acabar con ellos, ¡nos matarán a todos!
+[Character(name="char_367_swllow_1#4",name2="char_1002_nsabr_1",focus=1)]
+[name="GreyThroat"]  Están usando a niños como carnada. Merecen que los maten.
+[Character(name="char_367_swllow_1#4",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¿Crees que esto terminará cuando estemos muertos?
+[name="Miembro de Reunion"]  Aunque nos maten, no dejarán ir a los niños. ¡No dejarán ir a nadie!
+[name="Miembro de Reunion"]  ¡Si bastara con eso, moriríamos con gusto para salvar a los niños!
+[name="Miembro de Reunion"]  ¡Ni siquiera te atacamos!
+[Character(name="char_367_swllow_1#4",name2="char_1002_nsabr_1",focus=1)]
+[name="GreyThroat"]  ¿Quién está matando niños...? ¿Los de los impermeables negros?
+[Character(name="char_367_swllow_1#4",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¡Los has visto, entiendes lo que pasa! ¡Están masacrando a todos!
+[Character(name="char_367_swllow_1",name2="char_1002_nsabr_1",focus=1)]
+[name="GreyThroat"]  Eso no es excusa. Después de capturarlos, solicitaré que los protejan.
+[Character(name="char_367_swllow_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  ¿Y se supone que debemos confiar en ti? Esa ballesta tuya sirve para matar. ¿Qué estás protegiendo?
+[Character(name="char_367_swllow_1",name2="char_1002_nsabr_1",focus=1)]
+[name="GreyThroat"]  Por ahora, protejo sus vidas.
+[Character(name="char_367_swllow_1",name2="char_1002_nsabr_1",focus=2)]
+[name="Miembro de Reunion"]  Ahórratelo. ¡Nos encargaremos de ti y volveremos a preparar la trampa!
+[name="Miembro de Reunion"]  Ya recibimos la orden de reagruparnos y retirarnos. ¡Morir aquí sería deshonrar a los compañeros que murieron para salvar a sus hijos!
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ...¡Niño, ponte a cubierto!
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[delay(time=0.6)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[delay(time=0.5)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[delay(time=1)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[delay(time=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Hm...
+[name="GreyThroat"]  ¿Sigo viva?
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_017_homura_3#3")]
+[name="???"]  ¿Crees que estarías mejor muerta?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ¿Operadora Blaze?
+[Dialog]
+[Character]
+[Character(name="char_017_homura_3#5",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Blaze"]  No es como si tu muerte fuera a resolver algo. Mejor sigue viviendo.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#5",focus=1)]
+[name="GreyThroat"]  ¿Qué pasó con... los de Reunion? ¿Y con los niños?
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  ......
+[name="Blaze"]  Operadora GreyThroat, me equivoqué contigo. Y lo siento.
+[Character(name="char_367_swllow_1#4",name2="char_017_homura_3#5",focus=1)]
+[name="GreyThroat"]  ¡Los niños!
+[Character(name="char_367_swllow_1#4",name2="char_017_homura_3#9",focus=2)]
+[name="Blaze"]  ¡Me encargué de los de Reunion! ¡Escondí a los niños! ¡Escúchame de una vez!
+[Character(name="char_367_swllow_1#3",name2="char_017_homura_3#9",focus=1)]
+[name="GreyThroat"]  No hace falta... mientras los niños estén a salvo.
+[Character(name="char_367_swllow_1#3",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  ¿Puedes dejar de ser tan insoportable por cinco minutos?
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#5",focus=1)]
+[name="GreyThroat"]  ¿En qué te equivocaste conmigo?
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  Te vi dar un paso al frente para luchar por niños Infectados. Fue muy leng noi.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=1)]
+[name="GreyThroat"]  Tu dialecto de Lungmen es pésimo.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  ¡Oye, lo improvisé! Pero en serio, pensé que solo eras una chica no infectada y sin corazón, que se había unido a Rhodes Island para espiarnos o algo así. Me equivoqué contigo.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=1)]
+[name="GreyThroat"]  Si fuera una espía, así conseguiría que confiaras en mí. Siempre que no fueras tan tonta como para dejarme morir desangrada...
+[name="GreyThroat"]  ¿Tú me vendaste?
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  Sigo siendo una operadora de élite. Es mi trabajo.
+[name="Blaze"]  En fin, tienes razón.
+[name="Blaze"]  Pero aunque fueras una espía, hiciste lo correcto. Así que salvaré la vida de esta espía y luego la mandaré al departamento jurídico.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=1)]
+[name="GreyThroat"]  Podría huir.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  No digas tonterías. ¿Cómo vas a correr más rápido que yo?
+[name="Blaze"]  Confiar no significa bajar la guardia. Significa saber qué harás y qué no.
+[name="Blaze"]  Si haces lo correcto, te apoyaré. Si haces algo malo, lo corregiré, o lo impediré si hace falta. Eso es confiar.
+[name="Blaze"]  Gracias, GreyThroat. Confiaste en mí y corregiste mis ideas equivocadas con tus buenas acciones.
+[name="Blaze"]  Y lo siento.
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=1)]
+[name="GreyThroat"]  ......
+[Character(name="char_367_swllow_1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  Pero de verdad tienes que aprender a tratar con la gente. No querían complicarte las cosas, estaban actuando para sobrevivir.
+[name="Blaze"]  Si metes la pata, igual tendrás que ir al departamento jurídico.
+[Character(name="char_367_swllow_1#3",name2="char_017_homura_3#4",focus=1)]
+[name="GreyThroat"]  Da igual.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Dialog]
+[Character]
+[Decision(options="¡Bien hecho!;......;¿Parece que se llevan mejor?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  Eso creo... Al menos Blaze lo está intentando. Es muy propio de ella dejar atrás sus prejuicios tan rápido.
+[name="Amiya"]  Los operadores de élite de Rhodes Island tienen más que una habilidad increíble para el combate. Blaze también es sociable y sabe tratar con la gente. Además, tiene sus propias opiniones.
+[name="Amiya"]  Si quieres dirigirla y contar con su apoyo, tendrás que ganarte su confianza. Y primero tienes que aprender cómo.
+[name="Amiya"]  He luchado junto a Blaze durante mucho tiempo. Y creo... Creo que tú también puedes hacerlo, Doctor.
+[Decision(options="No me va mal.;......;Ella tiene que cooperar.", values="1;2;3")]
+[Predicate(references="1")]
+[name="Amiya"]  Pero que no te vaya mal... no basta, ¿verdad?
+[name="Amiya"]  Aunque parece despreocupada, Blaze tiene una personalidad compleja.
+[name="Amiya"]  Dale tiempo, presta atención y sé que lo lograrás, Dr. {@nickname}.
+[name="Amiya"]  ¡Pero tienes que esforzarte más!
+[Predicate(references="2")]
+[name="Amiya"]  Aprender a confiar el uno en el otro no es fácil, pero es necesario.
+[name="Amiya"]  Necesitamos tu capacidad, Doctor, y tú necesitas ganarte a los operadores para que hagan realidad tus tácticas.
+[name="Amiya"]  Es un proceso largo, pero tienes que pasar por él.
+[Predicate(references="3")]
+[name="Amiya"]  Blaze es una operadora de élite que destaca en las operaciones de asalto. No tiene mucho que aportar en cuanto a estrategia.
+[name="Amiya"]  De verdad necesita tu apoyo. O puedes verlo así: ella hará realidad tus estrategias en el campo de batalla. Es una profesional.
+[name="Amiya"]  Yo diría que ya está cooperando.
+[Predicate(references="1;2;3")]
+[name="Amiya"]  Por ejemplo, mira dónde estamos ahora...
+[name="Amiya"]  Nuestros operadores siguen nuestras órdenes por sentido del deber, no por confianza.
+[name="Amiya"]  La verdadera confianza nace de comprenderse. Es lo que Blaze está intentando construir con GreyThroat.
+[name="Amiya"]  Oh...
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Parece que tenemos compañía. Más de Reunion.
+[name="Amiya"]  Démosle a Blaze un poco más de espacio para disculparse. Todavía tiene que meter la pata unas cuantas veces más.
+[Decision(options="¡Entonces ganémosles algo de tiempo!;......;Así que suele meter la pata al hablar, ¿eh?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Amiya"]  Sí.
+[name="Amiya"]  Sabe conversar, pero no se le da tan bien expresar sus sentimientos.
+[name="Amiya"]  Más que disculparse con GreyThroat, lo que está haciendo es enfrentar sus prejuicios más arraigados.
+[name="Amiya"]  Los prejuicios de la gente normal contra los Infectados no van en una sola dirección... Nosotros también tenemos problemas con los no infectados.
+[name="Amiya"]  El enemigo que llevamos dentro es tan enemigo como el que está afuera.
+[Decision(options="Derrotaremos a ambos.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ...Lo haremos.
+[name="Amiya"]  Escucha.
+[name="Amiya"]  Esos miembros de Reunion estaban muertos de miedo.
+[name="Amiya"]  Ni nosotros ni la L. G. D. podemos causar tanto miedo. Estaban dispuestos a traicionar todo aquello en lo que creían.
+[name="Amiya"]  Se encontraron con algo más... ¿Pero qué podría haberlos aterrorizado así?
+[name="Amiya"]  Y... ¿también tendremos que luchar contra eso?
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

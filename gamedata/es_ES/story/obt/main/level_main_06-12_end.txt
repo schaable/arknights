@@ -1,0 +1,316 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 2 (después)
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1, fadetime=2)]
+[Delay(time=2)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Los... los Yetis...
+[name="Miembro de Reunion"]  ...Me duele que todos hayan muerto así en Lungmen. Una esperanza menos, una leyenda menos para los Infectados.
+[name="Miembro de Reunion"]  Muévete. Viene la L. G. D.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  Lo sé.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ...Hay algo raro en tu mirada.
+[name="Miembro de Reunion"]  Para ser sincero, siempre pensé que eras una espía de Lungmen.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  ¿Y ahora?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  De todos modos, nadie lo creería.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  Una verdadera espía te mataría para que no hablaras.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  No me preocupa que me mates. Mira cómo está Lungmen. Aunque fueras de Lungmen, no podrías volver.
+[name="Miembro de Reunion"]  La pasarías aún peor que nosotros.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  ...Entonces no lo soy. En realidad, ya no soy nada.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ¿Qué haces? Vaya, ¿eso es una flor?
+[name="Miembro de Reunion"]  Oooh, ¿estas son tus Artes? Qué bonita.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  Alguien tiene que dejarles una muestra de respeto.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_indoor_f",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  Cuántas demoras... qué pérdida de tiempo.
+[Character(name="avg_npc_041")]
+[name="???"]  Creo que lo hicieron bien. Les doy la máxima calificación por eliminar a todo el Movimiento Reunion de la ciudad de Lungmen en un solo día.
+[Character(name="avg_npc_040")]
+[name="???"]  Wei Yenwu es impresionante.
+[Character(name="avg_npc_041")]
+[name="???"]  Taihe, ¿has oído ese rumor?
+[Character(name="avg_npc_039_1",name2="avg_npc_041",focus=1)]
+[name="Censora"]  ¿Hablas del pasado de Wei Yenwu?
+[Character(name="avg_npc_040")]
+[name="Taihe"]  No indaguen en esos asuntos.
+[Character(name="avg_npc_039_1",name2="avg_npc_041",focus=2)]
+[name="???"]  Perdón. Pero ¿qué tan hábiles son los Black Cloaks en comparación con la Guardia Imperial?
+[Character(name="avg_npc_039_1",name2="avg_npc_041",focus=1)]
+[name="Censora"]  Jum. Los sobreestimas. Aunque sí tienen algunas habilidades excepcionales...
+[Character(name="avg_npc_040")]
+[name="Taihe"]  ¡Cuidado!
+[Character]
+[name="???"]  ¡¡¡Malditos!!!
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  ——¿Una Infectada?
+[Dialog]
+[Character(name="char_017_homura_3#6")] 
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[delay(time=1)]
+[Character(name="avg_npc_041")]
+[name="???"]  ¡Sss!
+[Character(name="char_017_homura_3#6",name2="avg_npc_041",focus=1)] 
+[name="Blaze"]  ——¡¿Un alambre?!
+[Character(name="char_017_homura_3#6",name2="avg_npc_041",focus=2)] 
+[name="???"]  No quieres matarme de verdad, ¿o sí? Puedes usar Artes.
+[Character(name="char_017_homura_3#5",name2="avg_npc_041",focus=1)] 
+[name="Blaze"]  Siempre he oído que los hombres que usan alambres como armas son todos, literalmente todos, unos psicópatas.
+[Character(name="char_017_homura_3#5",name2="avg_npc_041",focus=2)] 
+[name="???"]  Así es, eso dicen...
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  Infectada, no interfieras en asuntos oficiales. Ten cuidado, o te trataré igual que a los demás.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Si unas unidades armadas sin identificar mueren en el campo de batalla, no hay mucho que hacer, ¿verdad?
+[Character(name="char_017_homura_3#5",name2="avg_npc_041",focus=2)] 
+[name="???"]  Nosotros también podemos declarar que estás actuando en coordinación con Reunion.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_010_chen_1#1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Ch'en"]  No tienen autoridad para investigar a mi compañera.
+[Character(name="avg_npc_041",name2="char_010_chen_1#1",focus=1)] 
+[name="???"]  Sabemos muy bien que hay una nave de una 'Especialista en Contramedidas contra los Infectados' atracada en Lungmen, superintendenta Ch'en. Esa es la única razón por la que la señorita Blaze aún no ha sufrido daño alguno.
+[Character(name="avg_npc_041",name2="char_010_chen_1#5",focus=2)] 
+[name="Ch'en"]  Entonces, ¿cuánto más necesitan ver? ¿Cuánto más deben poner a prueba a los habitantes de esta ciudad a costa de sus propias vidas?
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  Habla con respeto. Evaluamos la capacidad de Lungmen para controlar los riesgos por la importancia que les damos.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Entonces, perdónenme. Lo diré de otra manera.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  ¿Están disfrutando esta farsa?
+[Character(name="avg_npc_039_1")]
+[name="Censora"]  Pff.
+[Character(name="char_010_chen_1#4")]
+[name="Ch'en"]  Baja el arma, Blaze. No estamos al servicio de estas personas tan respetables, y tampoco son de los de los impermeables.
+[Character(name="char_017_homura_3#5",name2="avg_npc_041",focus=2)] 
+[name="???"]  Mis disculpas, señorita Blaze. Espero no haberle causado ninguna molestia.
+[Character(name="char_017_homura_3#5",name2="avg_npc_041",focus=1)] 
+[name="Blaze"]  ...Eres muy cortés. Pero tu tono me saca de quicio.
+[Character(name="char_017_homura_3#5",name2="avg_npc_041",focus=2)] 
+[name="???"]  Sabes reconocer la forma de hablar de Yan.
+[name="???"]  Heredaste mucho de tu padre. Por desgracia, ahora no eres más que una Infectada. Tu camino será difícil. Y corto.
+[Character(name="char_017_homura_3#6",name2="avg_npc_041",focus=1)] 
+[name="Blaze"]  ......¿Tú......?
+[Character(name="avg_npc_040")]
+[name="Taihe"]  Vamos.
+[Character(name="avg_npc_041")]
+[name="???"]  Hasta luego, entonces, señorita Blaze, superintendenta Ch'en.
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Espera! ¡¿Qué acabas de decir de mi papá?!
+[name="Blaze"]  ¡Alto!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Blaze!
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ......
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Recuerda la misión!
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Entendido.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  Oficial Ch'en.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  No encontramos rastros del comandante enemigo.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  ¿Cuál?
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Solo sabemos de Mephisto.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  Dejen que Rhodes Island se encargue del resto.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  No hay necesidad de apresurarse. Esta campaña está prácticamente terminada.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=1)]
+[name="Amiya"]  Pero tiene que pagar... por las atrocidades que cometió.
+[Character(name="char_002_amiya_1#7",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Entonces lo dejamos en sus manos.
+[name="Ch'en"]  Separémonos por ahora. Hay algo más que necesito ver con mis propios ojos.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  Espera un momento, señorita de la L. G. D.
+[Character(name="char_010_chen_1#1",name2="char_017_homura_3#5",focus=1)]
+[name="Ch'en"]  ¿Qué pasa?
+[Character(name="char_010_chen_1#1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  ...Gracias por lo de hace un momento.
+[name="Blaze"]  Eso es todo.
+[Character(name="char_010_chen_1#1",name2="char_017_homura_3#4",focus=1)]
+[name="Ch'en"]  Claro. A ti también.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Por qué tuviste que actuar justo en ese momento? Blaze... No sueles cometer errores en situaciones así.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  Por un lado, estaba muy enojada...
+[name="Blaze"]  Por otro, me di cuenta de que la señorita de la L. G. D., Ch'en, también se estaba enojando.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#5",focus=1)]
+[name="Amiya"]  Tampoco podemos saber cuál de los dos bandos tiene derecho a opinar.
+[Character(name="char_002_amiya_1#7",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  Así que elijo al que me cae bien.
+[name="Blaze"]  Perdón. No volverá a pasar.
+[Character(name="char_002_amiya_1#4",name2="char_017_homura_3#4",focus=1)]
+[name="Amiya"]  ...No, Blaze. Me toca a mí decir que no volverá a pasar.
+[name="Amiya"]  Pero no puedo decirlo. No puedo prometerlo.
+[name="Amiya"]  Los Yetis...
+[Character(name="char_002_amiya_1#4",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  ......
+[name="Blaze"]  Conejita tonta.
+[Character(name="char_002_amiya_1#1",name2="char_017_homura_3#4",focus=1)]
+[name="Amiya"]  Oye, no me acaricies la cabeza. Todavía tengo que crecer...
+[name="Amiya"]  ...Al menos, no lo hagas por mucho tiempo.
+[Character(name="char_002_amiya_1#1",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  Lo sé, lo sé.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="???"]  ¿Cómo te sientes?
+[Decision(options="Tú.;......;¿Puedo ayudarte?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Dialog]
+[Character(name="char_003_kalts_1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Kal'tsit"]  Estaba por aquí.
+[name="Kal'tsit"]  Tu estado emocional está fluctuando. Parece que tuviste un contacto más cercano con esta unidad de Reunion en las ruinas de Chernobog.
+[name="Kal'tsit"]  Por lo que puedo ver, la capitana de esta unidad no participó en la batalla.
+[Decision(options="Eso significa...", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Lungmen no seguirá persiguiendo a estos Infectados. Pero Rhodes Island tiene más que hacer.
+[name="Kal'tsit"]  Lungmen no interferirá en lo que pase después. Y tú puedes elegir no participar.
+[name="Kal'tsit"]  ...Pero participarás. Ya sea que el nombre clave del Infectado sea 'Mephisto' o 'FrostNova'.
+[Decision(options="¿Adónde vas?", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  Tengo mucho trabajo por delante.
+[name="Kal'tsit"]  Ah, y Dr. {@nickname}......
+[name="Kal'tsit"]  No me mires así.
+[Decision(options="Déjate de secretos.;......;Amiya dijo que Rhodes Island necesita confianza.", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  Pero tú y yo no necesitamos confianza.
+[name="Kal'tsit"]  Necesitas la confianza de los operadores de Rhodes Island, no la mía.
+[name="Kal'tsit"]  ——Te conozco demasiado bien como para confiar en ti. Igual que tú nunca confiaste en mí, en los viejos tiempos.
+[Decision(options="¿Cómo voy a saber lo que pasó en los viejos tiempos?;¿Los viejos tiempos?;¿Hay algo que pueda hacer al respecto ahora?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Kal'tsit"]  ......
+[name="Kal'tsit"]  Cierto.
+[name="Kal'tsit"]  ......
+[name="Kal'tsit"]  Me expresé mal. Olvídalo.
+[name="Kal'tsit"]  Ten cuidado en la próxima operación. Solo un comandante de los más peligrosos entrenaría a una escuadra de Infectados capaz de luchar hasta la muerte sin titubear.
+[name="Kal'tsit"]  Por supuesto, tú decides si quieres seguir hasta el final.
+[name="Kal'tsit"]  Y conserva tus fuerzas. Quizá no tengamos tiempo de descansar.
+[Decision(options="La batalla por Lungmen terminó.", values="1")]
+[Predicate(references="1")]
+[name="Kal'tsit"]  No es tan sencillo. Al menos, eso creo.
+[name="Kal'tsit"]  Dr. {@nickname}, de ahora en adelante, tú decides si asumirás la responsabilidad de Rhodes Island...
+[name="Kal'tsit"]  ...'Si serás o no alguien digno de la confianza de un operador de Rhodes Island'.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_undergroud_n",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  Ah, señora FrostNova, ya despertó...
+[name="Ballestero Fantasma"]  ...¡Con calma! Déjeme ayudarla.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Estoy bien. No soy... tan frágil.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ——
+[name="Ballestero Fantasma"]  ¿Adónde va? No puede volver.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ......
+[name="FrostNova"]  Entonces, mis hermanos y hermanas...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ...¡No puede volver!
+[name="Ballestero Fantasma"]  Fue por usted que ellos...
+[Character(name="char_1505_frstar_1#9")]
+[name="FrostNova"]  ¡No insultes a mi escuadra!
+[Character(name="avg_npc_016",name2="char_1505_frstar_1#9",focus=1)]
+[name="Ballestero Fantasma"]  ¡Ugh!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Ellos sí... *tos* se preocupaban por mí.
+[name="FrostNova"]  ¡Pero dieron sus vidas con tanta valentía por los Infectados!
+[name="FrostNova"]  ¡Libraron su última batalla para que más de los suyos pudieran vivir, no por una sola persona!
+[name="FrostNova"]  *Tos* *tos fuerte* *tos*...
+[name="FrostNova"]  *Tos* Guj... Mmg...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  Señora FrostNova...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Basta con lo de señora. ¿Me llamas así porque te parezco débil?
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ......!
+[name="Ballestero Fantasma"]  ¡Perdón!
+[name="Ballestero Fantasma"]  Es que nos la dejaron a nuestro cuidado en este estado.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Y ahora ya no están, y nunca pude cumplir las promesas que les hice.
+[name="FrostNova"]  Ni siquiera tengo la oportunidad de compensárselo.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  FrostNova...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ...El que está desplomado contra la pared.
+[name="FrostNova"]  Mephisto.
+[name="FrostNova"]  ¿Sigue inconsciente?
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  No sabemos. Ha estado así todo este tiempo. No dice nada. No hace nada.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ......
+[name="FrostNova"]  Llévenselo de vuelta. Ya es suficiente.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  Entendido. Uf, pensé que...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ¿Que yo qué?
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  Pensé que lo matarías.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Ya no hace falta. Creo que sé lo que pasó fuera de los barrios bajos.
+[name="FrostNova"]  Esa mirada abatida...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ¿Oh...?
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ...Y, de vez en cuando...
+[name="FrostNova"]  Recuerdo aquel día, hace tres o cuatro años, en que se esforzó con todas sus fuerzas por cantar.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ¿Puede cantar? Pero Faust dijo que su garganta...
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  Se esforzó mucho.
+[name="FrostNova"]  Igual que todos nosotros, los Infectados. Aunque algún día todos sucumbiremos a la Oripatía...
+[name="FrostNova"]  Seguimos esforzándonos con todas nuestras fuerzas por vivir.
+[name="FrostNova"]  Que el resto de su vida siga castigándolo.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Dime, Ballestero Fantasma, ¿Rhodes Island participó en esa pelea?
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ¿Te refieres a...?
+[name="Ballestero Fantasma"]  ...No, hasta donde sé, no lucharon contra los Yetis.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ...Qué infantil.
+[Character(name="avg_npc_016",name2="char_1505_frstar_1",focus=1)]
+[name="Ballestero Fantasma"]  ¿Estás segura de que quieres quedarte?
+[name="Ballestero Fantasma"]  Tal vez no nos persigan, FrostNova. No tienes que morir aquí.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Conocí a algunas personas en las ruinas. Quiero volver a verlas.
+[name="FrostNova"]  De hecho, se lo prometí.
+[name="FrostNova"]  Y sé que vendrán.
+[Character(name="char_1505_frstar_1")]
+[name="Ballestero Fantasma"]  FrostNova...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="FrostNova"]  Vete, hermano.
+[name="FrostNova"]  Reunion perdió esta batalla. Y quizá Reunion se equivocó.
+[name="FrostNova"]  Pero tú no. Todavía puedes elegir, puedes hacerlo mejor.
+[name="FrostNova"]  Vete. Y no mires atrás.
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

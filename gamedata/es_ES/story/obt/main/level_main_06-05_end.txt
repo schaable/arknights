@@ -1,0 +1,231 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 2 (después)
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.6, crossfade=1.5, delay=0.5)]
+[Background(screenadapt="coverall", image="bg_lungmen_d",fadetime=2,block=true)]
+[Delay(time=2)]
+Mientras tanto, al otro lado de los barrios bajos...
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¡Cálmate! Repítelo despacio.
+[Character]
+[name="Miembro de Reunion"]  P- pero... todos... ¡están todos muertos!
+[name="Miembro de Reunion"]  ¿Qué está pasando? ¿Qué pasó? ¡No puedo ver! ¡No veo nada!
+[name="Miembro de Reunion"]  ¡Gah!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¡Repite!
+[Dialog]
+[Character]
+......
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ......
+[name="Crownslayer"]  ¡Informa!
+[Dialog]
+[Character]
+...uf.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¿¡Quién anda ahí!?
+[name="Crownslayer"]  ...ese olor. ¡No entren en pánico! ¡Todos siguen aquí!
+[name="Crownslayer"]  ¡Escuchen!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Miembro de Reunion"]  ¡Aaah! ¡Es rojo! ¡Lo vi! ¡Vi lo rojo!
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¡Cálmenlo!
+[Dialog]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+... (Risas inhumanas).
+[name="Miembro de Reunion"]  Yo... Quiero irme a casa... Quiero volver a Ursus...
+[name="Miembro de Reunion"]  ¡Aquí hay fantasmas! ¡Y monstruos! Vi las sombras... ¡de dos mujeres!
+[name="Miembro de Reunion"]  ¡Aaaaaagh! ¡Quiero irme a casa!
+[name="Miembro de Reunion"]  ¡No debimos haber venido, Crownslayer!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ¿Me reciben? ¡Respóndanme!
+[name="Crownslayer"]  Es fácil perderse en estos barrios bajos, pero no dejen que el enemigo los confunda. ¡Estamos completamente a salvo!
+[name="Crownslayer"]  (¿Cómo pueden seguir localizándonos con toda esta niebla?)
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Background(fadetime=1,block=true)]
+[name="Talulah"]  En cuanto a la traidora, sé dónde está.
+[name="Talulah"]  Está en Lungmen. Mátala. Hazte un nombre que tus enemigos teman.
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ......!
+[Character]
+[name="FrostNova"]  ¿Y después de matar a tu rival, qué? No olvides a tu verdadero enemigo.
+[Dialog]
+[Character(name="char_144_red_7#8",fadetime=0.4,block=true)]
+[delay(time=0.8)]
+[Character(fadetime=0.3,block=true)]
+[delay(time=0.5)]
+[Character(name="char_1502_crowns")]
+[name="Crownslayer"]  ——¿¡Quién!?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$darkness02_loop", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_308_swire_1#6",name2="char_015_lmg",focus=1)]
+[name="Swire"]  ¡Tráiganmela!
+[Character(name="char_308_swire_1#6",name2="char_015_lmg",focus=2)]
+[name="Guardia"]  Disculpa, Swire, ¿a quién tenemos que traerte?
+[Character(name="char_308_swire_1#6",name2="char_015_lmg",focus=1)]
+[name="Swire"]  ¡¡¡Tráiganmela!!!
+[Character(name="char_308_swire_1#6",name2="char_015_lmg",focus=2)]
+[name="Guardia"]  ¿Eh?
+[Character]
+[name="Guardia"]  (¿De quién está hablando?)
+[name="Oficial de la L. G. D."]  (No sé, tal vez...)
+[Character(name="char_308_swire_1#6",name2="char_015_lmg",focus=1)]
+[name="Swire"]  ¡A esa escoria de las alcantarillas con el pelo rosa! ¡Marquen 100800-00200-rct211-93001! ¡Ese es su número!
+[Character]
+[name="Guardia"]  (¿Cómo se memorizó un número tan largo?)
+[name="Oficial de la L. G. D."]  (Ese número me suena... ¿Será el de aquella señorita...?)
+[Character(name="char_308_swire_1#6",name2="char_015_lmg",focus=1)]
+[name="Swire"]  ¿¡Qué están murmurando ustedes dos!?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="???"]  Hola.
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  ¿¡Qué te traes entre manos, rata inmunda!? ¿¡Qué has hecho!?
+[Character]
+[name="???"]  ¿Y por qué sospechas de mí?
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  Me alegra que no hayas sido tú. Uf. Me tenías preocupada...
+[Character]
+[name="???"]  ......
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ......
+[name="Swire"]  ¿Sospechar de ti por qué?
+[Character]
+[name="???"]  Si hablas de las fuerzas especiales, eso fue obra mía.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ......
+[name="Swire"]  Lin Yühsia, creo que escuché mal. Escuché mal, ¿verdad?
+[Character]
+[name="Lin Yühsia"]  La L. G. D. tiene sus asuntos y nosotros tenemos los nuestros.
+[name="Lin Yühsia"]  Wei Yenwu cuenta con ustedes para mantener el orden en Lungmen, y nosotros estamos aquí para eliminar lo que Lungmen no necesita.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ¿Sabes lo que hizo ese equipo en los barrios bajos?
+[Character]
+[name="Lin Yühsia"]  Los ayudaron a encargarse de Reunion con bastante eficiencia.
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  ¡Esa zona de contención le costó sangre, sudor y lágrimas a tu padre!
+[name="Swire"]  ¡Gracias a él y a su trabajo en los barrios bajos, Lungmen es lo que es hoy!
+[Character]
+[name="Lin Yühsia"]  ¿Sabes cuál es su objetivo?
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  Lo dejaste muy claro. Los barrios bajos están llenos de escondites para Reunion, sin mencionar su ruta de invasión. ¡Los arrasarían!
+[name="Swire"]  ¿No es así?
+[name="Swire"]  Ahora trabajamos con Rhodes Island. ¡Reunion no puede con nosotros! ¡No tienen que hacer esto!
+[Character]
+[name="Lin Yühsia"]  Sacas conclusiones antes de que siquiera pueda explicarme...
+[name="Lin Yühsia"]  Aunque Reunion sin duda no puede con nosotros, sigue siendo un problema que las fuerzas civiles no pueden resolver.
+[name="Lin Yühsia"]  Debemos usar el verdadero poder de nuestra ciudad para erradicar esta amenaza. Así es como enfrento a los invasores.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ¿Por qué no puedes confiar en Rhodes Island y en nuestra propia L. G. D.?
+[Character]
+[name="Lin Yühsia"]  ¿Por qué deberíamos confiar en Rhodes Island? ¿Y por qué ensuciar las manos de la L. G. D.?
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ¿Cómo que ensuciar...?
+[name="Swire"]  No me digas que no tenías otra opción. Ese es el territorio de tu padre.
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  ¡Construir cuesta mucho más que destruir!
+[name="Swire"]  Una persona puede romper un vidrio en un segundo... ¿Sabes cuánto tiempo lleva fabricarlo? ¿Cuántas personas intervienen?
+[Character]
+[name="Lin Yühsia"]  Swire.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ¿Hm?
+[Character]
+[name="Lin Yühsia"]  ¿Sabes qué teme la gente? ¿Sabes qué asusta a las cámaras de comercio?
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  ¿Qué te pasa? ¿Acaso no estamos luchando contra Reunion?
+[Character]
+[name="Lin Yühsia"]  De verdad no entiendes nada.
+[Character(name="char_308_swire_1#5")]
+[name="Swire"]  Bien. Rata inmunda... No entiendo. ¿Podría rebajarme a pedirte que me honres con una explicación?
+[Character]
+[name="Lin Yühsia"]  Los Infectados... son cada vez más. La gente les tiene miedo, y no le importa si son de Reunion o no.
+[name="Lin Yühsia"]  En resumen, no vayas a buscar en las alcantarillas.
+[playsound(key="$transmission", volume=0.4)]
+[delay(time=1)]
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  ¿Eh?
+[name="Swire"]  ¿Hola? ¿¡Sigues ahí!? ¡¡Rata apestosa comemierda!!
+[name="Swire"]  ¡Te atreves a colgarme! ¡Sei puk gaai syu ah! ¿¡¡Cómo te atreves a colgarme!!?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Blocker(a=0,fadetime=1, block=true)]
+[Character(name="avg_npc_036")]
+[name="Lin Yühsia"]  ......
+[name="Lin Yühsia"]  ¿Ch'en ahuyentó a los Black Cloaks?
+[name="Lin Yühsia"]  Qué hacer al respecto...
+[name="Lin Yühsia"]  Seguirán adelante sin detenerse por ella y acelerarán el paso. Hm, eso servirá.
+[name="Lin Yühsia"]  Papá, si estuvieras en mi lugar, si fueras joven y estuvieras en mi lugar, tú también harías esto, ¿verdad?
+[name="Lin Yühsia"]  ...¿Qué estoy haciendo...?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(screenadapt="coverall", image="bg_outcity_1", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  ¿Qué quieres decir? Eso es imposible.
+[Character(name="char_1507_Mephisto_1#2",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Tu rebaño se está reduciendo.
+[name="Ballestero Fantasma"]  El ataque inicial fue feroz y aterrador, pero... No sabemos bien por qué, pero nuestros exploradores informan que su número no está aumentando.
+[name="Ballestero Fantasma"]  Por desgracia, el grupo más perjudicado por esta táctica fue el escuadrón de Reunion que sufrió el ataque inicial.
+[Character(name="char_1507_Mephisto_1#3",name2="avg_npc_016",focus=1)]
+[name="Mephisto"]  ¿Quién? ¿Quién hizo esto? ¿La L. G. D.? ¡La L. G. D. jamás podría contener a mi rebaño!
+[Character(name="char_1507_Mephisto_1#3",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Pero nuestra gente...
+[Character(name="char_1507_Mephisto_1#3",name2="avg_npc_016",focus=1)]
+[name="Mephisto"]  Tomé en cuenta las tácticas y el equipo de la L. G. D. Enfrentarse a mi rebaño debería haberlos retrasado al menos dos días. ¡¿Entonces quién hizo esto?!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Gente con impermeables negros.
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  ¡Capitán!
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  ¡Faust!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ¡Ballesteros, reorganicen el escuadrón! Mi equipo y algunos otros han recogido a muchos de los hombres de Mephisto.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ...¿Por qué?
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Juntos podemos contener a la L. G. D.
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Faust, Faust... ¿estás herido?
+[name="Mephisto"]  (¿Por qué te fuiste antes?)
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ...Porque tenía que hacerlo.
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Y me alegra ver a tantos de los nuestros de vuelta contigo. Les darás un buen uso contra la L. G. D., ¿verdad?
+[name="Mephisto"]  No nos atacarán, pero no puedo controlarlos. Me he estado rompiendo la cabeza con eso.
+[name="Mephisto"]  Aunque ya no quedan muchos.
+[name="Mephisto"]  Necesitaremos más de los nuestros para que nos protejan. Tenemos que derrotar a esos de la L. G. D. si queremos escapar.
+[name="Mephisto"]  Hm...
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Mephisto, no vuelvas a usar esas Artes.
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Pero ¿no dijiste que teníamos que sobrevivir, Faust? ¿No es eso lo más importante?
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ...¿Entonces por qué...?
+[name="Faust"]  ......
+[name="Faust"]  ¿Por qué dijiste que morirías por ese monstruo, allá en el cuartel general de la L. G. D.?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Ballesteros.
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  Listos.
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Llévenselo.
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

@@ -1,0 +1,369 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Dialog(fadetime=2,block=true)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.4)]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Image(image="avg_ac9_8",xFrom=-60, yFrom=50,xScale=1.2, yScale=1.2, fadetime=0)]
+[ImageTween(xFrom=-60, yFrom=50, xTo=20, yTo=-20, xScaleFrom=1.2, yScaleFrom=1.2,xScaleTo=1.05, yScaleTo=1.05, duration=30, block=false)]
+[Blocker(a=0, fadetime=2, block=true)]
+Los Sarkaz se detuvieron.
+Las ruinas en llamas se derrumbaron hacia el centro. Aquellas criaturas monstruosas nos miraban desde arriba.
+De pronto apareció una mujer en el centro del círculo. Una mujer muy... extraña.
+No era Sarkaz. Permanecía en medio del campo de batalla, sin cambiar de expresión.
+Ines estaba temblando, pero no podría decir por qué.
+La explosión debió de dañarme el oído. No podía escuchar lo que decían.
+Pero sabía que tenían miedo.
+¿Era por ella?
+No, su atención estaba puesta en otra dirección, en alguien más.
+En los segundos antes de perder el conocimiento, vi——
+A una... Sarkaz.
+Una Sarkaz... delgada, que no parecía amenazante.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+......
+[dialog]
+[delay(time=0.6)]
+Ellos... por el momento...
+Los Sarkaz... deben...
+[dialog]
+[delay(time=0.6)]
+...Vas a... ¿qué?
+[dialog]
+[delay(time=0.6)]
+Está gravemente herida... Si no hacemos algo ahora...
+...Si... él... encuentra este lugar... Se nos acaba el tiempo...
+...Kal'tsit, dame una mano.
+[dialog]
+[delay(time=0.6)]
+...*Suspiro*. Está bien.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background(image="bg_room_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Character(name="avg_npc_046")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="W"]  ——!
+[name="W"]  ¿Dónde estoy...?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  En una nave terrestre.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Una nave terrestre...?
+[name="W"]  ¿Cómo es que seguimos vivas?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Si vas a hacer locuras, ¿puedes dejarme fuera?
+[name="Ines"]  *Suspiro*...
+[name="Ines"]  En resumen, nos rescataron.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Y dónde estamos?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  En el convoy principal. Esta es la nave terrestre que protegíamos. Ahora lleva a nuestros heridos.
+[name="Ines"]  Parece que sigue en construcción. No entiendo cómo encaja todo. Qué raro.
+[name="Ines"]  (Pero la sombra que vi... Era... Algunas preguntas es mejor dejarlas sin respuesta.)
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Y Hoederer?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Está con el cliente... Eh, está... hablando con la persona que dirige este lugar. 
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Claro. Si sigues aquí, Hoederer debe de estar bien.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Tch.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Y qué pasa con 'la persona que dirige este lugar'?
+[name="W"]  Te ves nerviosa. Y no necesito quedarme ciega usando Artes de Originium para darme cuenta.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿No me digas que crees que estoy aquí porque me preocupo por ti?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Claro que no. Entonces, ¿por qué?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  *Suspiro.*
+[name="Ines"]  Supongo que me da un poco de lástima.
+[name="Ines"]  Quién sabe qué clase de monstruos estarán en esa habitación con él...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ......
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  Intenta relajarte. El nerviosismo solo nos hará perder eficiencia. 
+[name="Kal'tsit"]  Hiciste lo que pudiste. La filtración fue culpa nuestra. 
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  No buscamos culpables en el campo de batalla. Sé con quién estoy tratando.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  Bien.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Pero no esperaba que aquel comandante... fuera uno de los hombres de Su Majestad.
+[name="Hoederer"]  Usted es... mucho más fuerte de lo que esperaba. Aún no he tenido oportunidad de darle las gracias, Dra. Kal'tsit.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  A quien debes agradecerle es a Theresa.
+[dialog]
+[Character]
+[name="???"]  ¿Qué decían de mí?
+[Character(name="avg_npc_047")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Hoederer"]  ——!
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Su Majestad——
+[dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_056",fadetime=1,block=true)]
+[delay(time=1)]
+[name="???"]  Ya no estamos en Kazdel. Dejemos las formalidades. Estamos aquí para sentarnos a conversar, Hoederer.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Como ordene.
+[name="Hoederer"]  Y el de la bata debe de ser... ¿quién?
+[Character(name="avg_npc_048")]
+[name="???"]  ......
+[Character(name="avg_npc_056")]
+[name="???"]  Espero que no te moleste. Es muy importante que el Doctor esté al tanto de toda nueva información.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Gracias por entenderlo.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$relax_intro", key="$relax_loop", volume=0.4)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_046")]
+[name="W"]  ......
+[name="W"]  (Sí que es una nave terrestre... Pero es bastante grande, ¿no...?)
+[name="W"]  (Hay partes que se ven nuevas, pero otras están tan viejas que casi se caen a pedazos...)
+[name="W"]  (Creo... que esto viene de Rim Billiton...)
+[Character(name="avg_npc_051")]
+[name="Pequeña Cautus"]  ¡Ah! P-perdón. Todavía están construyendo este lugar...
+[name="Pequeña Cautus"]  La Dra. Kal'tsit dijo... que no entráramos más. Es peligroso...
+[Character(name="avg_npc_046")]
+[name="W"]  Ajá...
+[name="W"]  Está bien. Iré a otro lado.
+[Character(name="avg_npc_051")]
+[name="Pequeña Cautus"]  Gracias.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_046")]
+[name="W"]  Qué niña tan amable. Con esas orejas, seguro que no es Sarkaz.
+[name="W"]  Ahora que lo pienso, esa mujer que es todavía más desagradable que Ines, la doctora, tampoco es Sarkaz...
+[name="W"]  ¿Qué pasa aquí? ¿Miro a mi alrededor en plena batalla y nadie es Sarkaz?
+[Dialog]
+[Character]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+¡¿Cómo puedes haberte atascado otra vez?!
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Eh?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_056")]
+[name="???"]  Piensa en algo bonito, Closure. Apenas es el séptimo cortocircuito de hoy...
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=2)]
+[name="Closure"]  EL——SÉPTIMO——CORTO——CIRCUITO——
+[name="Closure"]  Un poco vergonzoso para una ingeniera genial, ¿no? ¿Y si invertimos en puertas nuevas? ¡Nos ahorraría tiempo!
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=1)]
+[name="???"]  Ah... bueno, tenemos muchos heridos que atender. Cubrir sus necesidades cuesta bastante, tanto en personal como en recursos...
+[name="???"]  ¿Y rendirte no sería aún más vergonzoso...?
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=2)]
+[name="Closure"]  Buaaaa——
+[name="Closure"]  ¡Está bien! ¡Su Majestad!
+[name="Closure"]  ¡Deme tres días! ¡Si no lo arreglo en tres días, desarmaré todo el sistema de control de seguridad y lo reinstalaré!
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=1)]
+[name="???"]  ¿R-reinstalarlo? ¿Puedes hacerlo?
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=2)]
+[name="Closure"]  No sé quién construyó estos sistemas misteriosos y luego los enterró por ahí en Rim Billiton, pero si no logramos entenderlos...
+[name="Closure"]  ¡Tendremos que reemplazarlos por algo que sí entendamos! ¡Facilísimo!
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=1)]
+[name="???"]  Bueno... entonces lo dejo en tus manos.
+[Character(name="avg_npc_056", name2="avg_npc_050", focus=2)]
+[name="Closure"]  ¡Entendido!
+[Character(name="avg_npc_056")]
+[name="???"]  ...*Suspiro*.
+[name="???"]  Rhodes Island... ¿cuánto falta para que puedas ponerte en marcha...?
+[Dialog]
+[Character]
+[delay(time=0.5)]
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Rhodes Island?
+[Character(name="avg_npc_056")]
+[name="???"]  Oh...
+[name="???"]  Tú eres... Recuerdo que estabas con Hoederer...
+[name="???"]  ¿Ya recuperaste el conocimiento? Tus heridas eran bastante graves.
+[Character(name="avg_npc_046")]
+[name="W"]  (¿La asusté...?)
+[name="W"]  Soy W, la mercenaria. Estoy buscando al capitán Hoederer y me perdí un poco...
+[Character(name="avg_npc_056")]
+[name="???"]  Ten cuidado por dónde vas. Este lugar sigue en construcción. Hay muchos cables expuestos. Podrías recibir una descarga.
+[name="???"]  Aunque me da la impresión de que esa precaución es algo natural en ti, ¿no?
+[Character(name="avg_npc_046")]
+[name="W"]  ......
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="???"]  W, ¿verdad?
+[name="???"]  Puedes llamarme Theresa.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ——
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Hoederer habló con el Doctor después de nuestra reunión. Creo que a estas alturas ya habrá vuelto a su habitación en el área médica.
+[name="Theresa"]  No los preocupes. Tú también deberías volver.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ¿Theresa... Su Majestad?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  ¿Ah? Bueno, ya no estamos en Kazdel. No hacen falta los títulos.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  Bien, Theresa... Majestad, ¿por qué estaba luchando con una puerta hace un momento?
+[name="W"]  Y esa chica bajita es ingeniera, ¿verdad? Digo, solo es una puerta...
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  No es solo una puerta.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ¿Ah... sí?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  ¿Cuántas cosas hay que no merezcan en absoluto mi atención?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ......
+[name="W"]  Entonces, ¿qué es Rhodes Island?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Ah, lo escuchaste.
+[name="Theresa"]  Es el nombre de esta nave. Aunque todavía no ha sido bautizada oficialmente... ese es el nombre que quiero darle.
+[name="Theresa"]  Quizá solo sea un capricho mío. Puede que el Doctor y Kal'tsit rechacen su 'verdadero nombre'.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ...Je. ¿Verdadero nombre? ¿De esta nave terrestre?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Ya lo viste. Esta nave no se construyó en Kazdel.
+[name="Theresa"]  Buscando a fondo en los registros más antiguos que tenemos, encontré ese nombre...
+[name="Theresa"]  'Rhodes Island'.
+[name="Theresa"]  En realidad no estoy segura de qué significa. Mmm... Kal'tsit debe de saber más.
+[name="Theresa"]  Pero así es como quiero llamarla. Al fin y al cabo, ya tenía un nombre.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  (Su Majestad Theresa luchó contra el regente que usurpó Kazdel... Ella misma reunió a más de la mitad de los clanes Sarkaz...)
+[name="W"]  (...¿y está arreglando una puerta por su cuenta?)
+[name="W"]  ......
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  ¿Qué pasa? Tienes una expresión extraña.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ¿Sería inapropiado reírme frente a Su Majestad?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  N-no... Pero ni Kal'tsit ni el Doctor suelen reírse... y los guerreros tienen demasiadas preocupaciones para esas frivolidades.
+[name="Theresa"]  Me gustaría mucho que todos sonrieran.
+[name="Theresa"]  Pero quizá sea pedir demasiado. Entiendo la presión que les he impuesto a todos.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ¿Entonces puedo reírme?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Eh, ¿sí?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ......
+[name="W"]  Nah, ya se pasó el momento. No me sale...
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  ¿Por qué siento que es culpa mía?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  Jeje... bueno, no me atrevería a decirlo.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  ¿Y tú?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ¿Qué hay de mí?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Yo soy Theresa, esto es Rhodes Island, ¿y tú eres?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  'W'......
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  No me refiero a eso. 'W' es un nombre clave de mercenaria. Quiero conocer tu verdadero nombre. El que te representa a ti..
+[name="Theresa"]  No necesitas ocultarte tras un disfraz manchado por la guerra. Esto va más allá de los nombres. Digamos que soy entrometida.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ......
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Ah... perdóname.
+[name="Theresa"]  ¿No tienes nombre?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  Es bastante común entre los Sarkaz nacidos en Kazdel.
+[name="W"]  No nos importan mucho... los nombres. La gente los olvida todo el tiempo. ¿Para qué esforzarse en recordar un nombre?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Yo no quiero olvidarlos. No puedo olvidarlos.
+[name="Theresa"]  Si esperas a que las cosas se calmen en Kazdel... hasta que dejes de ser 'W', podríamos volver a hablar así.
+[name="Theresa"]  Quizá entonces puedas tener un nombre más apropiado. Un nombre digno de una mujer Sarkaz como tú.
+[name="Theresa"]  Como Rhodes Island. Un nombre hace que todo se sienta mucho más cálido, ¿no crees?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  ......
+[name="W"]  Nunca lo había pensado mucho...
+[Character]
+[Dialog]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_049",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Kal'tsit"]  Theresa, un mensaje.
+[name="Kal'tsit"]  Kazdel está en movimiento. El Doctor se está preparando.
+[Character(name="avg_npc_056")]
+[name="Theresa"]  Bien, ya voy.
+[name="Theresa"]  ¿W?
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=1)]
+[name="W"]  Ah, sí, aquí estoy.
+[Character(name="avg_npc_046", name2="avg_npc_056", focus=2)]
+[name="Theresa"]  Si aún estás dispuesta a luchar por nosotros, siempre serás bienvenida aquí. Pase lo que pase.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[stopmusic(fadetime=3)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_049")]
+[name="Kal'tsit"]  ...*Suspiro*.
+[name="Kal'tsit"]  No voy a criticar la decisión de Theresa, pero...
+[name="Kal'tsit"]  No esperes una bienvenida muy cálida. He visto tu historial. Eres peligrosa.
+[Character(name="avg_npc_046",name2="avg_npc_049",focus=1)]
+[name="W"]  Ah. ¿Igual que tú?
+[Character(name="avg_npc_046",name2="avg_npc_049",focus=2)]
+[name="Kal'tsit"]  Te estás recuperando rápido, pero no tanto como para andar por ahí a tu antojo.
+[name="Kal'tsit"]  Vuelve a la cama antes de que tengamos que pedirle a alguien que te lleve.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Blocker(fadetime=3,block=true)]
+[playMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.4)]
+Me di cuenta después.
+Nunca me atreví a mirar a Theresa a los ojos.
+¿Por qué?
+Parecía tan ingenua.
+No era la mirada de alguien al frente de uno de los ejércitos de nuestra cruel guerra...
+¿Ingenua es la palabra...?
+No tienes ojos así cuando eres ingenua... Unos ojos tan... tristes.
+Y parecía que esos dos siempre estaban a su lado.
+Si... si yo pudiera estar junto a ellos...
+¿Qué cosas llegaría a ver?
+[Dialog]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_048")]
+[name="???"]  ......
+[Character(name="avg_npc_046")]
+[name="W"]  ......?
+[name="W"]  (Esa capucha... ¿será el 'Doctor' del que hablaban?)
+[name="W"]  (¿Está... mirando hacia aquí...?)
+[name="W"]  （......）
+[name="W"]  (Qué demonios... ¿Por qué...?)
+[name="W"]  (¿Tengo miedo? ¿De qué? Esa persona parece bastante normal, pero... ¿no? No, es demasiado confuso. Nunca había visto a alguien tan raro...)
+[name="W"]  (Ah... es el comandante de campo de Babel. Ya recuerdo...)
+[name="W"]  ('El Doctor', ¿eh?)
+[Dialog]
+[Character]
+[Blocker(fadetime=2,block=true)]
+[Image]
+Empiezo a entender por qué Ines no quería acercarse a Su Majestad.
+Quizá sería mejor cuidar de mí misma de vez en cuando.
+Pero... no sé por qué... Ugh, cuando se trata de Theresa, nunca supe bien por qué...
+Digamos que fue un capricho. Hoederer y los demás lo entenderían.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]
+[Character]

@@ -1,0 +1,18 @@
+Unofficial Arknights Story Reader
+
+Reader software is derived from https://github.com/akgcc/akgcc.github.io
+and distributed under the accompanying MIT LICENSE. The attribution in that
+license applies to the reader software.
+
+Arknights, its story text, artwork and sound belong to their respective
+rights holders. The game content, AI-assisted Spanish fan translations
+and third-party assets are outside the software license. This non-commercial
+fan project is unaffiliated with Hypergryph and Yostar.
+
+English story data and cover sources
+https://github.com/ArknightsAssets/ArknightsGamedata
+https://github.com/ArknightsAssets/ArknightsAssets2
+
+Remote artwork, thumbnails and audio
+https://github.com/akgcc/arkdata
+https://github.com/Aceship/Arknight-voices

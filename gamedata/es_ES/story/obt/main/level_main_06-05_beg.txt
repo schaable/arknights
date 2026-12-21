@@ -1,0 +1,219 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 2 (después)
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, block=true)]
+[PlayMusic(intro="$darkness02_loop", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Background(screenadapt="coverall", image="bg_outcity_1", width=1, height=1)]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Han perdido toda su humanidad...
+[Character(name="char_002_amiya_1#4",name2="avg_npc_012",focus=2)]
+[name="Operador de Rhodes Island"]  Amiya...
+[Character(name="char_002_amiya_1#7",name2="avg_npc_012",focus=1)]
+[name="Amiya"]  Sí. Estoy bien.
+[name="Amiya"]  ¿Todavía podemos comunicarnos con Blaze, el Doctor y GreyThroat?
+[Character(name="char_002_amiya_1#7",name2="avg_npc_012",focus=2)]
+[name="Operador de Rhodes Island"]  Sin problema.
+[Character(name="char_002_amiya_1#7",name2="avg_npc_012",focus=1)]
+[name="Amiya"]  Bien. Mantengan el contacto con ellos. Ayúdenlos a orientarse.
+[Dialog]
+[Character]
+[name="Rebaño"]  ......
+[name="Rebaño"]  (Aullidos sedientos).
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Ya no puedo sentir... nada en ustedes. Ese tenue hilo de odio que quedaba, todo venía de Mephisto...
+[name="Amiya"]  Tengo que purgarlo... el veneno del odio de Mephisto.
+[name="Amiya"]  Lo prometo. Lo haré.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Ya acabé con los rezagados de Reunion y llegué al punto indicado. Pero la situación en los barrios bajos no es la que esperábamos.
+[name="Ch'en"]  La unidad de la L. G. D. que vigila la zona no encontró rastros de Reunion. Tendré que investigar por mi cuenta.
+[name="Ch'en"]  ¿Disminuyó el número de Infectados mutantes? ¿Fue obra de ustedes?
+[name="Ch'en"]  ¿No?
+[name="Ch'en"]  Manténganse alerta... Nunca se sabe qué peligro puede esconderse en las sombras.
+[name="Ch'en"]  No bajen la guardia. Estos Infectados son mucho más difíciles de enfrentar que los miembros comunes de Reunion.
+[name="Ch'en"]  Cuando termine aquí, enviaré un equipo para ayudarlos. Mantengan el canal abierto. Corto.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Character(name="avg_npc_038",fadetime=1,block=true)]
+[delay(time=1)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¿¡Quién anda ahí!?
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡Soy yo! ¡Vengo a informar!
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  No me refería a ti...
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¿Eh...?
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Nada. Dame el informe.
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡Sí, señora! ¡Registramos la zona, tal como ordenó!
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿Qué encontraron?
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡Nada! ¡Ni una sola huella de Reunion!
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¡Les dije que estuvieran atentos a cualquier cosa fuera de lo común!
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Ah... Perdón. La verdad es que no conocemos nada de esta zona.
+[name="Oficial de la L. G. D."]  Es decir, según el procedimiento, no entramos aquí a menos que haya un problema tan grave que tengamos que demoler una manzana o algo así.
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Lo sé... Para ustedes, los barrios bajos no existen mientras no haya disturbios.
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ......
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Cuando le cortamos el paso a Reunion, se oyó un ruido ensordecedor que venía de aquí, y la mitad de los habitantes desapareció.
+[name="Ch'en"]  Mira los juguetes tirados a nuestros pies... Mira esto y dime que no hay nada fuera de lo común.
+[name="Ch'en"]  ¿El plan decía algo sobre evacuar a todos los habitantes de los barrios bajos?
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ...Sí hay algunas cosas fuera de lo común. La mayoría de los edificios del distrito están abandonados o en ruinas.
+[name="Oficial de la L. G. D."]  Las calles que aún quedan están completamente vacías. Suponemos que es por el fuego cruzado entre Reunion y los habitantes.
+[name="Oficial de la L. G. D."]  También hubo algunos incendios. Ya los apagamos. Al parecer, se debieron a actividades domésticas, como la calefacción y la cocina.
+[name="Oficial de la L. G. D."]  Todos los edificios muestran señales de entrada forzada, pero no hay rastros de que los habitantes se hayan resistido.
+[name="Oficial de la L. G. D."]  En cuanto a Reunion, realmente no hay ninguna señal de ellos. Solo... algunos residuos de limpieza.
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿No les importan en absoluto los civiles de aquí?
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ...¡Lo siento, señora!
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿Por qué te disculpas?
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡No lo sé, señora!
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Da igual... ¿Por qué habría de importarte alguien de un lugar como este?
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡Rápido, envíen equipos para cerrar la zona!
+[name="Ch'en"]  Que nadie entre ni salga. Tampoco ningún vehículo. ¡Sean de Reunion o no!
+[name="Ch'en"]  En cuanto a ti... Vienes conmigo. Vamos al norte.
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡Sí, señora!
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  (Shh. ¡No hagas ruido!)
+[name="Ch'en"]  (Por aquí. Rápido.)
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ......
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_038")]
+[name="???"]  Muy perspicaz.
+[Character(name="avg_npc_038",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡¿Qué estás haciendo?!
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ¡Preparándonos para disparar!
+[Character(name="avg_npc_038",name2="char_010_chen_1#2",focus=1)]
+[name="???"]  No deberías seguirnos.
+[name="???"]  Controla a tus subordinados, Ch'en.
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  ......
+[name="Ch'en"]  Ve a buscar a Swire.
+[Character(name="char_010_chen_1#5",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Pero, señora...
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¡Ve!
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  ......
+[name="Ch'en"]  ¿Quién te envió?
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=1)]
+[name="???"]  No tengo que rendirte cuentas.
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ¿Crees que puedes huir? Inténtalo y te arresto aquí mismo.
+[name="Ch'en"]  Llevas armas y no sabemos quién eres ni de dónde vienes. ¿Cómo crees que te va a tratar la L. G. D.? Podríamos matarte de un disparo.
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=1)]
+[name="???"]  Entrenar una nueva unidad de la L. G. D. sería un desperdicio de tiempo, dinero y talento para Lungmen.
+[name="???"]  Y aniquilar a toda la L. G. D. sería un golpe devastador para el corazón de la comunidad de Lungmen. No deberías correr ese riesgo.
+[Character(name="avg_npc_038",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ¡Ja! ¿Se supone que esa amenaza debe asustarme? ¿O debería agradecerte que te preocupes por el futuro de Lungmen?
+[Character(name="avg_npc_038",name2="char_010_chen_1#4",focus=1)]
+[name="???"]  Ch'en, la L. G. D. es la cara de Lungmen, además de un pilar de su comunidad y una muestra ejemplar de su fuerza.
+[name="???"]  Y la L. G. D. debería limitarse a lo que le corresponde.
+[name="???"]  No dejes que meta las narices donde no le incumbe.
+[Character(name="avg_npc_038",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Tus amenazas no me impresionan. Responde de una vez: ¿adónde fueron todos los habitantes?
+[Character(name="avg_npc_038",name2="char_010_chen_1#4",focus=1)]
+[name="???"]  ——
+[Character(name="avg_npc_038",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Basta con que presione este botón de 'alertar a todas las unidades' para que toda la L. G. D. se convierta en tu enemiga. 
+[name="Ch'en"]  O supongo que podrías quitarme la espada de un golpe, cortarme el brazo y arrebatarme este transceptor en una fracción de segundo. 
+[name="Ch'en"]  ¿Adónde fueron todos los habitantes de los barrios bajos?
+[Character(name="avg_npc_038",name2="char_010_chen_1#4",focus=1)]
+[name="???"]  Nos retiraremos de este lugar. Ch'en, tanto tú como yo nos retiraremos. Por ahora, no interfiramos en los asuntos del otro.
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ¿Y adónde crees que vas?
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=1)]
+[name="???"]  Este nuevo tipo de Infectados que controla Reunion podría interferir con nuestros planes, que hemos preparado con tanto cuidado.
+[name="???"]  Nos encargaremos de eliminarlos rápidamente para la L. G. D. Por favor, haz tu parte y extermina al grueso de las fuerzas de Reunion.
+[name="???"]  Si la L. G. D. quiere alcanzar sus objetivos estratégicos, debería concentrarse en sus propias funciones. Debes hacer lo que te corresponde.
+[Character(name="avg_npc_038",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Espera! ¿Crees que puedes irte así como así?
+[name="Ch'en"]  ¿¡Entrar y salir cuando se te dé la gana!?
+[Character(name="avg_npc_038",name2="char_010_chen_1#2",focus=1)]
+[name="???"]  Superintendente Ch'en, permíteme darte un consejo.
+[name="???"]  No intentes investigar lo que ocurrió aquí. Respondo ante el señor Wei y no seguiré discutiendo contigo.
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  ——!
+[Character(name="avg_npc_038",name2="char_010_chen_1#5",focus=1)]
+[name="???"]  Por cierto, cortarte el brazo es muy sencillo. Cuando actúas con determinación, eres cien veces más fuerte que ahora.
+[Dialog]
+[Character]
+[name="Swire"]  ¡Oye——!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡No te acerques, Swire!
+[Character(name="avg_npc_038",name2="char_010_chen_1#2",focus=1)]
+[name="???"]  ......
+[Character(name="avg_npc_038",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Vuelve aquí!
+[Character(name="avg_npc_038")]
+[name="???"]  Ya me retiro.
+[Dialog]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=1,block=true)]
+[delay(time=1)]
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡Maldición!
+[Dialog]
+[Character]
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¿Qué fue todo eso? ¿Quién era?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  Las fuerzas especiales de Lungmen están actuando. Y no sé si los habitantes de este distrito están amontonados en alguna fosa común.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  ¿Eh? ¿De qué estás hablando...?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=2)]
+[name="Ch'en"]  No te hagas la tonta. Lo sabes. O al menos has oído algo. 
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#5",focus=1)]
+[name="Swire"]  ¿Saber qué...?
+[name="Swire"]  Espera, ¿tú lo sabes?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Yo no. Pero tu abuelo seguro que sí.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿Eh? En serio, ¿de qué estamos hablando? ¡Diu ah! ¡Dilo de una vez!
+[name="Swire"]  Mi abuelo está postrado en cama. ¡No puedo sacarle ni dos palabras!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¿Estar enfermo en cama significa que ya no puede dirigir Lungmen? ¡Tú sabes mejor que yo qué clase de hombre es tu abuelo!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¡Imposible!
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ...Pero...
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿En quién estás pensando?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  'Lin Gray.'
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Jum. Ahora me toca a mí decir '¡imposible!' Lin gobierna los barrios bajos como si fueran su propio reino. No hay manera de que permitiera algo así.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Haz unas llamadas y pregunta. Tal vez lo averigües.
+[name="Swire"]  ¿Llamas tú? ¿O llamo yo?
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

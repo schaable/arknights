@@ -1,0 +1,146 @@
+{
+  "v": 1,
+  "description": "Synthetic isolated fixtures only; no user browser data. Published, pending-review, module and IS saves; legacy and VN review notes.",
+  "storage": {
+    "arknights.vn.v1": {
+      "v": 1,
+      "preferences": {
+        "language": "es",
+        "sound": false,
+        "volume": 35,
+        "nickname": "Fixture Doctor",
+        "speed": 0,
+        "autoSpeed": 1,
+        "motion": true
+      },
+      "stories": {
+        "obt/guide/beg/0_welcome_to_guide": {
+          "line": 3,
+          "answers": {},
+          "read": false,
+          "updated": 1700000000000,
+          "structure": "16e80159f6cef378329f1d2238bd875624545ac00036cf24f6f5a5de9c0f0839"
+        }
+      }
+    },
+    "arknights.vn.v2": {
+      "v": 2,
+      "preferences": {
+        "language": "es",
+        "sound": false,
+        "volume": 35,
+        "nickname": "Fixture Doctor",
+        "speed": 0,
+        "autoSpeed": 1,
+        "motion": true
+      },
+      "groups": {
+        "main:main_0": {
+          "resume": "obt/guide/beg/0_welcome_to_guide",
+          "updated": 1700000000000,
+          "stories": {
+            "obt/guide/beg/0_welcome_to_guide": {
+              "line": 3,
+              "answers": {},
+              "read": false,
+              "updated": 1700000000000,
+              "structure": "16e80159f6cef378329f1d2238bd875624545ac00036cf24f6f5a5de9c0f0839"
+            }
+          }
+        },
+        "main:main_6": {
+          "resume": "obt/main/level_main_06-01_beg",
+          "updated": 1700000000001,
+          "stories": {
+            "obt/main/level_main_06-01_beg": {
+              "read": true,
+              "updated": 1700000000001
+            },
+            "obt/main/level_st_06-02": {
+              "line": 198,
+              "answers": {
+                "4": "1",
+                "37": "3",
+                "45": "1",
+                "49": "3",
+                "55": "3",
+                "79": "1",
+                "89": "1",
+                "92": "1",
+                "140": "1",
+                "168": "2",
+                "181": "1",
+                "184": "3",
+                "189": "1",
+                "192": "3"
+              },
+              "read": false,
+              "updated": 1700000000004,
+              "structure": "c798bdf89206745f8abd9bba38c8cd846e7e453bdf125cdbf80cdcaad85735d6"
+            }
+          }
+        },
+        "operator-modules:uniequip_002_haak": {
+          "resume": "uniequip_002_haak",
+          "updated": 1700000000002,
+          "stories": {
+            "uniequip_002_haak": {
+              "read": true
+            }
+          }
+        },
+        "integrated-strategies:rogue_3_month_team_1": {
+          "resume": "obt/rogue/rogue_3/monthrecord/month_record_rogue_3_1_1",
+          "updated": 1700000000003,
+          "stories": {
+            "obt/rogue/rogue_3/monthrecord/month_record_rogue_3_1_1": {
+              "read": true
+            }
+          }
+        }
+      }
+    },
+    "arknights.translationReviews.v1": [
+      {
+        "id": "[\"obt/guide/beg/0_welcome_to_guide\",\"free\",[3]]",
+        "story": {
+          "key": "obt/guide/beg/0_welcome_to_guide",
+          "name": "Prologue, Part 1",
+          "code": ""
+        },
+        "field": "free",
+        "lines": [
+          3
+        ],
+        "speaker": "Narración",
+        "spanish": "   Ah, eres tú.",
+        "sourceUrl": "https://example.test/legacy-source/obt/guide/beg/0_welcome_to_guide.txt",
+        "english": "   Ah, it's you.",
+        "sourceError": null,
+        "comment": "Synthetic classic-created review fixture.",
+        "proposal": "",
+        "created": 1700000000000,
+        "updated": 1700000000000
+      },
+      {
+        "id": "[\"activities/act9d0/level_act9d0_05_beg\",\"options\",[16]]",
+        "story": {
+          "key": "activities/act9d0/level_act9d0_05_beg",
+          "name": "Cracked",
+          "code": "DM-7"
+        },
+        "field": "options",
+        "lines": [
+          16
+        ],
+        "speaker": "Scout",
+        "spanish": "Algunos de ustedes lucharon a nuestro lado.;Esa es la única razón por la que aún estamos hablando en el campo de batalla.",
+        "sourceUrl": "https://example.test/vn/sources/en/activities/act9d0/level_act9d0_05_beg.txt",
+        "english": "Some of you fought with us, side-by-side.;That's the only reason we're still exchanging words on the battlefield.",
+        "sourceError": null,
+        "comment": "Synthetic VN choice note; Scout attribution.",
+        "proposal": ""
+      }
+    ]
+  }
+}

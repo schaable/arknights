@@ -1,0 +1,210 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[Blocker(fadetime=1,block=true)]
+[Dialog(fadetime=2,block=true)]
+Soy yo.
+Llegué al destino. Confirmé visualmente las coordenadas de la señal de humo.
+...Ya pasó un rato desde el último combate con los otros mercenarios. Tuvimos algunas bajas.
+Pero escondieron bastantes suministros en el búnker subterráneo. No volveremos con las manos vacías.
+Mmm, sí. El explorador puede adelantarse.
+Los alcanzaré pronto.
+...Cierto, hubo una baja inesperada.
+W está muerto.
+[PlaySound(key="$transmission", volume=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[Character(name="avg_npc_052",name2="avg_npc_047",fadetime=1.5,block=true)]
+[delay(time=1.5)]
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...
+[name="Ines"]  Lo cuentas como si hubiera sido un infierno, pero yo te veo perfectamente bien.
+[name="Ines"]  ¿O estás exagerando para que te paguen un extra por lástima?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Bueno, nadie te obligó a salir del campamento para venir a buscarnos. ¿Quién te pidió que te preocuparas tanto?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Me importa una mierda lo que le pase a nadie. No creas que soy como tú.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Si W no se hubiera quedado atrás para abrirnos paso, ninguno habría salido de ahí.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...
+[name="Ines"]  ...¿Cuándo pasó?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Hace dos horas, cuando se cortaron las comunicaciones. El escuadrón cayó en una emboscada.
+[name="Hoederer"]  W voló las ruinas y nos dio una oportunidad de escapar. Luchó hasta el último momento. 
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Pobre tipo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Sí. Si al menos hubiera vuelto vivo al campamento. Había matado a muchos más que yo. Habría quedado como el mejor mercenario, sin problema.
+[name="Hoederer"]  Olvídalo, ya no tiene caso hablar de eso. Al menos se ganó su descanso.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Ahora que el enemigo huyó, ¿no deberíamos traerlo de vuelta?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Imposible. No podemos arriesgarnos a quedar tan expuestos. No quiero que nos agarren desprevenidos.
+[name="Hoederer"]  ¿Y para qué quieres hacerlo? ¿Eran tan cercanos? Nadie me dijo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Llevaba un montón de botín encima. Eso es lo único que me importa.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No era tanto. Algunos de los otros consiguieron más.
+[name="Hoederer"]  Cuando termine la guerra, podremos volver a los buenos tiempos.
+[name="Hoederer"]  ...Si es que termina.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Jum...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Ya tendremos tiempo de sentarnos a lamentarnos. Más vale irnos antes del atardecer si no queremos llamar la atención.
+[name="Hoederer"]  Vuelve al campamento y reúne a las tropas.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Mmm—?
+[name="Ines"]  ¿Eso es una orden, 'subteniente' Hoederer?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Perdimos contacto con los otros escuadrones. A partir de ahora, soy tu superior al mando.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Tenemos el mismo rango.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  *Suspiro*....
+[name="Hoederer"]  ...Ines, volvamos rápido al punto de encuentro. Después podremos contactar al cliente otra vez para renegociar el trato.
+[name="Hoederer"]  Es una sugerencia, no una orden. ¿Está bien?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Jum...
+[name="Ines"]  ¿Cuánto crees que podemos sacar por la muerte de W?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Mucho.
+[name="Hoederer"]  Era un mercenario de primera. Todos lo sabían.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Al menos... su muerte no será en vano.
+[name="Ines"]  Al final, ¿dejó algo—
+[dialog]
+[stopmusic(fadetime=1)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  —¡Shh!
+[name="Ines"]  Viene alguien. A las tres. No es de los nuestros.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.7)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  Una sola persona. Sal de ahí.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[delay(time=1)]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿Una Sarkaz...? ¿De aquí?
+[name="Ines"]  No, espera... Tienes el arma y el cuchillo de W en las manos...
+[name="Ines"]  ¿Quién demonios eres?
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿No vas a hablar? Entonces, muérete.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Espera, un momento.
+[name="Hoederer"]  Nos siguió hasta aquí.
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...¿Dejaste que te siguiera?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No es que hayamos venido despacio, pero logró seguirnos por sus propios medios, incluso después de recoger el equipo de W.
+[name="Hoederer"]  Es una Sarkaz con 'experiencia', y quizá necesite una guía de la zona cuando sea hora de largarnos.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  —¿Estás loco? ¿No es una razón más para matarla aquí mismo?
+[name="Ines"]  Si quieres vernos a todos muertos, mejor hazlo tú mismo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No me atrevería.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Y si es una asesina? ¿Y si nos lleva directo a una trampa?
+[name="Ines"]  ¿Olvidaste cuántas personas en Kazdel quieren tu cabeza?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ¿Ah, sí? ¿Cuántas?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Tienes a una justo enfrente.
+[name="Ines"]  Ofrecen una fortuna por tu cabeza. Pero por ahora prefiero que la conserves sobre los hombros. No se te vaya a subir a la cabeza.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Aprecio que seas tan aplicada y ahorrativa, pero yo tampoco estoy bromeando.
+[name="Hoederer"]  Se arriesgó a recoger el cuchillo y el arma de W, y tuvo las agallas de acercarse directamente a nosotros.
+[name="Hoederer"]  ¿Qué te dicen tus Artes? ¿Es hostil?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Nadie en su sano juicio aceptaría así a una Sarkaz totalmente desconocida.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Sí, esa es la diferencia entre tú y yo.
+[name="Hoederer"]  En el camino de vuelta, le di muchas oportunidades para atacarme, y ella... me lanzó piedritas.
+[name="Hoederer"]  Una muestra de buena voluntad interesante, ¿no crees?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...¿Eh?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Según las viejas costumbres, quizá debamos darle una oportunidad.
+[name="Hoederer"]  Esta guerra redujo nuestras filas. Podríamos reclutar a otros Sarkaz tan misteriosos como ella, pero prefiero elegir a alguien yo mismo.
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character(name="avg_npc_052")]
+[name="Ines"]  Pero es una extraña. Nuestras costumbres no se aplican a—
+[name="Ines"]  —¿Sabes qué? Olvídalo.
+[name="Ines"]  Me voy en diez minutos. No me importa cuántos vengan conmigo.
+[name="Ines"]  Pero si vas a dejarme más cadáveres de los que ocuparme, no me importa de quién, más vale que te apures.
+[Dialog]
+[Character(name="avg_npc_052")]
+[delay(time=0.7)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Je. Qué impaciente eres.
+[name="Hoederer"]  ...Bien, tú. Escucha con atención.
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Lo que tienes en las manos es lo que dejó nuestro compañero caído.
+[name="Hoederer"]  Déjalo y podrás salir viva de aquí. Tendrás que buscar otro lugar donde morir, pero al menos ganarás un poco más de tiempo.
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...
+[name="Hoederer"]  Esta es tu última oportunidad.
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ...
+[Character]
+[name="Mujer Sarkaz desaliñada"]  ¿Última... oportunidad?
+[name="Mujer Sarkaz desaliñada"]  ...No creo que haya tenido opción alguna. En cuanto me dé la vuelta, sacarás tu espada y me matarás.
+[name="Mujer Sarkaz desaliñada"]  Todo este tiempo... has tenido la otra mano en la empuñadura.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...Muy bien.
+[name="Hoederer"]  Quizá ya nos hayas visto antes, o quizá hayas trabajado para alguien más. Nada de eso me importa.
+[name="Hoederer"]  Pero entiendes lo que significa tomar las armas de los caídos, ¿verdad?
+[Character]
+[name="Mujer Sarkaz desaliñada"]  Por supuesto.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  En ese caso, primero prepárate para evacuar. Hablaremos de los detalles después.
+[name="Hoederer"]  Ahora, ve a reunirte con el escuadrón—
+[stopmusic(fadetime=2)]
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  —'W'.
+[Dialog]
+[Image]
+[Character]
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[playMusic(intro="$w_intro", key="$w_loop", volume=0.7)]
+[delay(time=3)]
+[Image(image="avg_ac9_3",xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=3, block=false)]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=25, block=false)]
+La guerra no tiene fin. Y nuestra lucha tampoco.
+Es como si la guerra fuera la herramienta de la que siempre hemos dependido para sobrevivir.
+...Mmm, estoy convencido de eso.
+Algunos aún tienen sus reservas, mientras que otros ya se acostumbraron a esa realidad. Estos últimos viven, los primeros mueren.
+Y algunas personas... nacieron para cumplir este papel.
+Qué grata sorpresa.
+Cuando la vi entre aquellas ruinas que se desmoronaban, lo supe con certeza...
+Ningún guerrero Sarkaz estaría a su altura.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]

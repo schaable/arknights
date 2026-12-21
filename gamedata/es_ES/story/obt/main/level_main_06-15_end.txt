@@ -1,0 +1,186 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 3 (después)
+[stopmusic]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$bottlebroken")]
+[Image(image="avg_6_9",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[Delay(time=4)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Background(image="bg_undergroud_f",screenadapt="coverall",fadetime=2,block=true)]
+[Delay(time=1)]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ¿Se... hizo pedazos?
+[name="FrostNova"]  El viejo lo consiguió de un mago.... Dijo que me mantendría con vida.
+[name="FrostNova"]  No duró ni una pelea, eh. Supongo que era falso.
+[name="FrostNova"]  Igual que yo soy su hija falsa, quizá...? Y ahora, como Reunion.... También.
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ¡Mmm!
+[name="Blaze"]  Eh....
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  *Tos* *tos*.... ¡Blaze!
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  El frío..... desapareció.
+[name="Blaze"]  ¡Estoy bien! ¡Amiya, rápido, ve a ver cómo está la coneja blanca!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Buena victoria, Rhodes Island.
+[name="FrostNova"]  Mis hermanos y hermanas.... Los dejé morir en vano.
+[name="FrostNova"]  No logramos nada.
+[name="FrostNova"]  Mi vida.... no valió nada en absoluto.
+[Decision(options="Te seguían por tus ideas.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ........
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  Mi muerte.... no merece el tiempo de nadie.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Vayan a salvar a quienes puedan. Rápido.
+[name="FrostNova"]  Vayan.
+[name="FrostNova"]  Ya sea detener a los de los impermeables, ir a matar a Mephisto o dar refugio a los Infectados que no tienen adónde ir....
+[name="FrostNova"]  Vayan. Vayan a hacer algo que valga la pena.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ........
+[name="Amiya"]  Doctor...
+[Decision(options="Yo me quedo.;Tú ve.", values="1;2")]
+[Predicate(references="1;2")]
+[name="Amiya"]  De acuerdo.
+[name="Amiya"]  Doctor, por favor, díselo.
+[name="Amiya"]  Por favor.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[PlayMusic(intro="$frostnovadie_intro", key="$frostnovadie_loop", volume=0.8, crossfade=1.5)]
+[Image(image="avg_6_10",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[Character]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Qué coneja tan.... ingenua.
+[name="FrostNova"]  Igual que Talulah en aquel entonces. Muy parecida.
+[name="FrostNova"]  Poder ver a alguien así antes de morir, a alguien tan decidido a hacer realidad sus ideales....
+[Dialog]
+[Character]
+[Decision(options="¡¿Y la carga que llevas?!;........;¿No prometiste unirte a Rhodes Island?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Supongo que eso no deja de darte vueltas en la cabeza, ¿eh?
+[name="FrostNova"]  Los villanos son lo que son. No tengo quejas sobre el final que merezco.
+[name="FrostNova"]  Les he hecho daño. Reunion y yo atacamos a habitantes inocentes de Lungmen y, por nuestra propia cuenta, llevamos a los Infectados de Ursus a esta pesadilla. Esa clase de personas no tiene lugar en Rhodes Island.
+[name="FrostNova"]  Mis hermanos y hermanas.... Esos tontos debieron intentar mantenerme con vida, ¿verdad?
+[name="FrostNova"]  Pensé que, aunque yo muriera aquí, esos idiotas conseguirían un lugar donde vivir en paz.
+[name="FrostNova"]  Error tras error. Murieron. Para protegerme a mí, una mujer a la que ya le quedaba poco tiempo.
+[name="FrostNova"]  No estoy conforme. Nos usaron y abusaron de nosotros. Desperdiciaron nuestras vidas.
+[name="FrostNova"]  No estoy conforme.... Este último instante de vida no me pertenece. ¡Lo pagaron con su sangre!
+[name="FrostNova"]  Este poquito de vida..... Debo dárselo a alguien digno de confianza.
+[name="FrostNova"]  Gracias.
+[name="FrostNova"]  ...Ah... Aunque sobreviviéramos, ¿adónde podríamos ir?
+[name="FrostNova"]  No teníamos ningún lugar. Lo único que conocíamos era la nieve.
+[name="FrostNova"]  Lungmen no es Ursus. Vinimos, desesperados por salvar a nuestra gente y a los Infectados, buscando un lugar cálido, con comida y refugio....
+[name="FrostNova"]  Ese lugar no es Lungmen. Desde el principio, no debió ser Lungmen. La gente de Lungmen también lucha por ganarse la vida a duras penas.
+[name="FrostNova"]  Debimos haber vuelto a Ursus.... Nuestra tierra natal.....
+[name="FrostNova"]  La nieve.... un río tranquilo.... los bosques de pinos que se mecen suavemente.... el musgo turquesa....
+[name="FrostNova"]  Este mundo es hermoso....
+[Dialog]
+[Character]
+[Decision(options="Entonces, crees que Talulah lo planeó todo.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ...Si tengo razón... El plan está a punto de ponerse en marcha.
+[name="FrostNova"]  Aunque el viejo Buldrokkas'tee pudiera frenarlo un tiempo, Talulah tendría una forma de ocuparse de él.
+[name="FrostNova"]  Lungmen no puede hacer nada.... Y Ursus solo puede observar.
+[name="FrostNova"]  Pero ustedes siguen aquí, y los Infectados aún tienen una oportunidad. Aunque sea pequeña...
+[name="FrostNova"]  ——vayan a acabar con Talulah. Detengan su locura y no dejen que Reunion devore a más Infectados. Reunion no necesita a Talulah, a ninguna Talulah....
+[name="FrostNova"]  O.....
+[name="FrostNova"]  Podría hacerles una petición egoísta. Vayan a salvarla. No. Vayan a ayudarla. Junto con nuestros innumerables compañeros Infectados....
+[name="FrostNova"]  La verdadera.... La que camina sobre el barro.... Talulah....
+[Dialog]
+[Character]
+[Decision(options="¿FrostNova?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Ade... lante.
+[Dialog]
+[Character]
+[Decision(options="Creo que tu padre te quiere de verdad.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Así como recuerdas que tus padres biológicos murieron por ti.", values="1")]
+[Predicate(references="1")]
+[Decision(options="Recuerdas con claridad todo lo que tu padre hizo por ti.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ........
+[name="FrostNova"]  ¿Cómo no voy a saberlo? Es solo que él vivirá más que yo.
+[name="FrostNova"]  Habría sido mucho mejor que nunca me hubiera adoptado. Así no tendría que sentir todo el dolor que le he causado.
+[name="FrostNova"]  Ha sufrido tanto....
+[Dialog]
+[Character]
+[Decision(options="Te valora tanto precisamente porque ha sufrido mucho.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Jejeje....
+[name="FrostNova"]  ...Doctor.
+[name="FrostNova"]  Puedo llamarte así, ¿verdad?
+[name="FrostNova"]  Doctor de Rhodes Island, tal vez las decisiones no tengan sentido en este mundo.
+[name="FrostNova"]  Aun así, aunque el resultado no cambie nada.... Quiero elegir por mí misma. Hice mi elección.
+[name="FrostNova"]  Con mis propias manos.... Recoger el fruto de las semillas que sembré.
+Los dedos de FrostNova tantean tu rostro .
+[Dialog]
+[Character]
+[Decision(options="Tus dedos... ¿están tibios?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Qué extraño. Tu rostro... está frío.
+[name="FrostNova"]  Mi temperatura corporal.... ¿Ya no es tan baja?
+[Dialog]
+[Character]
+[Decision(options="Sí. Tus síntomas desaparecieron.;........;Estás tibia, FrostNova", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Por fin puedo tocar a alguien... antes de morir.
+[Decision(options="FrostNova, Amiya y yo queremos que te unas a Rhodes Island.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  ¿De verdad lo merezco?
+[Decision(options="Si mueres aquí y ahora, no tendrás la oportunidad de enmendar tus errores.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  ...Sería descortés no responder.
+[name="FrostNova"]  Dile a Amiya, Dr. {@nickname}....
+[name="FrostNova"]  En este mundo, una sola persona no vale nada.
+[Dialog]
+[Image(image="avg_6_10_2",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=2,block=true)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character]
+[name="FrostNova"]  Pero ella no está sola, de ninguna manera.
+[name="FrostNova"]  De ahora en adelante, estoy a su lado. Al lado de los dos.
+[name="FrostNova"]  Yo......  quisiera unirme a Rhodes Island.
+[Decision(options="Gracias.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  No... gracias a ti.
+[name="FrostNova"]  Tus ojos.... me recuerdan a alguien que conocí.
+[name="FrostNova"]  Conocí a un chico que decía que su hermano prefería ir a la horca antes que suplicar piedad a sus enemigos....
+[name="FrostNova"]  Así que iba a recorrer las llanuras nevadas, iba a recorrer todo Ursus.... Y no vino con nosotros.
+[name="FrostNova"]  Pensé que era la persona más idealista que había conocido.
+[name="FrostNova"]  Pero ahora tú y Amiya me hicieron cambiar de opinión... Quizá los ideales puedan ser una forma de fe.
+[Decision(options="Rhodes Island se dedica a luchar por convicciones compartidas.", values="1")]
+[Predicate(references="1")]
+[name="FrostNova"]  El Reunion original.... era igual.
+[name="FrostNova"]  Exactamente igual.
+[name="FrostNova"]  Tus ojos y los de ese chico sí que se parecen.
+[name="FrostNova"]  Solo que no tienes tanta determinación como él. Eres mucho.... Mucho más amable.
+[name="FrostNova"]  Déjame ir. Mis hermanos y hermanas me esperan.
+[name="FrostNova"]  ......Padre...... He sido tan tonta.
+[name="FrostNova"]  Perdóname.
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Dialog]
+[Character]
+[Background]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+Se desliza hacia abajo.
+Las comisuras de sus labios se elevan, con la misma altivez que tenía en vida.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

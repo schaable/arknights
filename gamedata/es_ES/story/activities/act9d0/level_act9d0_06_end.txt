@@ -1,0 +1,263 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_victoria",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[delay(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_055",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Confessarius"]  He leído tu informe.
+[name="Confessarius"]  Tus logros con Reunion, por decirlo suavemente, no merecen elogios.
+[name="Confessarius"]  Sin embargo, sí has conseguido información inesperadamente útil.
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Gra——
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  No, no hace falta agradecer. Al menos, no esta vez.
+[name="Confessarius"]  Todos son guerreros impresionantes y, hasta el día de su muerte, tienen derecho a las recompensas que se ganaron con sangre, sudor y lágrimas.
+[name="Confessarius"]  Su Majestad el regente conoce bien los actos de todos los Sarkaz, incluso los de alguien tan insignificante como tú.
+[name="Confessarius"]  Los Infectados no son lo único que pierde valor poco a poco en este templo. ¿Lo entiendes?
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  ...Sí, lo entiendo.
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  Mmm.
+[name="Confessarius"]  Si mis predicciones son correctas, Rhodes Island ya ha recibido de vuelta a cierto individuo desagradable.
+[name="Confessarius"]  Y tú... ya debiste establecer contacto.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ——!
+[name="Hoederer"]  (¡¿El regente se adelantó incluso a W?! ¡¿Desde Londinium?!)
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  Los mercenarios solo son leales a sus propios intereses. Aun así, es un buen punto de partida.
+[name="Confessarius"]  Cuando las cosas se calmen y vuelvas a estar ante el trono de Su Majestad——
+[name="Confessarius"]  Entonces recibirás tu recompensa.
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  ¿Y qué hay de los demás guerreros?
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  La joven Infectada tiene sus propios planes. ¿No lo sabías?
+[name="Confessarius"]  Pero Su Majestad no participará en semejantes tonterías. Decidimos de común acuerdo que Victoria se mantendrá al margen y observará el siguiente movimiento de Reunion.
+[name="Confessarius"]  Carecemos de 'medidas eficaces' para recuperar el control de esa unidad de manos de W.
+[name="Confessarius"]  Además, es importante que, en nombre de nuestros partidarios, sigamos agitando a los Infectados en todos los rincones del mundo.
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  ¿Vamos a seguir usando a Reunion? Estaba seguro de que Su Majestad habría...
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  ¿Desistido? Ah, claro que no, joven mercenario.
+[name="Confessarius"]  Las cosas todavía están lejos de ser lo bastante caóticas. Aunque Reunion se haya apartado de su liderazgo, sigue siendo una fuente de caos——
+[name="Confessarius"]  Es más, ¿debo interpretar tus palabras como un cuestionamiento de las intenciones de Su Majestad?
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  No, en absoluto.
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=1)]
+[name="Confessarius"]  Muy bien. Levanta la cabeza...
+[name="Confessarius"]  Ah, sí.
+[name="Confessarius"]  Por ahora, no necesitas volver a Kazdel. El viaje de regreso es demasiado largo, y allí los acontecimientos avanzan con rapidez.
+[name="Confessarius"]  Te quedarás aquí por el momento. Disfruta de este breve descanso como puedas.
+[Character(name="avg_npc_055", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Muchas gracias.
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  Bien, Su Majestad me espera. Puedes retirarte.
+[name="Confessarius"]  Recuerda, ocúpate primero de tus propios asuntos, Hoederer.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Por supuesto.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_055")]
+[name="Confessarius"]  Hoederer, ¿verdad?
+[name="Confessarius"]  Espero con interés ver qué más descubres.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_victoria",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  ...*Suspiro*.
+[Character]
+[name="Mensajero Sarkaz"]  ¿Parece que nos toca arresto domiciliario a los dos?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  No es que no hubiera pensado en eso. Y bueno, es mejor de lo que esperaba...
+[name="Hoederer"]  Pero fuimos un poco ingenuos.
+[Character]
+[name="Mensajero Sarkaz"]  ¿En qué parte? ¿En la de pensar que morirías o en la de creer que el regente no lo sabía?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  En ambas. Ha movido los hilos desde el principio.
+[name="Hoederer"]  No es que me sorprenda... es Theresis. Todos hemos oído las historias sobre él y Theresa, esas fuerzas imparables de la naturaleza...
+[name="Hoederer"]  Pero supongo que, durante la guerra, olvidé que esas historias... no eran solo historias.
+[Character]
+[name="Mensajero Sarkaz"]  Entonces, ¿cómo le avisamos a W? ¿Qué pasa con Reunion?
+[name="Mensajero Sarkaz"]  Perdimos mucho tiempo en el camino. Quizá ella ya rompió con Talulah.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  La otra posibilidad es que el espectáculo termine en Lungmen.
+[Character]
+[name="Mensajero Sarkaz"]  ¿No sería demasiado rápido?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Encaja con la forma de actuar de W. Si Talulah va a destruir a los Infectados, W destruirá a Talulah primero.
+[name="Hoederer"]  Al estilo Sarkaz. Sin piedad.
+[name="Hoederer"]  Después de todo, está bastante afectada por la muerte de cierta mercenaria.
+[Character]
+[name="Mensajero Sarkaz"]  Ella sabe cómo están las cosas.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Ya no tiene margen para seguir dudando. Ahora solo necesita estar en el estado de ánimo adecuado para actuar.
+[Character]
+[name="Mensajero Sarkaz"]  Y eso significa que a nosotros nos toca esperar.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Tenemos formas de engañar a los ojos del regente. Sería una jugada muy arriesgada, pero...
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Todavía tengo a mi propio escuadrón, que puedo mantener 'a la espera'.
+[Character]
+[name="Mensajero Sarkaz"]  Victoria está hecha un caos ahora mismo. Probablemente no detectarían el código.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Sí, y tendría que pasar por unos puntos complicados bajo control del regente... y de ahí a Kazdel.
+[Character]
+[name="Mensajero Sarkaz"]  ¿Kazdel?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Hace mucho que nadie toca las ruinas de aquel campo de batalla.
+[name="Hoederer"]  Pero nosotros nos ganamos la vida allí durante mucho tiempo.
+[name="Hoederer"]  Había una estación de comunicaciones en un viejo búnker enterrado bajo esas ruinas. Por la torre parecía destruida, pero todo lo de abajo sigue funcionando.
+[Character]
+[name="Mensajero Sarkaz"]  Espera, eso fue hace mucho...
+[name="Mensajero Sarkaz"]  ¿Desde cuándo preparas esto?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Quedó todo listo desde el principio. Y me costó bastante dinero.
+[Character]
+[name="Mensajero Sarkaz"]  Je, je.
+[name="Mensajero Sarkaz"]  Vaya... Si vieran la cara que tienes ahora, sí que se sorprenderían.
+[name="Mensajero Sarkaz"]  Desde hace un tiempo, cada vez que volvías de una batalla te quedabas pensativo, como un niño que hizo algo malo.
+[name="Mensajero Sarkaz"]  Pensé que habías perdido las ganas de luchar.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  No, en realidad fue lo contrario. Por fin entendí lo que tenía que hacer.
+[Character]
+[name="Mensajero Sarkaz"]  ¿Cómo?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Porque no tenía opción. De alguna forma, ¿eso libera un poco?
+[Character]
+[name="Mensajero Sarkaz"]  W debió decirte algo antes de que te fueras de Chernobog.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ¿Te parece propio de ella? ¿Poner todas las cartas sobre la mesa?
+[Character]
+[name="Mensajero Sarkaz"]  No. Aunque sería mucho menos molesta si lo hiciera.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Tienes razón en que vino a buscarme antes de que dejara la ciudad central. Sabía lo que íbamos a hacer.
+[name="Hoederer"]  Ella...
+[Dialog]
+[stopmusic(fadetime=1)]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[cameraEffect(effect="Grayscale", keep=true, amount=1, fadetime=0)]
+[Background(image="bg_cher_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$storyendjp_intro", key="$storyendjp_loop", volume=0.4)]
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Se le puede poner precio a la vida de un mercenario?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Claro. Siempre se ha hecho. ¿Para qué preguntas? Ya sabías la respuesta.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  ¿Pero quién fijó el precio?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  La guerra misma.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Claro... están los honores de batalla, las victorias, la gloria que consigues en una pelea cuerpo a cuerpo, todo lo que aumenta tu fama y le muestra a todos qué herramienta tan útil eres.
+[name="W"]  Qué aburrido.
+[name="W"]  Pero todo eso quedó en el pasado. Al menos para nosotros.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ...¿Qué quieres decir?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Todo mercenario Sarkaz debería tener un precio bien claro.
+[name="W"]  Pero no necesitamos que nadie se lo ponga. Sin supervisión. Ellos escriben su propio precio con la sangre de los enemigos de los Sarkaz.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Tú... ¿dices que deberíamos hacer que todos se fueran de Kazdel...?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Te ves sorprendido. Pero podrían elegir por su cuenta.
+[name="W"]  ¿Suena raro?
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  ......
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  No es raro, ¿verdad?
+[name="W"]  Solo piénsalo... piensa en lo que podrías hacer en Kazdel.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  Estás hablando de hacer eso delante de Theresis, a plena luz del día.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=2)]
+[name="W"]  Lo haces sonar tan mal. Como si no tuvieras tus propios planes.
+[Character(name="avg_npc_047", name2="avg_npc_046#2", focus=1)]
+[name="Hoederer"]  .......
+[Character(name="avg_npc_046#2")]
+[name="W"]  Tranquilo... tú eras mi jefe, Hoederer.
+[name="W"]  Más vale que lo hagas, o tendremos problemas.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[cameraEffect(effect="Grayscale", keep=true, amount=0, fadetime=0)]
+[Background(image="bg_victoria",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[name="Mensajero Sarkaz"]  Es un buen chiste. Los veteranos de Scar Market se reirían hasta quedar en coma.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Seguro que al comité no le haría ninguna gracia. Perderían mucho dinero y habrían pensado en vano.
+[Character]
+[name="Mensajero Sarkaz"]  Sin mencionar a toda la gente que mataron.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Sí... y los veteranos de allí también... algunos son casi amigos nuestros...
+[Character]
+[name="Mensajero Sarkaz"]  Entonces, ¿qué vas a hacer ahora? Tú decides.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Bueno... No puedo salir de Londinium. Diablos, ni siquiera puedo salir de esta mansión.
+[name="Hoederer"]  Creo que depende de ti.
+[Character]
+[name="Mensajero Sarkaz"]  Se puede hacer mucho como 'mensajero'.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  'Sigan las órdenes de Talulah. Hoederer aún no va a volver'. ¿Con eso basta?
+[name="Hoederer"]  Mientras esa estación siga funcionando, tendremos respuesta. Y ellos le harán llegar el mensaje a W.
+[Character]
+[name="Mensajero Sarkaz"]  Jum...
+[name="Mensajero Sarkaz"]  Sé cómo hacerlo.
+[name="Mensajero Sarkaz"]  No me des órdenes.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=3, block=true)]
+[Background(image="bg_cher_3",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  ......
+[name="W"]  *Suspiro*... Qué fastidio...
+[name="W"]  Justo cuando decido ir tras la mujer dragón... Qué momento eligieron.
+[name="W"]  Salgan de ahí.
+[Dialog]
+[Character]
+Las ruinas de Chernobog no eran como las de Kazdel.
+Todavía quedaban rastros de vida en las calles, por devastadas que estuvieran. Te daban una idea de lo que había habido allí.
+Muy distinto de la aniquilación total de allá.
+Por ejemplo...
+Esos dos niños. Niños que levantaban sus armas con esfuerzo.
+[Character]
+[name="Niño obstinado"] ¡Demonio! ¡¿Qué haces aquí?!
+[name="Niño frágil"] N-no, no la provoques...
+[name="Niño frágil"] P-perdón... ya nos íbamos...
+[Character(name="avg_npc_046#2")]
+[name="W"]  Oye—
+[name="W"]  Esa espada que tienes es del ejército, ¿verdad?
+[name="W"]  Sí, lo es. Acero Sarkaz... Ni siquiera puedes levantarla. ¿Para qué cargas con esa cosa?
+[name="W"]  ¿Vas a defenderte? ¿Vas a matarme?
+[Character]
+[name="Niño frágil"] Aah——
+[name="Niño obstinado"] Al-aléjate——¡agh!
+[name="Niño frágil"] ¡Rublev... tu pierna!
+[Character(name="avg_npc_046#2")]
+[name="W"]  Ah, estás herido.
+[name="W"]  Te vas a infectar. Esta ciudad sufrió una Catástrofe. No es seguro estar aquí.
+[Character]
+[name="Niño obstinado"] ¡No me convertiré en una cosa como tú!
+[Character(name="avg_npc_046#2")]
+[name="W"]  Ay. Qué niño tan valiente.
+[name="W"]  Déjame preguntarte——
+[name="W"]  ——¿Sabes lo que significa tomar la espada de un Sarkaz caído?
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

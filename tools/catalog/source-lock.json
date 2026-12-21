@@ -1,0 +1,110 @@
+{
+  "v": 1,
+  "captured": "2026-12-04",
+  "repository": "ArknightsAssets/ArknightsGamedata",
+  "files": {
+    "story_review_table": {
+      "upstreamPath": "en/gamedata/excel/story_review_table.json",
+      "revision": null,
+      "sha256": "c9a1744caa4dfa34d90e587be994e726cd9ddac45074e1800003d62a0c11f1b2",
+      "bytes": 2271046,
+      "archive": "snapshots/story_review_table.json.gz",
+      "archiveSha256": "4262e1c44de6d110a3ff9096b532d4a7341484cf6e77c918a874c3b5ba837518",
+      "provenance": "captured-local-snapshot-original-revision-unknown",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "fdb912648537208f88f93424e0285b18c339856d4ed99cbf507357d8ebc85744",
+        "matches": false
+      }
+    },
+    "story_review_meta_table": {
+      "upstreamPath": "en/gamedata/excel/story_review_meta_table.json",
+      "revision": null,
+      "sha256": "ed52c9f93cbb54eb267ecabb7296f525b7adc358171bed2efa076777bba0f104",
+      "bytes": 607050,
+      "archive": "snapshots/story_review_meta_table.json.gz",
+      "archiveSha256": "be14d505366b61e9e7f3165c5019eaf275dba5c4867bc3dd6b6416787aa7673f",
+      "provenance": "captured-local-snapshot-original-revision-unknown",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "83887811f82b2ed2a65fefe201c2aaa5919b76cda9523e1ca6b2e6f856f78890",
+        "matches": false
+      }
+    },
+    "story_table": {
+      "upstreamPath": "en/gamedata/excel/story_table.json",
+      "revision": null,
+      "sha256": "21c2891b4a7262c15736bae57586b77dba0aedd1da767a7afa6e7763f63ef72e",
+      "bytes": 1742050,
+      "archive": "snapshots/story_table.json.gz",
+      "archiveSha256": "7804baeb3873318ebba4bbe7f28cfcf4df9775a2ff4767ce591d345a7465044e",
+      "provenance": "captured-local-snapshot-original-revision-unknown",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "c86223ee551fd0087bf5701d07c84be4a88075741a00effabe829a8ddc2c5582",
+        "matches": false
+      }
+    },
+    "character_table": {
+      "upstreamPath": "en/gamedata/excel/character_table.json",
+      "revision": null,
+      "sha256": "0c384268500517a03eb09581bc5dad0c31852c35d13e22580dbd32f72dfba292",
+      "bytes": 20916338,
+      "archive": "snapshots/character_table.json.gz",
+      "archiveSha256": "b4aa746aa1da08707e451a077a518bdf46fa1664ee78c02124d46db110695847",
+      "provenance": "captured-local-snapshot-original-revision-unknown",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "ddac29af8bf303d3dfdd92ec7d6c822605eabd0625ae544b97434de517f9e7c3",
+        "matches": false
+      }
+    },
+    "uniequip_table": {
+      "upstreamPath": "en/gamedata/excel/uniequip_table.json",
+      "revision": null,
+      "sha256": "9b3341331d2d0152d79177067abb77f120c82e7b3dea250d91f75a2b4d5f073e",
+      "bytes": 4207060,
+      "archive": "snapshots/uniequip_table.json.gz",
+      "archiveSha256": "2710f2a16250cb274a58bf645188eb09e278112ff81de0203cbad4873c91a9f2",
+      "provenance": "captured-local-snapshot-original-revision-unknown",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "211a60007795d0337a6d55ade85aa2038ea0842957038324829f9e78a99579ed",
+        "matches": false
+      }
+    },
+    "roguelike_topic_table": {
+      "upstreamPath": "en/gamedata/excel/roguelike_topic_table.json",
+      "revision": null,
+      "sha256": "18e3cb292abb76b325149147de8fa6d3d59f94494d3042c49895cfd140d70aa9",
+      "bytes": 20973707,
+      "archive": "snapshots/roguelike_topic_table.json.gz",
+      "archiveSha256": "6a55a3065877f10cf168eb06df05c1bbf151af8d1940b33ae2729f13ea0f6faa",
+      "provenance": "captured-local-snapshot-original-revision-unknown",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "38c301ec0489409a459581d1cf995c261dc2db295ed1b97af9a1b2d31c352c7d",
+        "matches": false
+      }
+    },
+    "story_variables": {
+      "upstreamPath": "en/gamedata/story/story_variables.json",
+      "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+      "sha256": "13aa59b7a3d37376cf9a6becc98f525947691eacbc99cdbedafd17471054dca2",
+      "bytes": 174780,
+      "archive": "snapshots/story_variables.json.gz",
+      "archiveSha256": "3d49980fb0942ef8758408087c5224617284548ef66a4d231648ef00f4c50bc1",
+      "provenance": "verified-at-revision",
+      "comparison": {
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "sha256": "13aa59b7a3d37376cf9a6becc98f525947691eacbc99cdbedafd17471054dca2",
+        "matches": true
+      }
+    }
+  },
+  "notes": [
+    "Exact input bytes retained as gzip archives; restore-tables.mjs verifies both compressed and uncompressed SHA-256.",
+    "The six excel tables came from an unversioned local working directory. Their original upstream revision has not been recovered. They differ from the pinned English-story revision; do not label them with that revision.",
+    "The runtime catalog was initially built from October tables and updated selectively for Darknights Memoir. This snapshot is audit evidence, not proof of the original catalog-table revision. Inventory remains seeded from the released catalog until a source update is reviewed."
+  ]
+}

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1116">
+  <title>Biblioteca · Arknights</title>
+  <link rel="icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./vn/reader.css">
+  <script type="module" src="./vn/app.mjs"></script>
+</head>
+<body>
+  <main class="reader">
+    <header class="topbar">
+      <a class="brand" href="#/" aria-label="Arknights Story Reader">
+        <!-- Amiya & pages: source SVG in vn/design/logo-options/08-rabbit-rook.svg. -->
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <g transform="translate(10.24 .5) scale(.68)">
+            <path d="M24 29C17 24 14 14 14 3C19 14 25 18 27 28Q33 26 39 29C42 20 48 13 51 3C51 16 48 25 43 31C49 35 50 43 47 51L48 61Q43 58 42 51Q39 56 32 58Q25 56 22 51Q21 58 16 61L17 51C14 42 16 33 24 29Z"/>
+            <path d="M19 43Q21 35 28 32L26 42Q33 38 35 32Q40 35 44 43"/>
+          </g>
+          <path d="M7 48Q20 44 32 51Q44 44 57 48V59Q44 55 32 61Q20 55 7 59ZM32 51V61"/>
+        </svg>
+        <span>ARKNIGHTS<small>STORY READER</small></span>
+      </a>
+      <div class="chapter-label"><span id="page-category">VISUAL NOVEL</span><h1 id="page-title">Biblioteca</h1></div>
+      <div class="global-controls">
+        <div id="review-toolbar" class="review-toolbar" role="group" aria-label="Revisión de traducción">
+          <button id="review-copy" class="icon-button" type="button" aria-label="Copiar notas" title="Copiar notas" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></svg>
+            <span id="review-count" aria-hidden="true" hidden>0</span>
+          </button>
+          <button id="review-clear" class="icon-button" type="button" aria-label="Borrar notas" title="Borrar notas" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></svg>
+          </button>
+        </div>
+        <div class="volume-control">
+          <button id="sound" class="icon-button" type="button" aria-pressed="false" aria-label="Sonido" title="Sonido: no" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4Z"/><path class="sound-on" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="sound-off" d="m16 9 6 6m0-6-6 6"/></svg>
+          </button>
+          <label for="volume" class="sr-only" data-i18n="volume">Volumen</label>
+          <input id="volume" type="range" min="0" max="100" step="1" value="55" aria-valuetext="55%">
+          <span id="volume-value" aria-hidden="true">55%</span>
+        </div>
+        <button id="settings" class="icon-button" type="button" aria-label="Ajustes" title="Ajustes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3-.5 3-2 1.2-2.8-1-3 5.2L3 13v2.3l-2.3 1.6 3 5.2 2.8-1 2 1.2L9 25h6l.5-2.7 2-1.2 2.8 1 3-5.2-2.3-1.6V13l2.3-1.6-3-5.2-2.8 1-2-1.2L15 3Z" transform="translate(2.4 .8) scale(.8)"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+        <label class="language"><span class="sr-only" data-i18n="language">Idioma</span>
+          <select id="language"><option value="es">ES</option><option value="en">EN</option></select>
+        </label>
+      </div>
+    </header>
+
+    <p id="review-status" class="review-status" role="status"></p>
+
+    <nav id="breadcrumbs" class="breadcrumbs" aria-label="Ruta de navegación" data-i18n-label="breadcrumbs"></nav>
+    <section id="library" class="library" aria-label="Biblioteca" data-i18n-label="library"><p role="status">Cargando…</p></section>
+    <div id="player" hidden>
+    <nav class="story-navigation" aria-label="Historias" data-i18n-label="storyNavigation">
+      <a id="previous-story" href="#/"></a>
+      <label><span class="sr-only" data-i18n="chooseStory">Seleccionar historia</span><select id="story-select"></select></label>
+      <a id="next-story" href="#/"></a>
+    </nav>
+    <div id="load-notice" class="load-notice" role="status" hidden>
+      <p id="load-message"></p>
+      <button id="load-retry" data-i18n="retry">Reintentar</button>
+      <a id="load-collection" href="#/">Volver a la colección</a>
+    </div>
+    <section id="stage" class="stage" aria-label="Historia" data-i18n-label="story">
+      <div id="scene" class="scene" aria-hidden="true">
+        <div id="camera" class="camera">
+          <div id="background" class="art-layer"></div>
+          <div id="characters" class="art-layer characters"></div>
+          <div id="image" class="art-layer"></div>
+          <div id="cutins" class="art-layer cutins"></div>
+          <div id="item" class="art-layer item"></div>
+        </div>
+        <div id="blocker" class="blocker"></div>
+        <div class="vignette"></div>
+      </div>
+      <div id="choices" class="choices" role="group" aria-label="Choices" hidden></div>
+      <span id="branch-end-description" hidden data-i18n="branchEnd">Fin de la rama</span>
+      <div id="dialogue-panel" class="dialogue-panel" hidden>
+        <button id="dialogue" class="dialogue" type="button" aria-label="Continue" hidden>
+          <span class="dialogue-copy">
+            <span id="speaker" class="speaker"></span>
+            <span id="text" class="dialogue-text"></span>
+          </span>
+        </button>
+        <div id="review-controls" class="review-controls" role="group" aria-label="Revisión de traducción" hidden>
+          <button id="review-toggle" type="button" aria-pressed="false" aria-label="Ver inglés">EN</button>
+          <button id="review-note" type="button" aria-label="Añadir nota de revisión"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4V4Z M8 8h8 M8 12h5"/></svg></button>
+        </div>
+      </div>
+      <div id="cover" class="cover">
+        <div id="cover-art" class="cover-art" aria-hidden="true"></div>
+        <div class="cover-content">
+          <span class="eyebrow">ARKNIGHTS <span>/</span> <span id="cover-category"></span></span>
+          <div id="cover-number" class="cover-number" aria-hidden="true"></div>
+          <p id="cover-subtitle" class="cover-subtitle"></p>
+          <h2 id="cover-title"></h2>
+          <p id="cover-description"></p>
+          <button id="begin" class="primary" disabled>Cargando…</button>
+          <p class="cover-note" data-i18n="savedLocally">Tu progreso se guarda en este navegador.</p>
+        </div>
+      </div>
+      <div id="ending" class="ending" hidden>
+        <span class="eyebrow" data-i18n="complete">LECTURA COMPLETADA</span>
+        <h2 id="ending-title"></h2>
+        <p data-i18n="endText">El Doctor vuelve a tomar el mando de Rhodes Island.</p>
+        <button id="replay" class="primary" data-i18n="replay">Volver a leer</button>
+        <a id="ending-next" href="#/"></a><a id="ending-collection" href="#/" data-i18n="backCollection">Volver a la colección</a>
+      </div>
+    </section>
+
+    <div class="progress-track"><progress id="progress" max="100" value="0" aria-label="Reading progress"></progress></div>
+    <nav class="controls" aria-label="Controles de lectura" data-i18n-label="readerControls">
+      <div class="control-group">
+        <button id="back" disabled><span aria-hidden="true">←</span> <span data-i18n="back">Atrás</span></button>
+        <div class="auto-controls">
+          <button id="auto" aria-pressed="false" disabled><span aria-hidden="true">▷</span> <span data-i18n="auto">Auto</span></button>
+          <label class="auto-speed"><span class="sr-only" data-i18n="autoSpeed">Velocidad de lectura automática</span>
+            <select id="auto-speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option><option value="3">3×</option></select>
+          </label>
+        </div>
+        <button id="history" disabled><span aria-hidden="true">☷</span> <span data-i18n="history">Historial</span></button>
+      </div>
+      <span id="position" class="position">00%</span>
+      <div class="control-group">
+        <button id="fullscreen" class="icon-button" type="button" aria-pressed="false" aria-label="Pantalla completa" title="Pantalla completa">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fullscreen-enter" d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/><path class="fullscreen-exit" d="M3 9h6V3m6 0v6h6M9 21v-6H3m18 0h-6v6"/></svg>
+        </button>
+        <button id="next" disabled><span data-i18n="next">Siguiente</span> <span aria-hidden="true">→</span></button>
+      </div>
+    </nav>
+    </div>
+    <p id="status" class="status" role="status"></p>
+    <footer class="footer"><span data-i18n="fanProject">Proyecto de fans no oficial · Traducción al español asistida por IA</span></footer>
+    <noscript>Este lector necesita JavaScript. This reader requires JavaScript.</noscript>
+  </main>
+
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <form method="dialog"><header class="dialog-header"><h2 id="settings-title" data-i18n="settings">Ajustes</h2><button class="close" aria-label="Close">×</button></header></form>
+    <label class="setting"><span data-i18n="doctorName">Nombre del Doctor</span><input id="nickname" maxlength="32" placeholder="Doctor" autocomplete="off"></label>
+    <label class="setting"><span data-i18n="textSpeed">Velocidad del texto</span><select id="speed"><option value="25" data-i18n="slow">Pausada</option><option value="45" data-i18n="normal">Normal</option><option value="0" data-i18n="instant">Instantánea</option></select></label>
+    <label class="setting check"><input id="motion" type="checkbox"><span data-i18n="reduceMotion">Reducir movimiento y destellos</span></label>
+    <div id="story-settings" hidden>
+      <button id="restart" class="restart" data-i18n="restart">Volver al inicio de esta historia</button>
+      <p class="settings-note" data-i18n="restartNote">Volver al inicio borra las decisiones de esta lectura.</p>
+    </div>
+  </dialog>
+  <dialog id="history-dialog" class="history-dialog" aria-labelledby="history-title">
+    <form method="dialog"><header class="dialog-header"><h2 id="history-title" data-i18n="history">Historial</h2><button class="close" aria-label="Close">×</button></header></form>
+    <p class="settings-note" data-i18n="historyHint">Selecciona una línea para volver a ese momento.</p>
+    <div id="history-list"></div>
+  </dialog>
+  <dialog id="review-dialog" class="review-dialog" aria-labelledby="review-title">
+    <form id="review-form">
+      <header class="dialog-header"><h2 id="review-title" data-i18n="reviewTitle">Revisar traducción</h2><button id="review-close" class="close" type="button" aria-label="Cerrar">×</button></header>
+      <p id="review-location" class="settings-note"></p>
+      <p class="review-quote-label" data-i18n="language_es">Español</p><blockquote id="review-spanish" lang="es"></blockquote>
+      <p class="review-quote-label" data-i18n="language_en">Inglés</p><blockquote id="review-english" lang="en"></blockquote>
+      <label for="review-comment" data-i18n="reviewComment">Comentario</label>
+      <textarea id="review-comment" rows="3"></textarea>
+      <label for="review-proposal" data-i18n="reviewProposal">Traducción propuesta (opcional)</label>
+      <textarea id="review-proposal" rows="3" lang="es"></textarea>
+      <p class="settings-note" data-i18n="reviewHelp">Las notas se guardan en este navegador. Usa Copiar notas para exportarlas.</p>
+      <p id="review-error" class="review-status" role="status"></p>
+      <div class="review-actions"><button id="review-delete" type="button" data-i18n="reviewDelete">Eliminar nota</button><button id="review-cancel" type="button" data-i18n="reviewCancel">Cancelar</button><button id="review-save" type="submit" data-i18n="reviewSave">Guardar</button></div>
+    </form>
+  </dialog>
+  <dialog id="review-export-dialog" class="review-dialog" aria-labelledby="review-export-title">
+    <h2 id="review-export-title" data-i18n="reviewCopy">Copiar notas</h2>
+    <p class="settings-note" data-i18n="reviewCopyFallback">No se pudo copiar automáticamente. Copia el texto seleccionado y pégalo en la conversación.</p>
+    <label for="review-export-text" class="sr-only" data-i18n="reviewReport">Revisión completa</label>
+    <textarea id="review-export-text" rows="12" readonly></textarea>
+    <button id="review-export-close" type="button" data-i18n="close">Cerrar</button>
+  </dialog>
+</body>
+</html>

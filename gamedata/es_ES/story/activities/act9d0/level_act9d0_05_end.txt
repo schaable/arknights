@@ -1,0 +1,178 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Dialog(fadetime=2,block=true)]
+Talulah cambió.
+La primera vez que la vi, me transmitió lo mismo que Su Majestad Theresa.
+Pero Su Majestad siempre ha sido una figura trágica, cargada de preocupaciones... y sabía más sobre los secretos de esta tierra.
+Talulah es distinta. Está llena de ira, pero conserva la calma justa. Aun así, una furia ferviente arde en su interior.
+Aunque eran distintas en muchos detalles, tenían la misma clase de fuerza. O quizá las personas como ellas se parecen en muchas cosas, sin importar su fuerza.
+Esa ira dio origen a Reunion y atrajo a innumerables seguidores.
+Pero pronto... ella cambió.
+Nuestro trabajo diario se convirtió en incitación. Provocación. Destrucción.
+Esto ya no es una revolución para las masas de Infectados—
+—sino la misma clase de guerra, llena de conspiraciones y planes complicados, que hemos visto en Kazdel una y otra vez.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_cher_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  Todavía no nos alcanza.
+[name="Hoederer"]  ...Si nos topamos con ella de frente, estaremos en problemas.
+[name="Hoederer"]  No deberías usar tus Artes con Talulah. Tampoco es la primera vez. Siempre debemos tener cuidado con lo que vemos.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Algo debió pasarle a Talulah. Tenemos que decírselo a W.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Gracias a los planes de W, ya hay mucha gente peligrosa que sospecha de nosotros. ¿Quieres empeorar las cosas?
+[name="Hoederer"]  ¿Qué viste exactamente?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  La Talulah de antes solo era una rebelde. Liberó a los Infectados y les dio una oportunidad de defenderse.
+[name="Ines"]  ¿Pero ahora? No hace ningún esfuerzo por frenar sus peores impulsos. Solo hay destrucción y matanza sin sentido.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Eso no demuestra nada. Así es como las otras razas siempre han tratado a los Infectados. No son como los Sarkaz.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...No entiendes.
+[name="Ines"]  El comportamiento por sí solo no es lo importante, hablo de las consecuencias...
+[name="Ines"]  Talulah... Está saboteando a Reunion a propósito.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...¿Por qué?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿No te resulta familiar esta situación?
+[name="Ines"]  Es una líder excelente, capaz de reunir a Infectados comunes para llevarlos a la batalla y ganar.
+[name="Ines"]  Pero solo ella podría desmantelar la misma torre que construyó, pieza por pieza, sin que nadie lo notara.
+[name="Ines"]  Incluso podría decir...
+[name="Ines"]  La propia Talulah no es más que un ladrillo un poco más elaborado, algo que pueden aplastar en cualquier momento.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ¿Estás diciendo que...?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Es igual que hace tres años.
+[name="Ines"]  Pero él... quizá siempre fue así. Lo hizo todo sin dudar... Solo sabía ocultarlo bien.
+[name="Ines"]  Talulah no es así. Su cambio fue demasiado repentino.
+[name="Ines"]  Su sombra... Es como si hubiera dos sombras, pero no veo rastros de Artes. Se parece más a...
+[name="Ines"]  Unas ruinas. Antiguas e imponentes, todavía llenas de un poder que perdura.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  La naturaleza de tus Artes es muy especial. Pero esta vez tus impresiones son demasiado vagas, y no puedo basar mis decisiones en impresiones vagas.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¡Pero W tiene que saberlo!
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Silencio, ya se fijaron en nosotros.
+[name="Hoederer"]  Cualquier cosa que hagamos puede usarse contra alguien más. Lo entiendes, ¿verdad?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Crees que podemos sobrevivir a otro incidente como el de Babel?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No estoy seguro...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Sé que W no podría.
+[name="Ines"]  Iré a buscarla. Garcin está muerto, así que ella debería ser la nueva líder.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ¡Espera! Si Talulah de verdad ya nos está vigilando y haces esto—
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  No puedo esperar más. No me des órdenes, seguimos teniendo el mismo rango.
+[name="Ines"]  ...Jum.
+[name="Ines"]  Siempre digo eso, pero es la primera vez que desobedezco tus órdenes.
+[name="Ines"]  No deberías darle tantas vueltas a todo, Hoederer.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_cher_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", crossfade=5,volume=0.4)]
+[PlaySound(key="$rungeneral")]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...
+[name="Ines"]  (W debería estar más adelante. En cuanto cruce este callejón...)
+[name="Ines"]  (¿No es ese el campamento base? ¿Qué está haciendo?)
+[name="Ines"]  (En fin, tengo que apurarme...)
+[name="Ines"]  ——
+[name="Ines"]  ...¿Quién eres?
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  ...
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿Infectados...? ¿Qué quieren de mí?
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  Cuida tu tono, demonio.
+[name="Soldado de Reunion"]  Primero desertaron algunos equipos de mercenarios. Luego empezaron a aparecer enemigos en la ciudad.
+[name="Soldado de Reunion"]  Los suyos han cometido demasiados errores. ¿De verdad creyeron que nuestra líder no se dio cuenta?
+[Character(name="avg_npc_052")]
+[name="Ines"]  Quítense de mi camino. No tengo por qué escuchar sus quejas.
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  Tienes que responder ante Talulah.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Lo sé. Después de informarle a W, le informaré a Talulah.
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  No hace falta eso.
+[name="Soldado de Reunion"]  Esa no es la clase de 'respuesta' que necesitamos.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Qué...
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  Tch... ¿Hablas en serio?
+[Dialog]
+[Character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  Nos atacaron y la lucha se extendió hasta aquí. Ines, una de las líderes de los equipos mercenarios, está muerta.
+[Character(name="char_1002_nsabr_2", name2="char_1011_wizard_1", focus=2)]
+[name="Hechicero decidido de Reunion"]  ¿No vas a identificar el cuerpo?
+[Character(name="char_1002_nsabr_2", name2="char_1011_wizard_1", focus=1)]
+[name="Soldado de Reunion"]  ...La pelea hizo bastante ruido. Está llamando mucho la atención. Vuela toda la calle, ahora.
+[Character(name="char_1002_nsabr_2", name2="char_1011_wizard_1", focus=2)]
+[name="Hechicero decidido de Reunion"]  Entendido.
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  Espera un segundo.
+[Character(name="char_1002_nsabr_2", name2="char_1011_wizard_1", focus=1)]
+[name="Soldado de Reunion"]  Reunion también necesita gente... que luche como ella hasta el final.
+[Character(name="char_1002_nsabr_2", name2="char_1011_wizard_1", focus=2)]
+[name="Hechicero decidido de Reunion"]  ...Entiendo.
+[name="Hechicero decidido de Reunion"]  Cuida de mi familia. Sigue en el pueblo.
+[Character(name="char_1002_nsabr_2", name2="char_1011_wizard_1", focus=1)]
+[name="Soldado de Reunion"]  Por supuesto. Lo prometo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[delay(time=2)]
+[Character(name="char_1002_nsabr_2")]
+[name="Soldado de Reunion"]  ...Haz que su cadáver parezca un poco más... Sí, así.
+[name="Soldado de Reunion"]  W se dará cuenta pronto... Vámonos.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[stopmusic(fadetime=2)]
+[name="Ines"]  ...
+[name="Ines"]  Ah...
+[name="Ines"]  No dejar que Hoederer me siguiera... resultó... ser lo correcto...
+[name="Ines"]  ...Tch.
+[name="Ines"]  Resulta... que adornan las calles de Chernobog...
+[name="Ines"]  ...con abedules...
+[name="Ines"]  ...Jaja.
+[name="Ines"]  Se ve... igual que aquel lugar... con todas las sombras entrelazadas...
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[Image]

@@ -1,0 +1,296 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 1 (antes)
+[Dialog]
+[Character]
+[stopmusic]
+[Background(screenadapt="coverall", image="bg_outcity_1",fadetime=2,block=true)]
+[Delay(time=1)]
+[PlayMusic(intro="$darkness02_loop", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_002_amiya_1#1")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Amiya"]  ¡GreyThroat! ¿Cuál es tu posición?
+[Character]
+[name="GreyThroat"]  Amiya, estoy apoyando a un equipo de la L. G. D.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Estamos por entrar en combate!
+[name="Amiya"]  Atención, operadores de élite: esta podría ser nuestra primera, última y única batalla a gran escala en Lungmen.
+[name="Amiya"]  Todos deben tomar el objetivo uno como su misión principal.
+[name="Amiya"]  Mi equipo y yo nos concentraremos en enfrentar al comandante enemigo.
+[name="Amiya"]  Quiero que todos lo recuerden: la máxima prioridad es cumplir los términos de nuestro contrato, es decir, colaborar con la L. G. D. para garantizar la seguridad de Lungmen.
+[name="Amiya"]  ¡Pero la misión de Rhodes Island en esta batalla es reducir las tensiones entre Infectados y no infectados, evitar enfrentamientos!
+[name="Amiya"]  ¡Somos Rhodes Island! ¡Sin importar qué más llevemos a la batalla!
+[name="Amiya"]  ¡Sin importar cuándo ni dónde!
+[name="Amiya"]  Y, por supuesto, si en algún momento nuestras operaciones se apartan de nuestros principios, ¡las detendremos de inmediato!
+[name="Amiya"]  Por eso entramos en combate con una enorme responsabilidad sobre los hombros.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Eso lo dijo por mí, ¿verdad?
+[name="Blaze"]  Se preocupa tanto por todo...
+[Dialog]
+[Decision(options="Será mejor que nos apuremos o no llegaremos a tiempo.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Ya viste lo difíciles que eran de enfrentar esos Infectados. Es demasiado para un solo operador, o incluso para un equipo.
+[name="Blaze"]  De verdad debí haber acabado con ese chico de una vez por todas en la azotea.
+[name="Blaze"]  Ah, recibido.
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Amiya"]  ¡Si no llegas al punto de la emboscada, voy a darle a la Dra. Kal'tsit todos tus informes disciplinarios del año pasado!
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ......
+[name="Blaze"]  ¡Tranquila! ¡Llegaré justo a tiempo!
+[Dialog]
+[Character]
+[Decision(options="¡Amiya! ¡Está arañando mi abrigo!;......;¿Podrías bajarme cuando contestes una llamada?", values="1;2;3")]
+[Predicate(references="1")]
+[name="Amiya"]  ¡Blaze!
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¿Qué quieres que haga? Tenemos que apurarnos...
+[name="Blaze"]  (¡Me las vas a pagar!)
+[Predicate(references="2")]
+[name="Amiya"]  ¿Por qué tan callado, Doctor?
+[name="Amiya"]  ......¡Blaze!
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  ¡Yo no hice nada! ¡El Doctor es el que se quedó callado!
+[name="Blaze"]  ¡Díselo de una vez!
+[name="Blaze"]  ¡Vamos, di algo...!
+[Predicate(references="3")]
+[name="Amiya"]  ¿Eh...?
+[name="Amiya"]  Perdón, Doctor. Olvidé que tú y Blaze seguro terminarían así...
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  Hago lo que tengo que hacer.
+[Character]
+[name="Amiya"]  ¿Por qué estás tan orgullosa de ti misma? 
+[Predicate(references="1;2;3")]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Amiya"]  En fin, solo necesito saber dónde están y qué están haciendo.
+[name="Amiya"]  Parece que ustedes dos se llevan bien.
+[Character(name="char_017_homura_3#7")]
+[name="Blaze"]  ¡Claro que sí!
+[Character]
+[name="Amiya"]  ...¿En serio?
+[Character(name="char_017_homura_3#9")]
+[name="Blaze"]  ......
+[name="Blaze"]  (Espera, ¿qué está pasando? ¿Qué le digo?)
+[Decision(options="(No sé.);(No digas nada.);(No estoy seguro.)", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[name="Blaze"]  (¡Esto está mal! ¡Alerta roja! ¡Estoy recibiendo daño psíquico! ¡Necesito orientación!)
+[Character]
+[name="Amiya"]  Sigan así.
+[Dialog]
+[playsound(key="$transmission", volume=0.4)]
+[delay(time=1)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¡Colgó!
+[name="Blaze"]  Ay, no. Estamos en problemas.
+[name="Blaze"]  Pero al menos ya llegamos. Descansemos un poco.
+[Dialog]
+[Character]
+[delay(time=1)]
+[Decision(options="¿Pero este es el punto más alto del distrito?", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Bueno... mierda.
+[name="Blaze"]  Ya sabes lo que dicen: la distancia más corta entre dos puntos es una línea recta. Saltemos.
+[Decision(options="¿Saltar? ¿Desde esta altura?", values="1")]
+[Predicate(references="1")]
+[name="Blaze"]  Sí. (Bosteza).
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Espera... Si no me equivoco... Ese es el equipo de Mephisto, allá al este, avanzando hacia la zona de la emboscada.
+[name="Blaze"]  Y por allá... ¿el chico de las escamas?
+[name="Blaze"]  Lleva a su equipo a pelear contra algo. ¿Qué es toda esa masa negra?
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¿Es el rebaño...? ¡¿Son tantos?!
+[Character(name="char_017_homura_3#9")]
+[name="Blaze"]  Parece que no podemos descansar aquí, Doctor. Vamos. ¡Es hora de la batalla final!
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Blaze"]  Oye, Amiya. ¡Oye!
+[name="Blaze"]  ¡Llevo al Doctor al combate!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0,  fadetime=1, block=true)]
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿Qué estás pensando?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ......
+[name="Ch'en"]  Dejaremos escapar a un pequeño grupo de Reunion y luego los seguiremos hasta los barrios bajos.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿No ibas a dejarles eso a las fuerzas especiales?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  No hay razón para no aprovechar la oportunidad.
+[name="Ch'en"]  Ya investigué la situación una vez y hay algo claro: mientras estemos ahí, las fuerzas especiales no podrán actuar abiertamente.
+[name="Ch'en"]  Una vez que terminen los combates, no podrán hacer gran cosa.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¿No te preocupan las órdenes de arriba?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  ¿Quién va a dar la cara y hacerse responsable de ese equipo?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Bien, así que ya lo tienes todo pensado. ¿Qué está pasando en los barrios bajos?
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  Mis informantes han estado ocupados. Hay algunos sectores con los que no he podido comunicarme, pero tenemos mucha más información que cualquier otro.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  Es una apuesta muy arriesgada. Pero supongo que no tenemos otra opción.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=2)]
+[name="Ch'en"]  La L. G. D. es el único grupo que puede hacerles frente a las fuerzas especiales.
+[name="Ch'en"]  Amiya, ¿me recibes?
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Amiya"]  ¡Oficial Ch'en, estamos en posición!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ...Mhm.
+[name="Ch'en"]  Tengo que disculparme por todo lo que pasó cuando Reunion se llevó a los Infectados. No habría ocurrido si hubiéramos sido más considerados.
+[Character]
+[name="Amiya"]  ...Gracias a la rápida intervención de la L. G. D. en los barrios bajos, Lungmen puede preparar su respuesta contra Reunion.
+[name="Amiya"]  Desde un punto de vista estratégico, creo que actuó bien, oficial Ch'en. Pero en lo personal...
+[name="Amiya"]  Oficial Ch'en, Misha está muerta.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ......
+[Character]
+[name="Amiya"]  Y no puedo aceptar su postura hacia los Infectados. Incluso usted sabe que...
+[name="Amiya"]  Los habitantes de Lungmen que aman su ciudad lucharán por ella, sin importar quiénes sean.
+[Character(name="char_308_swire_1#3")]
+[name="Swire"]  Vaya, qué conejita tan impresionante.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Amiya"]  ¿Esa fue la señorita Swire?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  No le hagas caso.
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#1",focus=1)]
+[name="Swire"]  ¡Oye!
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Estoy de acuerdo contigo, Amiya. Luchar por Lungmen puede unir a la gente... salvo a quienes están vinculados con Reunion.
+[name="Ch'en"]  Pero vivir en Lungmen es otra cosa. El tiempo no puede resolverlo todo.
+[Character]
+[name="Amiya"]  Por supuesto. Tenemos que resolverlo todo nosotros mismos.
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  Eso es una ilusión. Los Infectados y los no infectados viven en mundos distintos.
+[Character]
+[name="Amiya"]  No es una ilusión, oficial Ch'en. Es pensar en Misha y en los incontables Infectados que murieron como ella.
+[name="Amiya"]  Fue la brecha entre esos dos mundos lo que los mató. ¿Vamos a dejar que esa división nos defina? ¿No vamos a luchar para superarla?
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ......
+[Character]
+[name="Amiya"]  Espero que pueda entender, oficial Ch'en, por qué los Infectados y los no infectados de Rhodes Island se unen para luchar por Lungmen.
+[name="Amiya"]  Ya están aquí, oficial Ch'en.
+[Character(name="char_010_chen_1#5")]
+[name="Ch'en"]  Prepárense para la batalla.
+[stopmusic(fadetime=3)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0,  fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  ¡Es una emboscada! ¡La L. G. D. nos está empujando hacia ella!
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Ábranse paso hasta los barrios bajos. Aunque no hemos tenido noticias de Crownslayer... los barrios bajos son nuestra única salida.
+[name="Faust"]  Llévenselo.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ¿Qué vas a hacer?
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Algunos equipos y yo hemos atraído al 'rebaño' para que se reúna aquí.
+[name="Faust"]  No me atacarán, así que puedo luchar junto a ellos.
+[Character]
+[name="Oficial de la L. G. D."]  ¡Cuidado, va a explotar!
+[name="Miembro de Reunion"]  ¡No resistiremos mucho más!
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Rebaño"]  Ugh... ¡¡Guhhh!!
+[name="Oficial de la L. G. D."]  ¡Son esos Infectados especiales! ¡Cuidado!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ¿Vas a cubrir la retirada?
+[name="Ballestero Fantasma"]  No vas a volver.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  ......
+[Character]
+[name="Mephisto"]  ¡Mmm! ¡¡Mmhhh!!
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  ......
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=1)]
+[name="Faust"]  Déjenlo hablar. No puede usar sus Artes en este estado.
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  ¡¿Qué estás haciendo?!
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Mephisto...
+[Character(name="char_1507_Mephisto_1#4",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  ¿¡Qué estás haciendo!? ¡No puedes hacer esto! ¡Vuelve! ¡Por favor! ¡Vuelve aquí!
+[Character(name="char_1507_Mephisto_1#4",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Una vez me dijiste que harías cualquier cosa que te pidiera.
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  ¡Sasha!
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Dijiste que no querías tomar tus propias decisiones.
+[name="Faust"]  Es solo que, si ahora tienes tus propias ideas y tus propios objetivos... No puedo culparte por tus decisiones.
+[name="Faust"]  Si es así, Mephisto... Bueno, me alegro.
+[name="Faust"]  Pero...
+[name="Faust"]  Ya no me quedan opciones.
+[name="Faust"]  Así que déjame decirte mi último deseo.
+[Character(name="char_1507_Mephisto_1#4",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  ¿Sasha...? ¿De qué estás hablando? ¡No entiendo!
+[Character]
+[name="Oficial de la L. G. D."]  ¡No dejen que escapen! ¡Acaben con sus comandantes!
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ¡Ah...!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ...¿La golondrina de Rhodes Island?
+[name="Faust"]  (Mueve los labios: 'aprieta el gatillo').
+[Character]
+[name="Oficial de la L. G. D."]  ¡Al suelo! ¡Cuidado con el fuego cruzado! ¡Los tenemos rodeados!
+[name="GreyThroat"]  ——!
+[name="Oficial de la L. G. D."]  ¡Retrocede, ballestera de Rhodes Island! ¡Este pasillo es nuestro!
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ¡Faust! ¡Corre!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  No.
+[name="Faust"]  Ballesteros, sé que FrostNova viene en camino. Y aunque Crownslayer está desaparecida, su gente está en algún lugar de los barrios bajos.
+[name="Faust"]  Cuando llegue FrostNova, quedarán bajo su mando.
+[name="Faust"]  Confío en ella. Cuando llegue, estarán bien.
+[name="Faust"]  Y con mis Artes de Originium, serán invisibles.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ¡No puedes, Faust! ¡Eso te destrozará los órganos!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  No importa. Ya no hay ninguna razón para no hacerlo.
+[name="Faust"]  Retírense. Es una orden.
+[name="Faust"]  Y llévenselo con ustedes. Pero no a Chernobog.
+[Character(name="char_1508_Faust_1#1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ...Faust...
+[Character(name="char_1507_Mephisto_1#3",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  ¡No puedes hacer esto!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ......
+[name="Faust"]  Espero que sobrevivas. Incluso por tu cuenta.
+[name="Faust"]  No mueras.
+[name="Faust"]  ——Ese es mi último deseo.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  ¡Sasha! ¡¡¡Sashaaaaa!!!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  No quiero hacerle daño a nadie. No quiero que nadie salga herido. 
+[name="Faust"]  Ojalá hubiéramos huido en aquel entonces.
+[name="Faust"]  Podríamos haber... simplemente huido.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  ¡Sasha, lo prometiste! ¡Nos lo prometimos! ¡Juramos que sobreviviríamos juntos!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Ya es demasiado tarde... para mí...
+[name="Faust"]  ...Estoy demasiado cansado.
+[Character(name="char_1507_Mephisto_1#4")]
+[name="Mephisto"]  ¡¡¡Sashaaaaaa!!!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  Adiós, Eno.
+[Dialog]
+[Character]
+[background(fadetime=2,block=true)]
+[Delay(time=2)]
+Coloca un virote en su ballesta y la tensa.
+Apunta por última vez.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(block=true, fadetime=0.5)]

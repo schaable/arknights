@@ -1,0 +1,207 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 2 (antes)
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0,b=0,fadetime=1,block=true)]
+[Background(image="bg_corridor",screenadapt="coverall")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[PlayMusic(intro="$m_dia_street_intro", key="$m_dia_street_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character]
+Ah... Rosmontis, ¿qué estás haciendo?
+[Dialog]
+[Character(name="avg_npc_042",fadetime=1,block=true)]
+[Delay(time=1.5)]
+[name="Rosmontis"]  Yo... quiero arreglar esta terminal.
+[name="Rosmontis"]  Seis años de recuerdos, hasta el año pasado... Los guardé todos aquí...
+[name="Rosmontis"]  Esta mañana quise leer el registro del 12 de junio, pero la pantalla no encendía.
+[name="Rosmontis"]  ¿Y si... y si nunca puedo volver a leerlos...?
+[name="Rosmontis"]  El registro del 14 de marzo, cuando fui al jardín botánico con papá, o la caminata de julio, o aquella vez que mamá...
+[name="Rosmontis"]  ...Mamá...
+[Dialog]
+[Character]
+¡N- no llores! Escucha, no se te dan muy bien las pantallas, ¿verdad?
+¿Por qué no esperas a que Scout te ayude a arreglarla? ¿O Closure?
+Yo se la llevo a Closure. ¡La arreglará en un abrir y cerrar de ojos!
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Scout...
+[name="Rosmontis"]  ¿Scout es ese operador que se mueve sin hacer ruido?
+[Character]
+¡Ese mismo! ¿Lo conoces?
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Sí.
+[name="Rosmontis"]  Con ese aspecto tan impecable... como un muñeco de porcelana.
+[name="Rosmontis"]  Ahí está.
+[Character]
+¿Eh...?
+[Dialog]
+[Character(name="avg_npc_026",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Scout"]  Nunca había oído cómo me veías. Ahora entiendo lo débil que te parezco.
+[Character]
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+¡¿Cuándo llegaste?!
+[Character(name="avg_npc_026")]
+[name="Scout"]  Podría decirse que siempre estuve aquí. Estoy acostumbrado a ocultarme.
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  Entonces el señor Scout estuvo aquí todo el tiempo.
+[name="Rosmontis"]  ¿Por qué Blaze no lo notó?
+[Character]
+Yo... no estaba prestando atención. ¡Simplemente no me di cuenta!
+Oye, si estuviste aquí todo este tiempo, ¿por qué no la ayudaste a arreglarla?
+[Character(name="avg_npc_026")]
+[name="Scout"]  Perdóname. Estamos a punto de emprender una misión. Debo concentrarme en calibrar mis armas.
+[name="Scout"]  Podrías pedirle ayuda a Closure o al bueno de Mechanist.
+[Character]
+¿Están por ir a rescatar al Dr. {@nickname}?
+[Dialog]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_014_riope",fadetime=1,block=true)]
+[Delay(time=1)]
+[name="Ace"]  Sí.
+[Character]
+Ah. Tú también vas.
+[Character(name="char_014_riope")]
+[name="Ace"]  Estamos hablando de mí. Si yo no fuera, ¿en qué clase de chiste se convertirían los operadores de élite de Rhodes Island?
+[Character(name="avg_npc_026",name2="char_014_riope",focus=1)]
+[name="Scout"]  ¿Y qué dijo Ascalon?
+[Character(name="avg_npc_026",name2="char_014_riope",focus=2)]
+[name="Ace"]  Lo de siempre. No va a ir. Ella siempre está con Kal'tsit.
+[Character(name="avg_npc_026",name2="char_014_riope",focus=1)]
+[name="Scout"]  ¿Has pensado... que quizá este no sea el mejor momento?
+[Character(name="avg_npc_026",name2="char_014_riope",focus=2)]
+[name="Ace"]  Pero podría ser nuestra última oportunidad.
+[name="Ace"]  Es probable que Chernobog vuelva a internarse en Ursus para evitar esa Catástrofe. Y una operación de rescate en el interior de Ursus sería casi imposible, maldita sea.
+[Dialog]
+[Character]
+No paran de hablar de eso, pero ¿este Dr. {@nickname} de verdad vale tanto la pena?
+[Character(name="char_014_riope")]
+[name="Ace"]  Tanto como Amiya y Kal'tsit.
+[Character(name="char_014_riope",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  ¿Yo conozco al Doctor?
+[Character(name="char_014_riope",name2="avg_npc_042",focus=1)]
+[name="Ace"]  Todavía no. Pero pronto lo conocerás.
+[Character(name="char_014_riope",name2="avg_npc_042",focus=2)]
+[name="Rosmontis"]  Qué bueno. Yo también quiero saber cómo es el Doctor.
+[name="Rosmontis"]  De verdad, de verdad quiero saberlo.
+[Character(name="char_014_riope",name2="avg_npc_042",focus=1)]
+[name="Scout"]  Lo sabrás, gatita.
+[Dialog]
+[Character]
+Por cierto, Ace, en tu equipo hay una chica no infectada que se llama GreyThroat.
+[Character(name="char_014_riope")]
+[name="Ace"]  Lo sé. Ha estado entrenando aparte.
+[name="Ace"]  Escucha, Blaze. Llevo unos meses trabajando con ella. Le cuesta expresarse, pero no es mala persona.
+[Character]
+Miró a mi compañero a los ojos y le preguntó: '¿Qué tan difícil puede ser vivir como Infectado?'
+[Character(name="char_014_riope")]
+[name="Ace"]  Lo sé. Pero quizá para ella era una pregunta sincera. Puede que de verdad tenga curiosidad.
+[name="Ace"]  No me corresponde exigirle a una operadora que cambie de opinión de un momento a otro. Y GreyThroat nunca ha cuestionado una orden.
+[Character]
+No me importa. No me voy a quedar de brazos cruzados mientras insulta a mis compañeros, y mucho menos voy a dejar que desprecie la lucha de los Infectados.
+[Character(name="char_014_riope")]
+[name="Ace"]  Ahora no es el momento. Veo la rabia que estás conteniendo. Pero en serio, ahora no.
+[Character]
+[CameraShake(duration=0.4, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+¡Lo dijo delante de mí!
+[Character(name="avg_npc_026")]
+[name="Scout"]  Respira, Gata Grande.
+[name="Scout"]  Tú también tienes una tarea que cumplir.
+[Character]
+...Sí.
+Está bien. Lo resolveremos cuando vuelvan.
+¿Desde cuándo Ace es más veterano que yo?
+[Character(name="char_014_riope")]
+[name="Ace"]  Cuando hablas en ese tono, empiezo a pensar que tal vez nos estás tomando el pelo.
+[Character(name="char_014_riope",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Es muy posible que se esté burlando de ti.
+[Character]
+Cuando pase dos días sin afeitarse, seguro que se verá mucho más veterano.
+[Character(name="avg_npc_042",name2="char_014_riope",focus=1)]
+[name="Rosmontis"]  La barba de Ace es muy varonil.
+[Character(name="char_014_riope")]
+[name="Ace"]  ...Hm.
+[Character]
+¡Jajaja! Tengo que ir a mover unas cosas. Yo también tengo trabajo que hacer, ¿saben? Nos vemos.
+¡Vamos a tomar algo cuando termine!
+[Character(name="avg_npc_026")]
+[name="Scout"]  Intenta no vomitar esta vez.
+[name="Scout"]  Misery pasó dos horas fregando el piso. Apuesto a que él mismo vomitaría si tuviera que hacerlo otra vez.
+[Character]
+¡Quién iba a pensar que aguantabas tan bien el alcohol!
+Rosmontis, Mechanist te devolverá la terminal en un rato.
+Pórtate bien y espera con paciencia. ¡Pero tampoco te olvides!
+[Character(name="avg_npc_042")]
+[name="Rosmontis"]  ¡Seguro que me acuerdo! ¡Adiós, adiós!
+[Character(name="avg_npc_026")]
+[name="Scout"]  ¡No te quemes!
+[Character]
+Tranquilo. Sé controlar mis propias Artes.
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Background(image="bg_building_3",screenadapt="coverall")]
+[Blocker(a=0,fadetime=2,block=true)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=3, delay=0.5)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ...¿Cómo es que te fuiste antes que yo?
+[name="Blaze"]  Ace, ¿de verdad valía la pena entrenar a una chica no infectada como GreyThroat?
+[name="Blaze"]  ¿Cuánta confianza nos ganamos? ¿Y cuánta confianza dimos?
+[name="Blaze"]  Si el Doctor...
+[Dialog]
+[Character]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[delay(time=2)]
+[Decision(options="¡¿Qué estás diciendo ahí?!;......;¿Si no creo en Rhodes Island...?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Estoy hablando mal de ti. En tu cara.
+[Predicate(references="2")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Si hay algún Doctor por aquí, que salga de una vez. Vas a necesitar unas Artes muy sofisticadas para esconderte detrás de esa pared sin que te encuentre.
+[Predicate(references="3")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Entonces te colgaré de un poste de luz como carnada para Reunion. ¡No te preocupes! No vas a morir. Unos cuantos virotes y un par de cuchilladas nunca le hicieron daño a nadie.
+[Predicate(references="1;2;3")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  ....ay.
+[name="Blaze"]  ¡Ay!
+[name="Blaze"]  ¿Te mandó Amiya?
+[name="Blaze"]  Como sea. Eso es lo que mejor se le da. Y lo que peor se le da...
+[name="Blaze"]  No dejo de recordarle que todavía es una niña, de intentar que lo tenga presente... pero siempre parece causar el efecto contrario.
+[name="Blaze"]  Supongo que nunca podrá dejar de hacerse la adulta mientras sea la líder de Rhodes Island.
+[name="Blaze"]  Claro que, si no te mandó Amiya, si decidiste venir a hacerme compañía por tu cuenta, no me opongo.
+[name="Blaze"]  ...¿Ser un estorbo? ¡Jaja! Podría llevar a tres como tú en la espalda y ni siquiera lo notaría. Un solo Dr. {@nickname} no puede estorbarme.
+[name="Blaze"]  Oye, mira allá.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_building_3",screenadapt="coverall")]
+[Blocker(a=0,fadetime=1,block=true)]
+[Character]
+[name="Miembro de Reunion"]  ¡Vamos, salgan de aquí! ¡No queremos pelear!
+[name="Oficial de la L. G. D."]  Hmpf... ¡no cederemos ante los Infectados!
+[name="Miembro de Reunion"]  ¡Los superamos en número! ¿Qué sentido tiene?
+[name="Oficial de la L. G. D."]  ¡El deber!
+[name="Miembro de Reunion"]  ¡No nos culpen de lo que pase! ¿Ven a esos monstruos detrás de nosotros? ¡Corran de una vez!
+[name="Oficial de la L. G. D."]  ¡¿Qué monstruos?!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Background(image="bg_building_3",screenadapt="coverall")]
+[Blocker(a=0,fadetime=1,block=true)]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  ¿Ves a ese grupo de Reunion que va por los callejones? Están hostigando a las unidades de vanguardia de Lungmen. No van a resistir mucho tiempo...
+[name="Blaze"]  Indícame una ruta.
+[Decision(options="¿La de siempre, o...?", values="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#8")]
+[name="Blaze"]  ¡La más rápida, por supuesto!
+[name="Blaze"]  No me mires así. No es como si nunca te hubiera cargado.
+[name="Blaze"]  ¡Allá vamos! ¡A aplastar a Reunion y salvar a los habitantes de Lungmen!
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

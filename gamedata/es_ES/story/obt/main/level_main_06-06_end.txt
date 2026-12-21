@@ -1,0 +1,208 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 1 (después)
+[Dialog]
+[Character]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Image(image="avg_6_13",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=true)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[delay(time=4)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1, fadetime=2,block=true)]
+[delay(time=1)]
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  ......
+[name="Ballestero Fantasma"]  Dejó de llorar.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=1)]
+[name="Miembro de Reunion"]  Sus ojos... es como si tuviera muerte cerebral.
+[name="Miembro de Reunion"]  Él no me importa. Extraño a Faust. Me salvó la vida. Era un buen comandante.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Faust nos confió a Mephisto... Fue su última orden. Vamos a cumplirla.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=1)]
+[name="Miembro de Reunion"]  No es asunto mío.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Si sales de la ciudad con nosotros, tendrás más posibilidades de sobrevivir.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=1)]
+[name="Miembro de Reunion"]  ...Está bien. Vamos.
+[name="Miembro de Reunion"]  ¿Adónde lo llevan?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Faust dijo que no quiere que lo llevemos de vuelta a Chernobog.
+[name="Ballestero Fantasma"]  ...Entonces, ¿adónde puede ir?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=1)]
+[name="Miembro de Reunion"]  ¿Cuánto tiempo estuvieron con Faust?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Eh... Al principio, diría que él estaba con nosotros.
+[name="Ballestero Fantasma"]  Hace cuatro o cinco años, Faust no sabía usar tácticas y apenas podía disparar una ballesta. Nosotros le enseñamos todo eso.
+[name="Ballestero Fantasma"]  Estudió mucho, entrenó todavía más, intercambió conocimientos con los Yetis, practicó combatiendo con los hombres de Patriot y se volvió cada vez más fuerte...
+[name="Ballestero Fantasma"]  Patriot y FrostNova le enseñaron. Se convirtió en nuestro líder. Aunque casi nunca lo llamábamos así, eso era.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=1)]
+[name="Miembro de Reunion"]  Tuvieron suerte.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Por más que Mephisto empeorara, Faust nunca nos obligó a hacer nada.
+[name="Ballestero Fantasma"]  Arqueros, no se guarden los virotes de alto poder explosivo.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=1)]
+[name="Miembro de Reunion"]  ¿No servirían esos virotes contra la L. G. D.?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_016",focus=2)]
+[name="Ballestero Fantasma"]  Faust insistía en que honráramos así a los muertos.
+[name="Ballestero Fantasma"]  'Mostrar respeto no es un desperdicio'.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Background(screenadapt="coverall", image="bg_outcity_1", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Character(name="char_002_amiya_1#3")]
+[name="Amiya"]  ¿GreyThroat?
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Él...
+[Character(name="char_002_amiya_1#4",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  Si recuerdo bien, era el ballestero que acompañaba a Mephisto y uno de los comandantes de Reunion.
+[name="Amiya"]  ...¿Lo conocías?
+[Character(name="char_002_amiya_1#4",name2="char_367_swllow_1#3",focus=2)]
+[name="GreyThroat"]  No sé. No sé si se podría decir que... nos conocíamos.
+[Decision(options="Parece que Rhodes Island no puede hacer mucho.;......;¿De verdad hemos salvado a algún Infectado?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Sí.
+[name="Amiya"]  Así son las cosas para Rhodes Island... la mayor parte del tiempo.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Pero aunque sea muy poco lo que podamos hacer, lo haremos.
+[name="Amiya"]  Tenemos que hacerlo.
+[Predicate(references="2")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ¿Qué estás pensando, Doctor?
+[name="Amiya"]  ¿Estás pensando en... todas las muertes que hemos visto?
+[name="Amiya"]  No puedo adivinarlo. Y no quiero extraerlo de tu mente.
+[name="Amiya"]  Porque... creo que algún día me lo contarás tú mismo.
+[Predicate(references="3")]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Los operadores se han esforzado.
+[name="Amiya"]  Pero la muerte deja una huella profunda, más profunda que salvar a alguien. Cada vez que presenciamos una muerte así, nos golpea con fuerza.
+[name="Amiya"]  Solo recuerda que, sin el esfuerzo de nuestros operadores, estaríamos viendo muchas más muertes.
+[name="Amiya"]  Muchísimas más muertes...
+[Predicate(references="1;2;3")]
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Antes creía que Rhodes Island luchaba por los Infectados.
+[name="GreyThroat"]  Pero ahora veo a todos los muertos a nuestros pies, y todos son Infectados.
+[name="GreyThroat"]  Amiya...
+[name="GreyThroat"]  ¿Por qué lucha Rhodes Island?
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_017_homura_3#9",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Blaze"]  ¿Ahora lo preguntas?
+[Character(name="char_017_homura_3#9",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Blaze.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=1)]
+[name="Blaze"]  ...Respóndele.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  La verdad es que yo también me lo pregunto todo el tiempo.
+[name="Amiya"]  Todos los días vemos morir a personas, tanto Infectadas como no infectadas.
+[name="Amiya"]  No luchamos, ni deberíamos luchar, para impedir cada muerte. Eso no tendría sentido si miramos el panorama completo.
+[name="Amiya"]  Como ahora... como en esta batalla que tenemos enfrente.
+[name="Amiya"]  No fue una ballesta, ni unas Artes, ni una explosión, ni una herida lo que causó todas estas muertes.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Luchamos para derrotar el origen de todo esto... El odio que los no infectados sienten hacia los Infectados, y viceversa, es la razón por la que se matan entre sí.
+[name="Amiya"]  Debemos arrancar la tierra que alimenta ese odio. Con nuestros medicamentos y nuestras operaciones.
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_signalbomb")]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0, block=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.3, block=true)]
+[delay(time=2.2)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Ah——
+[name="Blaze"]  ¿Reunion disparó eso?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  Fue un virote de ballesta potenciado con Originium.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  Unos fuegos artificiales bastante malos.
+[name="Blaze"]  Nearl dijo que en Chernobog el chico de las escamas era bastante fuerte.
+[name="Blaze"]  Me contó que casi le rompió los brazos. Y te digo por experiencia que yo no podría rompérselos.
+[name="Blaze"]  Pero ahí me di cuenta de que la cuerda de su ballesta estaba a punto de romperse y a su arma apenas le quedaban Artes.
+[name="Blaze"]  ¿Qué te pasó, mocoso de mierda?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Creo... que tal vez... ya no tenía motivos para luchar.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=1)]
+[name="Blaze"]  Oye, Amiya, ¿sería posible que hubiera usado algún tipo de Artes y sobrevivido al ataque?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  ...Lo siento.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=1)]
+[name="Blaze"]  ¿Por qué te disculpas? Solo me da pena el chico. Con verlo me doy cuenta de que no era mala persona.
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  Ya es demasiado tarde para todo eso.
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  No, no lo es.
+[name="Amiya"]  Las tragedias del pasado continúan en el presente... Y todavía tenemos la oportunidad de impedir las del futuro.
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  ......
+[name="GreyThroat"]  Voy a buscar su ballesta.
+[Dialog]
+[Character]
+[delay(time=1)]
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#1",focus=1)]
+[name="Blaze"]  ¿Se le aclararon las ideas?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  ¿No sabes por lo que ha pasado?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#1",focus=1)]
+[name="Blaze"]  Nunca me lo contó. No somos cercanas.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Sus padres investigaban la Oripatía y trabajaban por los Infectados. Murieron en un enfrentamiento entre Infectados y policías.
+[name="Amiya"]  Ella simplemente cree que su sufrimiento y el nuestro son iguales.
+[name="Amiya"]  GreyThroat es más sensible de lo que crees. Simplemente no lo expresa.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#4",focus=1)]
+[name="Blaze"]  ¿Cómo voy a saberlo si no dice nada?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_367_swllow_1")]
+[name="GreyThroat"]  ......
+[Character(name="avg_npc_041")]
+[name="???"]  ¿Era tu amigo?
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  ...No sé.
+[name="GreyThroat"]  ¿Quién eres?
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=1)]
+[name="???"]  ¿Debería presentarme?
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  No, gracias.
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=1)]
+[name="???"]  Es peligroso hacerse amigo de los Infectados.
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  No me importa si mis amigos están enfermos o no.
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=1)]
+[name="???"]  ¿Oh...?
+[name="???"]  Te doy mi pésame.
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  ¿Por qué me preguntaste eso?
+[Character(name="avg_npc_041",name2="char_367_swllow_1",focus=1)]
+[name="???"]  Porque me preocupaba que estuvieras haciéndote amiga de Infectados.
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#1",focus=1)]
+[name="Blaze"]  Te llaman, Amiya.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  Habla Amiya.
+[name="Amiya"]  ¿Gavial? ¿Dónde estás?
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  ¿Debajo de los barrios bajos? ¿Hay un pasadizo? ¿Cómo?
+[name="Amiya"]  ...Impermeables negros, y...
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Yeti Squad? ¿Se están reuniendo con Reunion en los barrios bajos?
+[Character(name="char_017_homura_3#9")]
+[name="Blaze"]  ...Lo peor está por venir.
+[Dialog]
+[Delay(time=0.5)]
+[Blocker(a=1,r=0, g=0, b=0, fadetime=2, block=true)]

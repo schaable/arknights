@@ -1,0 +1,367 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 2 (después)
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, block=true)]
+[Background(image="bg_indoor_f",fadetime=1,screenadapt="coverall")]
+[Blocker(a=0, fadetime=1.5, block=true)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  Todos los equipos de Reunion con los que pude comunicarme ya se retiraron.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Es mucha gente.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  Es increíble... parece un río.
+[Character(name="avg_npc_037")]
+[name="Nesti"]  Será un río allá en las tierras salvajes... un río de refugiados.
+[name="Nesti"]  Hay gente de Ursus y de Lungmen. Infectados y gente común por igual. Sin importar con qué llegaron, se van con las manos vacías.
+[name="Nesti"]  Creían que había un lugar que los recibiría. Ahora saben que nunca hubo un lugar al que pudieran ir.
+[name="Nesti"]  Este río no fluirá para siempre.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  ......
+[name="Miembro del Yeti Squad B"]  (Suena muy triste.)
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  (Eso lo aprendió de Papá Grande.)
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  (No me sorprende. Cualquiera se pondría sentimental en un momento así.)
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  Si Papá Grande estuviera aquí, habríamos ganado y no habríamos llegado a esto, ¿no?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Es cuestión de suerte. No sirve pensar en lo que pudo haber sido.
+[name="Miembro del Yeti Squad B"]  ......Prepárate. Iré a hablarlo con los Ballesteros Fantasma.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  No me apures. No es como si no lo supiera.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Apúrate de una vez. Deja de perder el tiempo.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad A"]  ¡Yo también tengo un nudo en la garganta!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1,block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¿Estás seguro?
+[Character(name="avg_npc_012",name2="char_017_homura_3#5",focus=1)]
+[name="Operador de Rhodes Island"]  Es el Yeti Squad.
+[Character(name="avg_npc_012",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  ¿Y Amiya y su gente?
+[Character(name="avg_npc_012",name2="char_017_homura_3#5",focus=1)]
+[name="Operador de Rhodes Island"]  Ya están en camino. Amiya dijo que te dijera que 'te lo tomes con calma'.
+[Character(name="avg_npc_012",name2="char_017_homura_3#5",focus=2)]
+[name="Blaze"]  ......
+[name="Blaze"]  Debería saber que no puede pedirme eso. Soy yo, Blaze. ¿Cuándo me tomo algo con calma?
+[Character(name="avg_npc_012",name2="char_017_homura_3#5",focus=1)]
+[name="Operador de Rhodes Island"]  ¡Blaze! ¿¡Adónde vas!?
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¡A salvar vidas!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_undergroud_n",fadetime=0,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad B"]  ¡Ballesteros! ¡Esperen!
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  Yetis... ¿qué están haciendo?
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Es nuestra hermana FrostNova... Se está debilitando. No podrá seguir así mucho tiempo.
+[name="Miembro del Yeti Squad B"]  Agotó sus fuerzas para hacer retroceder a las tropas de Lungmen. Puede que tarde en despertar.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  ¿Quieren que nos la llevemos?
+[name="Ballestero Fantasma"]  Pero no vamos a volver a Chernobog. Faust no quería que Mephisto regresara...
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  ¡Se lo suplicamos!
+[name="Miembro del Yeti Squad B"]  ¡Queremos que nuestra hermana esté con Patriot al final!
+[name="Miembro del Yeti Squad B"]  Sabemos que ahora no se llevan muy bien, pero... su vínculo es más fuerte que la sangre.
+[name="Miembro del Yeti Squad B"]  Así que, por favor... se lo rogamos.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  ......
+[name="Ballestero Fantasma"]  ¿Y qué harán ustedes?
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Los cubriremos. Si no los detenemos, los de Lungmen los alcanzarán enseguida.
+[name="Miembro del Yeti Squad B"]  Una vez que estén lo bastante lejos de Lungmen como para dejar de ser una amenaza, dejarán de perseguirlos.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  Pero eso significa que ustedes...
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Quien a hierro mata, a hierro muere. No nos importa morir en combate.
+[name="Miembro del Yeti Squad B"]  El futuro del que hablaba nuestra hermana FrostNova aún está lejos. Pero no necesitamos verlo con nuestros propios ojos.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  Les debemos la vida.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Eso no es nada. Ustedes salvarán a nuestra hermana. 
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  ...Haremos lo que nos piden. Lo juro.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Toma estas protecciones para los brazos. Y ponte este traje protector.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  ¿Para qué?
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Nuestra hermana está demasiado fría para ustedes.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  ...Ella...
+[name="Ballestero Fantasma"]  ...Pesa tan poco...
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Las Artes han consumido su cuerpo. Con cuidado, con cuidado...
+[name="Miembro del Yeti Squad B"]  No la despiertes.
+[name="Miembro del Yeti Squad B"]  Mírala... Mira qué tranquila duerme.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad B"]  Adiós, hermana...
+[name="Miembro del Yeti Squad B"]  Te estaremos esperando.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=1)]
+[name="Ballestero Fantasma"]  ...De acuerdo, entonces.
+[name="Ballestero Fantasma"]  Sigamos... adelante.
+[Character(name="avg_npc_016",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  Somos nosotros quienes nos adelantaremos.
+[Character(name="avg_npc_016")]
+[name="Ballestero Fantasma"]  Volveremos a vernos, Yetis.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Espero que no sea demasiado pronto.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_indoor_f",fadetime=0,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad D"]  ......
+[name="Miembro del Yeti Squad D"]  ¿Vamos a morir?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ......
+[name="Miembro del Yeti Squad A"]  *Insulto en lengua de Ursus*, ¿por qué lloras?
+[name="Miembro del Yeti Squad A"]  ¿¡Eres un Yeti o no!?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  ¿¡Acaso tú no estás llorando!?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ¿¡Por qué lloro...!? ¿¡Olvidaste lo que dijo nuestra hermana!?
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Dijo que no lloráramos.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ¡Exacto! Dijo que no lloráramos... ¡Hace más de diez años nos dijo que no lloráramos! ¡Así que no quiero ver lágrimas! No podemos llorar... ¡porque aún no hemos ganado!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  Cuando ganemos, cuando seamos libres...
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ¡Cuando seamos libres, lloraremos hasta no poder más, en las tierras salvajes, en la nieve, entre las altas pilas de trigo, lloraremos a gritos!
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Nuestra hermana lloraba cuando lo dijo, ¿sabes?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Solo tenía nueve años. Todos éramos un poco mayores que ella...
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Sin ella, habríamos muerto en esa mina.
+[name="Petrova"]  ¿Trajiste el alcohol?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ¿Que si traje qué...? Espera, ¿no estaba prohibido traerlo?
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Está prohibido beber durante la marcha, pero sé que lo llevabas contigo.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  Yo también quiero beber...
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Todavía no tienes edad, ¿verdad?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  P- pero nunca lo he probado. No quiero morir sin saber a qué sabe...
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Dale un poco.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Petrova...
+[name="Miembro del Yeti Squad A"]  Está bien, toma un trago. Pero no mucho, tiene que alcanzar para todos.
+[name="Miembro del Yeti Squad A"]  ¡Na zdorovye, hermanos! ¡Entren en calor!
+[Character(name="avg_npc_037")]
+[name="Petrova"]  ¡Por nuestra hermana! ¡Y por Papá Grande!
+[Character]
+[name="Yeti Squad al unísono"]  ¡Por FrostNova! ¡Y por Patriot!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Ch'en"]  ¿Conoces a estos Infectados?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Sí, oficial Ch'en.
+[Character]
+[name="Ch'en"]  Pero tenemos que librar esta última batalla.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Tenemos otra opción?
+[Character]
+[name="Ch'en"]  Tal vez no.
+[name="Ch'en"]  Mira detrás de ti. Ya ni siquiera intentan ocultarse.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ...Los impermeables negros.
+[Character]
+[Dialog]
+[Character(name="avg_npc_038",name2="avg_npc_038",fadetime=1,block=true)]
+[Delay(time=2)]
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Ch'en"]  Así que tenemos que luchar contra ellos.
+[name="Ch'en"]  Es lo que debemos hacer. Si no lo hacemos, fallaremos. Y lo de llevar a las fuerzas especiales hasta los Yetis dejaría de ser convincente.
+[name="Ch'en"]  ¿A menos que pudieras convencerlos de rendirse?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Mientras haya Infectados detrás de ellos... no se rendirán.
+[Character]
+[name="Ch'en"]  ...Amiya.
+[name="Ch'en"]  No te obligaré a pelear.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Lo siento, oficial Ch'en. Pero... pero seremos testigos.
+[name="Amiya"]  La L. G. D. luchó con valentía, nadie puede negarlo. Lucharon por Lungmen, contra los invasores.
+[name="Amiya"]  Así es como los ayudaremos contra esas fuerzas especiales.
+[name="Amiya"]  Y por nosotros mismos... Debemos dejar constancia de cada batalla por los Infectados.
+[name="Amiya"]  De todas y cada una.
+[Character]
+[name="Ch'en"]  Amiya.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Oficial Ch'en?
+[Character]
+[name="Ch'en"]  Cuando termine esta batalla, vayamos a comer algo juntas.
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  P- pero soy Infectada...
+[Character]
+[name="Ch'en"]  No me importa. ¿La gritona y la alta? A ellas tampoco les importará.
+[name="Ch'en"]  Esta batalla... nos va a costar mucho.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Para nosotros, es una batalla.
+[name="Amiya"]  Para Lungmen, es una guerra.
+[name="Amiya"]  Y así es la guerra.
+[Character]
+[name="Ch'en"]  Pero quien planeó todo esto no está aquí.
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ......
+[Character]
+[name="Ch'en"]  Oye, hay algo que tengo que decirte——
+[name="Ch'en"]  ——Pero ahora no.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Sí. Ahora no, oficial Ch'en.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  ......
+[name="Amiya"]  Doctor......
+[Decision(options="¿No quieres mirar?", values="1")]
+[Predicate(references="1")]
+[name="Amiya"]  ...Ajá.
+[name="Amiya"]  Yo...
+[Decision(options="Pero, igual que en las ruinas de Chernobog...", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ......
+[name="Amiya"]  Tienes razón. Ya lo decidí.
+[name="Amiya"]  Necesito verlo... con mis propios ojos.
+[Decision(options="Juntos.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#2")]
+[name="Amiya"]  Juntos.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_f", width=1, height=1, fadetime=0)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  ¿Así que no la llamamos hermana mayor porque sea mayor que nosotros...? ¿Por qué me entero recién ahora?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Bueno, en tu caso sí. Tú tenías tres años en aquel entonces.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  ¡Pfff!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Oye, ¿a qué viene esa actitud? ¿Te emborrachaste con dos sorbos? Cuando llorabas de hambre, ¿te daba de comer o no?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  ¡Eso fue entonces, esto es... ahora!
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Es curioso. De pronto me acordé de los de Rhodes Island.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  ¿Por qué?
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Esa gata del cuerpo ardiente, la que dijo que quería beber con nosotros.
+[name="Petrova"]  Es una pena. Parecía que aguantaba bien el alcohol. Parecía que sería muy divertido estar con ella.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  Pero la conejita todavía no tiene edad, ¿verdad?
+[name="Miembro del Yeti Squad A"]  ¿Cuántos años tendrá? ¿16? ¿17?
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Más bien 14. Solo parece mayor porque habla con mucha formalidad.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad A"]  La edad que tenía nuestra hermana... en aquel entonces.
+[name="Miembro del Yeti Squad A"]  Brindemos por ellos una vez más.
+[name="Miembro del Yeti Squad A"]  ¡Lo dicho, hecho está!
+[Character(name="avg_npc_037")]
+[name="Nesti"]  ¡Hecho está!
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Miembro del Yeti Squad D"]  Eh, este... ¡hecho está!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_043_1")]
+[name="Nine"]  ......
+[name="Nine"]  Los de Lungmen deberían estar más coordinados.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Vete de aquí. Los Yetis solo pueden detenerlos un rato.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  ¿No te parece increíble lo que están haciendo?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Si morimos, todo lo que hicieron habrá sido en vano.
+[name="Miembro de Reunion"]  Los Ballesteros Fantasma dicen que no podemos volver a Chernobog. Así que iremos a un lugar nuevo.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  ......
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  ¿No te importa dónde estará nuestra nueva base?
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  Sea donde sea, iré con ustedes.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  Je. Los de Lungmen no son distintos de nosotros.
+[name="Miembro de Reunion"]  Esperaba que aquí los trataran mejor. Resulta que es lo mismo que en Ursus.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  Los Infectados sufren lo mismo en todas partes.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=1)]
+[name="Miembro de Reunion"]  No decías eso cuando llegaste.
+[Character(name="char_1002_nsabr_1",name2="avg_npc_043_1",focus=2)]
+[name="Nine"]  La gente cambia.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_f", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¿Yetis? ¿Esos son los Yetis?
+[name="Blaze"]  ¡Son los Yetis! ¿V- verdad...? ¡Sin duda!
+[name="Blaze"]  Yetiiiis... ¡Yetiiii! ¿¡Por qué son así ustedes, los Yetis!?
+[name="Blaze"]  ¡Maldición! ¡No mueran! ¡No dejaré que mueran!
+[name="Blaze"]  ¡Solo resistan, puedo salvarlos! ¡Los llevaré a un lugar seguro...!
+[name="Blaze"]  ¿¡Por qué ustedes, los Infectados, quieren morir aquí!?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¿Las fuerzas especiales dejaron de atacar? No, ¿parece que se están retirando...?
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=1)]
+[name="Oficial de la L. G. D."]  Parece... que nos están cediendo la iniciativa.
+[Character(name="char_015_lmg",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¿Estamos demostrando el poder de las fuerzas del orden de Lungmen? *Insulto de Lungmen*. ¡Nos subestimaron!
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ...Olvídalo.
+[name="Oficial de la L. G. D."]  ¡Escuchen, esta es la última oleada! No decepcionen a la gente ni a la señora Ch'en.
+[name="Oficial de la L. G. D."]  ¡Le mostraremos a Reunion lo poderosa que es Lungmen! ¡Los Infectados no volverán a atreverse a atacar nuestra ciudad!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_f", width=1, height=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Ja...
+[name="Petrova"]  Ballesteros Fantasma, no nos fallen. Tienen que llevar a nuestra hermana de vuelta con el viejo.
+[name="Petrova"]  ...Le queda poco tiempo. Debería pasarlo con él.
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  A nosotros tampoco nos queda mucho tiempo, ¿eh?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=1)]
+[name="Petrova"]  ¿Listos?
+[Character(name="avg_npc_037",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad B"]  Listos. Devolvamos el favor con nuestras vidas.
+[name="Miembro del Yeti Squad B"]  ¡Mostrémosles lo que puede hacer el escuadrón entrenado por Buldrokkas'tee, el mejor soldado de Ursus, y dirigido por su pesadilla más helada!
+[Character(name="avg_npc_037")]
+[name="Petrova"]  Lo último de las Artes de Originium de nuestra hermana...
+[name="Petrova"]  ¡Originium gélido, listo para liberar su poder!
+[name="Petrova"]  ¡Nesti! ¡Ya vamos!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡¡¡Yetiiiiiiiiiis!!!
+[Delay(time=0.3)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

@@ -1,0 +1,290 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Delay(time=1)]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Varios meses después...
+4:28 P.M. \ Nublado
+Zona militar de separación entre los frentes oriental y occidental de Kazdel
+[Dialog]
+[Character]
+[Blocker(fadetime=2,block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+Una pequeña emboscada.
+Parece que tenías razón. Hay mucha gente que quiere mi cabeza. Qué fastidio.
+No son tantos. Deben de querer acabar con el jefe en un ataque relámpago.
+Solo nos queda medio escuadrón. El momento perfecto para intentar eliminarme.
+...Lástima por ellos que sea demasiado perfecto. Tal como lo planeamos.
+Bien, te alcanzaré después. El mensajero que fue a Kazdel debe de estar por volver.
+[dialog]
+[PlaySound(key="$transmission", volume=1)]
+[delay(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  ...
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ...¿Qué estás buscando?
+[name="W"]  Ese cadáver... ¿es el asesino?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...Sí.
+[name="Hoederer"]  Sabía que lo llevaría encima.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Una nota...?
+[name="W"]  Espera, ¿conocías a este tipo?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Por supuesto.
+[name="Hoederer"]  Trabajamos juntos antes. Pasamos por un infierno juntos. Hace apenas unos meses, estábamos en Scar Market, brindando por un trabajo bien hecho.
+[name="Hoederer"]  Hasta dijo que quería que su hija se casara conmigo.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Qué estupidez. Son mercenarios. Tarde o temprano...
+[Character(name="avg_npc_046")]
+[name="W"]  ————
+[name="W"]  Espera, no me digas que de verdad—
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Claro que no. Rechacé su oferta.
+[name="Hoederer"]  ...Por otros motivos, claro.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Entonces, ¿qué dice?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Cosas útiles. Información del mercado. Rumores. Cosas que vale la pena investigar.
+[Character(name="avg_npc_046")]
+[name="W"]  ......
+[name="W"]  ...¿Y esto?
+[name="W"]  Son puros nombres... No, puros seudónimos o nombres clave. Y tiene... ¿dulces dibujados atrás? ¿Qué se supone que significa todo esto?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Cuantos más dulces, mayor es la paga. Solo una mierda de persona como él podía inventar un sistema así. El que tiene más dulces es el mercenario más peligroso.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Los tipos como ese te dejan un mal sabor de boca.
+[name="W"]  ...Aunque todo esto suma un buen montón de dinero. ¿Quién lo paga?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Cada vez que cumplimos un contrato, normalmente alguien ofrece una suma adicional para deshacerse de nosotros. Por ejemplo, quien nos contrató.
+[name="Hoederer"]  Cuanto más poderoso el mercenario, mayor la recompensa. Cuanto mayor la recompensa, mayor el riesgo. Cuanto mayor el riesgo, más necesitan acabar con él. Y los mercenarios que sobreviven a todo eso... se convierten en los más fuertes.
+[name="Hoederer"]  Esta guerra nos llevó al borde de la muerte, pero también nos dejó un margen para sobrevivir.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Supongo que así funciona.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Son las reglas del juego.
+[name="Hoederer"]  ... 'Hoederer, mercenario, 10 dulces. Escuadrón duro, 15 dulces. Nos conocemos, 20 dulces'.
+[name="Hoederer"]  No puedo criticar sus cuentas.
+[name="Hoederer"]  ...
+[name="Hoederer"]  'W, el anterior, eliminado. La nueva es un problema. 10 dulces, quizá más, según la situación'.
+[name="Hoederer"]  Parece que tú también te ganaste tus dulces.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Quizá tenga algo que ver con esos traficantes de armas que enterré vivos en el bosque el mes pasado.
+[name="W"]  Ja... ¿Se supone que debería alegrarme?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Traficantes de armas, ¿eh...? ¿Por qué apenas me entero?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Solo andaba por ahí.
+[name="W"]  Cuando ustedes asaltan las caravanas de Laterano, ¿se molestan en informar de cada una?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  No.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Ves? Es lo mismo.
+[name="W"]  Como técnicamente esto no es parte del trabajo, tampoco tenemos que contarnos cada detalle entre mercenarios.
+[name="W"]  Mmm... Pero a ver si entendí. Soy más fuerte que el 'W' de antes, ¿no?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Que un soldado sea fuerte o débil no me dice una mierda de lo que realmente puede hacer. A mí me importa si sabe seguir órdenes.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Bueno, bueno. Daré más detalles la próxima vez. ¿Te parece bien?
+[name="W"]  Por cierto, llevo tiempo preguntándome cómo era el 'W' de antes.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Ese tipo... era raro.
+[name="Hoederer"]  Estuvo con nosotros mucho tiempo. Nunca conocerás a nadie más trabajador, era un buen tipo.
+[name="Hoederer"]  Se esforzó por convertirse en nuestro líder, acumuló bajas enemigas y reconocimientos, solo para que celebráramos su cumpleaños.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ...¿Un Sarkaz? ¿Con cumpleaños?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Claro que no era su cumpleaños de verdad... No estaba tan perdido.
+[name="Hoederer"]  Una vez mató a un hombre de Laterano y le quitó el arma. Supongo que tenían alguna cuenta pendiente, así que decidió que ese día sería su cumpleaños.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Mmm... Un mercenario que mataba gente de Laterano por diversión, ¿eh? Parece que podríamos haber sido amigos.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Hay mucho que explicar ahí.
+[name="Hoederer"]  Pero ¿'por diversión'?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Oye, hay que vivir el momento.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Buena respuesta.
+[name="Hoederer"]  'W' era uno de los más peculiares del grupo.
+[name="Hoederer"]  Siempre se reía como si nada le importara, pero cuando hablaba, se notaba que había algo más debajo de todo eso.
+[name="Hoederer"]  Aunque confiaba en los demás más rápido que casi cualquiera.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Por qué?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Porque tenía una 'obsesión'. La gente obsesionada, buena o mala, siempre cae en trampas.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ...Ya veo. A mí solo me parece un imbécil.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Pensé que lo entenderías..
+[name="Hoederer"]  Porque tú eres igual. Sabes aparentar y sabes vivir el momento.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Eso crees?
+[Character(name="avg_npc_046")]
+[name="W"]  ......
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[Character]
+[Image(image="avg_ac9_4",xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[ImageTween(xFrom=0, yFrom=0, xTo=-30, yTo=0, xScale=1.1, yScale=1.1, duration=30, block=false)]
+[name="W"]  ...Ja.
+[name="W"]  ¿Qué te hace estar tan seguro de que puedes adivinar lo que pienso? ¿O tienes unas Artes raras como las de Ines?
+[name="Hoederer"]  Tú...
+[name="W"]  Ese día podrías haber decidido matarnos a las dos. ¿No lo tenías claro?
+[name="Hoederer"]  *Suspiro*... No vas a olvidar eso, ¿verdad? Me recuerdas a Ines...
+[name="Hoederer"]  Volvamos a ver cómo le fue a nuestro mensajero.
+[name="Hoederer"]  Está por llover.
+[Dialog]
+[delay(time=1)]
+[Blocker(a=0.4, r=0,g=0, b=0, fadetime=1, block=true)]
+Fue la primera vez que la vi sonreír. La misma sonrisa que la de W.
+Darle una excusa apenas disimulada era mejor que dejar que siguiera con esas tareas inútiles y desesperantemente aburridas.
+Lo que necesitaba era una mercenaria capaz de abrirse paso a la fuerza, no otra marioneta. Marionetas sobran..
+Ese fue el día en que W se convirtió en W.
+[dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[stopmusic(fadetime=1)]
+[Image(fadetime=0)]
+[Background]
+...Pero Ines tenía razón.
+Ridículo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_barracks",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  Ines, deberías volver a la tienda. No sirve de nada quedarte mirando la fogata.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Jum. No me imagino que hayamos recibido buenas noticias de Kazdel.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Acertaste.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Sentí la ansiedad del mensajero cuando volvió. Intentó ocultarlo, pero estaba muerto de miedo.
+[name="Ines"]  ...Sin mencionar tu expresión. Con esa cara no engañarías ni a un niño pequeño.
+[name="Ines"]  Entonces, ¿cuáles son las malas noticias?
+[playMusic(intro="$nervous_intro", key="$nervous_loop", crossfade=1.5,volume=0.4)]
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Bueno, yo sigo vivo, pero... nuestro agente murió en la zona industrial de Kazdel.
+[name="Hoederer"]  Arrojaron su cadáver a un horno. Se le derritió la cabeza, pero por alguna razón esos pantalones rojos tan llamativos siguen intactos.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Quién lo hizo?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Nadie sabe cuándo pasó. El primero en encontrar el cuerpo fue uno de los trabajadores de las calderas.
+[name="Hoederer"]  Pero quien lo hizo fue rápido. Una pelea sobre metal deja marcas que duran bastante—
+[name="Hoederer"]  Usaron un cuchillo. Y sabían usarlo muy bien.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Da igual. De todos modos nunca los atraparemos.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Quería quedarse en Kazdel y no le gustaba recibir órdenes. Y mira lo que pasó. Tiene su gracia, ¿no?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Y ahora quién nos va a pagar? A mí no me da risa.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Y lo que sigue tiene todavía menos gracia.
+[name="Hoederer"]  Cuando nuestro mensajero salía de Kazdel después de confirmar el informe, se encontró con unos amigos...
+[name="Hoederer"]  Unos... espías.
+[name="Hoederer"]  Aunque en vez de 'se encontró', sería más preciso decir que lo interceptaron.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...¿Así que volvieron a atraparnos?
+[name="Ines"]  No sería la primera vez. Podríamos tomar la iniciativa...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Por lo que parece, no tenemos opción. El mensajero volvió con una orden.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...¿Una orden? ¿Para nosotros? ¿De quién?
+[name="Ines"]  ¿Desde cuándo recibimos órdenes de alguien?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Ya evalué las opciones. Déjame terminar.
+[name="Hoederer"]  Quieren que dejemos el campo de batalla y vayamos a un paso de montaña apartado. Parece que tendremos que cruzar un cañón.
+[name="Hoederer"]  ...Para proteger a un equipo de transporte.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Escoltar transportes es un trabajo bastante común. Tiene que haber algo más, ¿no?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...No sé.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...¿Disculpa?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Lo siento mucho. La situación se salió de control—
+[name="Hoederer"]  Pero podría ser una oportunidad única para nosotros.
+[name="Hoederer"]  Ahora que somos responsables de todo el equipo, la situación cambió. Todos los demás buscan una oportunidad, y nosotros no podemos quedarnos esperando la muerte.
+[name="Hoederer"]  Tú y W se encargarán de este trabajo.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Tengo algunas objeciones.
+[name="Ines"]  Para empezar, no voy a ir con W.
+[name="Ines"]  Ha dado de qué hablar, pero no creo que esté lista todavía.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Ya demostró de sobra lo que puede hacer.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Veo cosas que tú no ves. Confío en mis Artes.
+[name="Ines"]  El equipo de Hoederer aparece con una nueva experta en demoliciones y, de pronto, el campo de batalla se convierte en una enorme explosión de fuego.
+[name="Ines"]  Los demás mercenarios se lo toman con calma. El 'campo de batalla' cambia cada día, y nunca sabes cuándo podría tragarse tu campamento base.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Lo sé.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  No duda; ni al mentir ni al matar. Es una mercenaria demasiado 'calificada'. No alcanzo a ver lo que esconde.
+[name="Ines"]  No quiero que me claven un cuchillo en la espalda, y no creo que sirva para esta 'escolta'. Por muy buena que te parezca, no es momento de mandar a tu novata. 
+[name="Ines"]  ¿O tienes algún otro motivo oculto?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Trabajo con lo que tengo.
+[name="Hoederer"]  Mira nuestra situación. Ya no podemos dejar a nadie al margen.
+[name="Hoederer"]  Los mercenarios en realidad no tenemos intereses propios en esta lucha. Pero eso también significa que no pertenecemos a ningún lado. Cuando todo se calme, desapareceremos junto con la guerra.
+[name="Hoederer"]  La diferencia es que la guerra volverá algún día. Pero nosotros solo tenemos una oportunidad de vivir.
+[name="Hoederer"]  No pienso resignarme a ese destino... y ninguno de ustedes debería hacerlo. Así están las cosas.
+[name="Hoederer"]  Tenemos que jugar con las cartas que nos tocaron. Destacarnos entre los demás y ganarnos nuestro propio lugar.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Ese grupo viene de Rim Billiton. Apuesto a que los asaltan poco después de cruzar a territorio de Kazdel.
+[name="Hoederer"]  Muchos de los nuestros no aceptarán el trabajo. Tendremos que reorganizar un poco los equipos, pero al final no importa.
+[name="Hoederer"]  Es un contrato peligroso, pero vale la pena el riesgo. Nosotros, o al menos tú—
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Espera un momento.
+[name="Ines"]  No es que cuestione tu decisión... Es solo que...
+[name="Ines"]  ...Ah, olvídalo. En fin, no hace falta que estés tan tenso. Seguiré tus órdenes, como siempre.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Pero primero cálmate y luego mira tus propios pies.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ¿...Hm?
+[name="Hoederer"]  Ah... ¿Hablas de mi sombra?
+[name="Hoederer"]  No puedo ver con tus ojos. ¿Qué tengo que buscar?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Tu sombra. Está temblando.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Hay viento. Y la fogata parpadea.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Sabes de qué hablo. Todos ustedes, los Sarkaz, son iguales.
+[name="Ines"]  No intentes planear siempre tan a futuro. Hay demasiadas cosas que no puedes controlar. Al fin y al cabo, solo somos mercenarios.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Lo tendré en cuenta.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Entonces, si quieres que me lleve a W, ¿qué hay de ti?
+[name="Ines"]  ¿Qué estás planeando?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Solo deben saberlo quienes lo necesiten. Así estás más segura.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Si no puedes confiar en los otros equipos, al menos deberías confiar en el tuyo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No te estoy ocultando nada, es solo que...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Entonces dilo de una vez.
+[name="Ines"]  ¡Suéltalo!
+[name="Ines"]  ¿Con quién se encontró nuestro mensajero?
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...
+[name="Hoederer"]  ...
+[name="Hoederer"]  ...'Babel'.
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+[name="Hoederer"]  Una célula durmiente que Babel dejó en Kazdel.
+[Dialog]
+[Blocker(fadetime=2,block=true)]

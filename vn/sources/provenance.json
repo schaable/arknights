@@ -1,0 +1,1535 @@
+{
+  "v": 2,
+  "files": {
+    "activities/act10d5/level_act10d5_st01": {
+      "format": "avg",
+      "sha256": "679d8a3cfd9e29eca0aceb2e5f8adcfa66742c55cb4241f7cd895cf5d8555039",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st01.txt"
+      }
+    },
+    "activities/act10d5/level_act10d5_st02": {
+      "format": "avg",
+      "sha256": "0a1e00beda7bdf3f52ffb65b35ef901e32b0a536286e403e44b9bc913025d6ac",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st02.txt"
+      }
+    },
+    "activities/act10d5/level_act10d5_st03": {
+      "format": "avg",
+      "sha256": "67ef22da1896caaa33561340a053842de35e6f983849d0da3b3bff2cbe87fb8d",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st03.txt"
+      }
+    },
+    "activities/act10d5/level_act10d5_st04": {
+      "format": "avg",
+      "sha256": "e1f29610c9b3a22a40d9c28fea5226cc3217e829301e755015398cc628bc8d3b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st04.txt"
+      }
+    },
+    "activities/act10d5/level_act10d5_st05": {
+      "format": "avg",
+      "sha256": "42b0cb6f8fae900ae8d04d441c1696e6ad9e83e95a33420619783c9cf93f485f",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st05.txt"
+      }
+    },
+    "activities/act10d5/level_act10d5_st06": {
+      "format": "avg",
+      "sha256": "d54d3ceb4d5c390e9091b54a8867fb312f7aa322d3b2bde8000727694f802b7b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st06.txt"
+      }
+    },
+    "activities/act10d5/level_act10d5_st07": {
+      "format": "avg",
+      "sha256": "14c17afa3a9ab379f53cd57b82f0b8f56771ec4f30d34fa9e523c30042fae35a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act10d5/level_act10d5_st07.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st01": {
+      "format": "avg",
+      "sha256": "e8a25982f006ce284924fefd92442bd699bb3b7899be89d477f6f5c27963d5f9",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st01.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st02": {
+      "format": "avg",
+      "sha256": "72f508978a4ca4bd406ca4d2047badf2daf2a918f96eb8b6d70ef6cddc8fa417",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st02.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st03": {
+      "format": "avg",
+      "sha256": "5f994f15bd4de59fd6eca77f39b41c4e651803f120035f8c32294e1e7b787bf2",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st03.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st04": {
+      "format": "avg",
+      "sha256": "7198e2ff5d56452218d3546ca2dc338a4c6a723dfe2f4e31a14a8e9d23208929",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st04.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st05": {
+      "format": "avg",
+      "sha256": "a4e53960908e41ecdb5897258b44f92b7039841379166047366611b88d2b4a00",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st05.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st06": {
+      "format": "avg",
+      "sha256": "1683d428d1ed17f900410227f7b2a46b4bb327dcccffb9a3875f3f84fe2d876d",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st06.txt"
+      }
+    },
+    "activities/act4d0/level_act4d0_st07": {
+      "format": "avg",
+      "sha256": "4d5767dae16ba4218c287ec522db6ac8badf9b2588502d7d308da41b2e9c0b31",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act4d0/level_act4d0_st07.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_01_beg": {
+      "format": "avg",
+      "sha256": "aa27d695e53f79bfb871f806a4d14e33fed2bde595d14e163c182e4beb2014ad",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_01_beg.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_01_end": {
+      "format": "avg",
+      "sha256": "2b1aa2dfd411d411eb2f73ea3f16150a17595895c299273233e2c0613d029101",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_01_end.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_02_beg": {
+      "format": "avg",
+      "sha256": "05aaafb6ec2a5dc0e60685ce7ac84f03d29c20caa7ee4e5ba38b1a5d78f7e04a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_02_beg.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_02_end": {
+      "format": "avg",
+      "sha256": "16d12a1bad9c596c25b4cbbd6b737109bfe40e6f3971f45066d82f7e795dfc03",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_02_end.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_03_beg": {
+      "format": "avg",
+      "sha256": "7a165337b849700e110d0ce083848d9dc767d332dd4195589fa4365f1b4a0f46",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_03_beg.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_03_end": {
+      "format": "avg",
+      "sha256": "71eda4671e060e85ce290a20080931460ae7147a8e321a9abba676296eafde7c",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_03_end.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_04_beg": {
+      "format": "avg",
+      "sha256": "5d56a5ce29be249514ff458e845456c42f66f04513a2052354b0134ff5380883",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_04_beg.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_04_end": {
+      "format": "avg",
+      "sha256": "f2047a95e6f669d66a4e6a16afdf8d474555df49f4171b06aadab13b03589504",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_04_end.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_05_beg": {
+      "format": "avg",
+      "sha256": "282b15fcf31e084f71387226c6aaa2d48b0e66bb909f1b85d9fbaaf763f39e82",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_05_beg.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_05_end": {
+      "format": "avg",
+      "sha256": "e48049e743a94d6775d1404d83b8fdd3728dcc309de84e4fbdac78cd9a9829d5",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_05_end.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_06_beg": {
+      "format": "avg",
+      "sha256": "8139f096278fa7513b185118ce6af5633e90028d7600291fcbe0de260441c6d0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_06_beg.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_06_end": {
+      "format": "avg",
+      "sha256": "37e9587e9f71fadeb727239231a49a9c1d46cc0564e8f033553519229a08f53d",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_06_end.txt"
+      }
+    },
+    "activities/act9d0/level_act9d0_st01": {
+      "format": "avg",
+      "sha256": "cbef93749cca2403f47fe1b4a5e8a84d6b2fd7375f2b5b943f71255bc65ee6d1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/activities/act9d0/level_act9d0_st01.txt"
+      }
+    },
+    "obt/guide/beg/0_welcome_to_guide": {
+      "format": "avg",
+      "sha256": "5a22954023e554baebfdb27c2fa073415cd751a49e0e5eba77ee8c2ceaedad4a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/guide/beg/0_welcome_to_guide.txt"
+      }
+    },
+    "obt/guide/beg/2_guide_to_home": {
+      "format": "avg",
+      "sha256": "56a3fcf76769b482d328ed6de9436b9bd880ecd795bce52c4293311300a0bbd6",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/guide/beg/2_guide_to_home.txt"
+      }
+    },
+    "obt/main/level_main_00-01_beg": {
+      "format": "avg",
+      "sha256": "9af4b636698837fba6af3bc4be6d36e1ec0fa47ce66927930d51eae3e544f4e0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_00-01_end": {
+      "format": "avg",
+      "sha256": "30b6ad4013efda8cb632705f140b6bbfa5e6448c92af13aa2335c7b6a63114bb",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-01_end.txt"
+      }
+    },
+    "obt/main/level_main_00-02_beg": {
+      "format": "avg",
+      "sha256": "fa9d530edab0088d3598599d1348db1a9557dc621c7befd650c0b71bdf519df4",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-02_beg.txt"
+      }
+    },
+    "obt/main/level_main_00-02_end": {
+      "format": "avg",
+      "sha256": "1e770f562170c37329102e1f3c318addf12fc7f41e22bc7c6764679fa4a508e4",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-02_end.txt"
+      }
+    },
+    "obt/main/level_main_00-04_beg": {
+      "format": "avg",
+      "sha256": "b4fffffe0de5708a6f96d8a9e3cbc01c627459175b22f6293eb7142ed6e2ca0d",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_00-06_end": {
+      "format": "avg",
+      "sha256": "e458e172017c9d2ae95a22dbf6e531a64ee97f2aec11669447dc2dc0f2cf8d20",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-06_end.txt"
+      }
+    },
+    "obt/main/level_main_00-07_beg": {
+      "format": "avg",
+      "sha256": "4b3a4c936806bd11c858b81865037d8a17ea0e134cb003f54ff97808d19e633b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_00-07_end": {
+      "format": "avg",
+      "sha256": "8b17070e45a9f42038b8a93d655511fec07205023487deb0981c00ed73e29103",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-07_end.txt"
+      }
+    },
+    "obt/main/level_main_00-08_beg": {
+      "format": "avg",
+      "sha256": "7b78b2bf98fcf7036df7b28c0a991467ed9890e07f775835b5b69ffdcf069c15",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-08_beg.txt"
+      }
+    },
+    "obt/main/level_main_00-09_end": {
+      "format": "avg",
+      "sha256": "c3858645c0fa9edc11df56d1906b67c8695eb256db82087eb3f51a8881e1af06",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-09_end.txt"
+      }
+    },
+    "obt/main/level_main_00-10_beg": {
+      "format": "avg",
+      "sha256": "6a752ba1bb08444d995cf20c34a32a4fd0ba237f53a6a5e2a82ecce2c00ecb68",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-10_beg.txt"
+      }
+    },
+    "obt/main/level_main_00-11_end": {
+      "format": "avg",
+      "sha256": "6cd2b82462950d58ddf34fdd49d86dee188ca22249eaed6b81844d603f3fefcf",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_00-11_end.txt"
+      }
+    },
+    "obt/main/level_main_01-01_beg": {
+      "format": "avg",
+      "sha256": "50c23a29cb4f979f8f6c80f602f8d7c7f4ac051e1dc9277b24a32a22ec341951",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-01_end": {
+      "format": "avg",
+      "sha256": "8293df546ab56d8ced349841a9de49f657e436368da28b9d794475382cc01954",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-01_end.txt"
+      }
+    },
+    "obt/main/level_main_01-03_beg": {
+      "format": "avg",
+      "sha256": "c2f56d1d0e6eb47d6171645b3b8998e132cd2415a8574519fb8a689c6b13a1ae",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-03_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-03_end": {
+      "format": "avg",
+      "sha256": "e6244d1486942949a0390a252d471e361c9951d20b5bd18c2b4fea4a0392aa24",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-03_end.txt"
+      }
+    },
+    "obt/main/level_main_01-04_beg": {
+      "format": "avg",
+      "sha256": "a4b2c34ce638008d120ddad184e7a23012157e1b84b3cce96c607c4457f9d7a7",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-06_beg": {
+      "format": "avg",
+      "sha256": "b32ede69f5e1af51bd8274994aeb85e5c4a5d88e975e6ab9869922ac82158bef",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-06_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-07_beg": {
+      "format": "avg",
+      "sha256": "2b0b203a73452e2f441a5748e819e94098aae43aab2a0ab1c0a1ce9642413c7f",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-07_end": {
+      "format": "avg",
+      "sha256": "9cf684066ab26e8211f8dd761665653c9719a4c4aa4c2ba33ec57e07307f7055",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-07_end.txt"
+      }
+    },
+    "obt/main/level_main_01-08_beg": {
+      "format": "avg",
+      "sha256": "73860a20a5cea197182cb1f4bffd969ef046a85e5898fa3ed60dec37a0b3d565",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-08_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-10_end": {
+      "format": "avg",
+      "sha256": "bcc0a112f06c82a59e8371303220b1d1df0d83cb336be66511713c398765ac15",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-10_end.txt"
+      }
+    },
+    "obt/main/level_main_01-12_beg": {
+      "format": "avg",
+      "sha256": "f53c39dc58d24ad6a9bb43e25b6153e29c576c8d7cb86607005100044b8d161e",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-12_beg.txt"
+      }
+    },
+    "obt/main/level_main_01-12_end": {
+      "format": "avg",
+      "sha256": "2cb4e1f4e552e6e2ebde5e3803be45dc0cb811f2723584be30938ac5e3541d46",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_01-12_end.txt"
+      }
+    },
+    "obt/main/level_main_02-01_beg": {
+      "format": "avg",
+      "sha256": "1e19cc69f0a4dbadd85f128745cfb5b68be41fda3f4d7a4f4998af4fe76d5668",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-01_end": {
+      "format": "avg",
+      "sha256": "f07cb57ca14f6e1a80ac69f45c4e95e283c3436bdd23b1c2808fcbae242d36c7",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-01_end.txt"
+      }
+    },
+    "obt/main/level_main_02-02_beg": {
+      "format": "avg",
+      "sha256": "0bb7581bf0c53bc72856ac7ad14fcdecfc383e9f71b7ce2581a69b2dc5ba5c50",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-02_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-02_end": {
+      "format": "avg",
+      "sha256": "de25f92b4831af8844da83ff51eb0daa0af8b73ae098bd8164ea9b161dda7987",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-02_end.txt"
+      }
+    },
+    "obt/main/level_main_02-03_beg": {
+      "format": "avg",
+      "sha256": "b1ad522f9dd316b782ed5b1da7d9d37c630404406dcf50885bcd29b01812320e",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-03_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-03_end": {
+      "format": "avg",
+      "sha256": "c17b41acb6e4511d9e1b8b331f27c9b13331ea31b1eb74d77f2e7c61334336b0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-03_end.txt"
+      }
+    },
+    "obt/main/level_main_02-04_beg": {
+      "format": "avg",
+      "sha256": "e312c1301156fdfceb67e1ffd6bd2b76caed2db87397a1d81c706a6d617a5ed5",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-04_end": {
+      "format": "avg",
+      "sha256": "4c7e9334a9917effcb32ba0d0a9c8e3c7865d6bfa9c43be05171a684198eb3d8",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-04_end.txt"
+      }
+    },
+    "obt/main/level_main_02-05_beg": {
+      "format": "avg",
+      "sha256": "63c139b75780066ca82c2151a6fcccaf3e7ad085d68f4eba34101dfad114310a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-05_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-05_end": {
+      "format": "avg",
+      "sha256": "7148fcb2b952cfc2d61af1389677e05ffb716a15368d1b38bd42aa5136da6534",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-05_end.txt"
+      }
+    },
+    "obt/main/level_main_02-06_beg": {
+      "format": "avg",
+      "sha256": "4b49ea6ffee910fb1a8f51931680af3a949dcda175d2b5e493f9d31b390d1f3a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-06_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-06_end": {
+      "format": "avg",
+      "sha256": "2aac0fcdc32e701206c5cc1030713336cd33bd0f00fb3357300dd0429a68a2bc",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-06_end.txt"
+      }
+    },
+    "obt/main/level_main_02-07_beg": {
+      "format": "avg",
+      "sha256": "a535a9b438b393dbd4aab56b6f0bd040c9f9578077a0647e8fcf1b54825e6456",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-07_end": {
+      "format": "avg",
+      "sha256": "fa3cbb9ac41e1ea768f820be64eb03b03124e359aaa478a0047e67d1b7178538",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-07_end.txt"
+      }
+    },
+    "obt/main/level_main_02-08_beg": {
+      "format": "avg",
+      "sha256": "8b8f59f602cbcebd821cf94abd7c829744e683a53225c6a457fd8effb25e2896",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-08_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-08_end": {
+      "format": "avg",
+      "sha256": "4ce984ec2ebdb932c116fae92a6fc15bcb1159c62d6df2b60a4a3b84ce39f145",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-08_end.txt"
+      }
+    },
+    "obt/main/level_main_02-09_beg": {
+      "format": "avg",
+      "sha256": "a0c05d63cffd214c3c02815d3c7ea0116ba36cd8d5476a1f712e61f402ad8a0b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-09_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-09_end": {
+      "format": "avg",
+      "sha256": "09b2b89ef8162957192174b681fc58c287766a58bd36c1f761b7c78234a016e9",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-09_end.txt"
+      }
+    },
+    "obt/main/level_main_02-10_beg": {
+      "format": "avg",
+      "sha256": "5698f78a1c792c6c8ee5da23ac91c87e023f0fb2f97f549c1896f74324c82993",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-10_beg.txt"
+      }
+    },
+    "obt/main/level_main_02-10_end": {
+      "format": "avg",
+      "sha256": "f480aee989a7215834674761b5b1c00da73c18bbae803877eddff05ca64b3a52",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_02-10_end.txt"
+      }
+    },
+    "obt/main/level_main_03-01_beg": {
+      "format": "avg",
+      "sha256": "6592a99b429f20bfae4bf5dc9eab138491b2e1363008eec0d3c5482809cc4f72",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-01_end": {
+      "format": "avg",
+      "sha256": "675dd4a76707496805e977127af0d6cf20e033e964448506e46950769d4bfb9e",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-01_end.txt"
+      }
+    },
+    "obt/main/level_main_03-02_beg": {
+      "format": "avg",
+      "sha256": "7ee678271c67875f1a509202aacb0aaa9063746747f09b489ba0cbe34ba2c1c4",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-02_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-02_end": {
+      "format": "avg",
+      "sha256": "a65717afa177f6bc4fb321def5019432ee3097ec6e4a6e18e583c4072e2bf47a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-02_end.txt"
+      }
+    },
+    "obt/main/level_main_03-03_beg": {
+      "format": "avg",
+      "sha256": "06f88b00488b17503c5122ac2241d710cfacc582235b79eae1a01e79ed896a0b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-03_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-03_end": {
+      "format": "avg",
+      "sha256": "ef215c1413130d6d2d2fdfdb89796f89081f2a4b7fd94e116d709247b34e3e40",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-03_end.txt"
+      }
+    },
+    "obt/main/level_main_03-04_beg": {
+      "format": "avg",
+      "sha256": "3394f5b0b210af0708bda8f5c0f3dde1475c4786c08ef98c38939e2e4f629643",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-04_end": {
+      "format": "avg",
+      "sha256": "c2a9c144c99485e82c619864b685129b96c279355dd6fe094c80837814760516",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-04_end.txt"
+      }
+    },
+    "obt/main/level_main_03-05_beg": {
+      "format": "avg",
+      "sha256": "01a094799b1b1c19471667c84f5c397d4770699cfcc5a5a03dd36fbba96832f2",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-05_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-05_end": {
+      "format": "avg",
+      "sha256": "f16b1b6c0a4235f78977c17cc3092f508a5b81cd3a691770ddd9acdeca234397",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-05_end.txt"
+      }
+    },
+    "obt/main/level_main_03-06_beg": {
+      "format": "avg",
+      "sha256": "66b8727c4fd3fb8f109afea94335699edb24facd9ff6662c82605d8252ff0b19",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-06_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-06_end": {
+      "format": "avg",
+      "sha256": "67233100647f46730f53aef3f7b4dae2097a772ddf6d0d321ea4ab088413ac90",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-06_end.txt"
+      }
+    },
+    "obt/main/level_main_03-07_beg": {
+      "format": "avg",
+      "sha256": "e1ad286cbb2fd0949c07c85c7a19b535876b49350885275ff37a7ed8448eaca2",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-07_end": {
+      "format": "avg",
+      "sha256": "5a146ef09da008b46196e243bfffb46cf79e419656024999d1c7a6f8324c5426",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-07_end.txt"
+      }
+    },
+    "obt/main/level_main_03-08_beg": {
+      "format": "avg",
+      "sha256": "73d8e3941f8947d627945a93e2fc365f1fa8ed12941601485b8251f7e7f8d935",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-08_beg.txt"
+      }
+    },
+    "obt/main/level_main_03-08_end": {
+      "format": "avg",
+      "sha256": "b0191650ab2a48e09295db800d64eaedac53f9b63bd83e1a2bb295697c9f67e0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_03-08_end.txt"
+      }
+    },
+    "obt/main/level_main_04-01_beg": {
+      "format": "avg",
+      "sha256": "f621cca8a5edb6eb24ba021198f6a38c8cccb37c6e7e7baad9792eb46eab7b4e",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-01_end": {
+      "format": "avg",
+      "sha256": "be54c66177a6113d00439e1eeccb5ebf5a0b148a9b1c5410ec661a000a11183f",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-01_end.txt"
+      }
+    },
+    "obt/main/level_main_04-02_beg": {
+      "format": "avg",
+      "sha256": "99eb045aa91597e40828dea3359bafdb11be4e07a9cce9c043bbf31157e9d47b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-02_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-02_end": {
+      "format": "avg",
+      "sha256": "538affa3b62933b883ef82ec86ce7ee2a044ec68aef934e255f85fb6778790b0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-02_end.txt"
+      }
+    },
+    "obt/main/level_main_04-03_beg": {
+      "format": "avg",
+      "sha256": "c7df1ae0adec29d5e5c422439aeebaa314f0a8a3460dba9c62bb4702aca95316",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-03_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-03_end": {
+      "format": "avg",
+      "sha256": "92568b7ee525a8b673f9cec04edca2418fe21dd2cf6fa0da34299b835ff595e0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-03_end.txt"
+      }
+    },
+    "obt/main/level_main_04-04_beg": {
+      "format": "avg",
+      "sha256": "192eff504b0d61eaefe89579757fa116d9e47e25783be9936f126795d321fa76",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-04_end": {
+      "format": "avg",
+      "sha256": "88aa07c1345802d6f357de056a35b5fa7580be17b70b383f359cffff4514b01c",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-04_end.txt"
+      }
+    },
+    "obt/main/level_main_04-05_beg": {
+      "format": "avg",
+      "sha256": "39a30ac064c69209a3acec424644459fdd80a2a63525689157ec1f12ffc32d93",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-05_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-05_end": {
+      "format": "avg",
+      "sha256": "cd122a81b6ae9eb6d753f8f4df012588c43a68f593f8b3fc0837b053f70037c6",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-05_end.txt"
+      }
+    },
+    "obt/main/level_main_04-06_beg": {
+      "format": "avg",
+      "sha256": "6e4043ebf5983fa7dae83161596a8d7b5586a92a5b1a4ceda127883e055e4eb1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-06_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-06_end": {
+      "format": "avg",
+      "sha256": "2499431c299c2f98acdec42c3c8c90ebc1291bfa1b4655edd5d1126f5d5b6e21",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-06_end.txt"
+      }
+    },
+    "obt/main/level_main_04-07_beg": {
+      "format": "avg",
+      "sha256": "b8ee36612c5967cca53f21a75e59279c4d65a15f1bb687750f3b20d7ba3b929b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-07_end": {
+      "format": "avg",
+      "sha256": "1e807f8de1f4ef2f0f71624d0e46499473351874cdad36141bec446ea110c21c",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-07_end.txt"
+      }
+    },
+    "obt/main/level_main_04-08_beg": {
+      "format": "avg",
+      "sha256": "1cc9528a93d9b158a0185382385330a6808218a0811f1e4dacd6897cf7e88a50",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-08_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-08_end": {
+      "format": "avg",
+      "sha256": "11ef99a2758c954b15440207e756c33f1f598aaacd7751b5587869cc66ce9602",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-08_end.txt"
+      }
+    },
+    "obt/main/level_main_04-09_beg": {
+      "format": "avg",
+      "sha256": "8d47ae21b0dfac5a9de14c35f9e5377d20399860c5263b68800d696317241246",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-09_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-09_end": {
+      "format": "avg",
+      "sha256": "4501e1747b24427cf486c010c7bd249c55959322cf59bd31cc36a17129ca3e14",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-09_end.txt"
+      }
+    },
+    "obt/main/level_main_04-10_beg": {
+      "format": "avg",
+      "sha256": "9e124154267612c089ace715dffb90b9422ca6671d1b6d5edbc9015733429f02",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-10_beg.txt"
+      }
+    },
+    "obt/main/level_main_04-10_end": {
+      "format": "avg",
+      "sha256": "99eb89f3cc865e5fbd4166ae0e891a61e51e7fd597b1403f5766ba97bc0f1d8e",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_04-10_end.txt"
+      }
+    },
+    "obt/main/level_main_05-01_beg": {
+      "format": "avg",
+      "sha256": "8104b095b40ed0a755d94b9b1294bcfab2a8212249a966a336d59aeba110c929",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-01_end": {
+      "format": "avg",
+      "sha256": "8ea4769cb3e03270b2b9a07a1c47169e8c3bdc6dbf3b62dd988b75c19da2e654",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-01_end.txt"
+      }
+    },
+    "obt/main/level_main_05-02_beg": {
+      "format": "avg",
+      "sha256": "e5cb25b3f4ff2ec572ad1ba547a825e831746fbff18f6fc393eef8276a597ccd",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-02_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-02_end": {
+      "format": "avg",
+      "sha256": "844c8cadd6213d4c15ac861c722a8c5c62b549648df56876fc6b83a23f9951ce",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-02_end.txt"
+      }
+    },
+    "obt/main/level_main_05-03_beg": {
+      "format": "avg",
+      "sha256": "c51fa0a052fce4a9b7989998ce36eb455aeb8caac91b8c0121f69fee19213cb7",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-03_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-03_end": {
+      "format": "avg",
+      "sha256": "ef22127b299359356744a314e9fe31bbf593cfe18293e721a9c4ff35dbbf2231",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-03_end.txt"
+      }
+    },
+    "obt/main/level_main_05-04_beg": {
+      "format": "avg",
+      "sha256": "1ac619bbc4a746cd3a6718c44d87e554b30a1e16b36cf9064709446b8e344497",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-04_end": {
+      "format": "avg",
+      "sha256": "bcb1fb2f7ab7904ccc4c1e4240522a18096a31d024105334c54d785bba40c1c3",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-04_end.txt"
+      }
+    },
+    "obt/main/level_main_05-06_beg": {
+      "format": "avg",
+      "sha256": "e337e4f0f2ca1220f8fceed6673feff5a2db53c723d7cd9f5826b4cb0f4f96e1",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-06_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-06_end": {
+      "format": "avg",
+      "sha256": "dd7506e23674b0d0992524d4a3311201550e3edf65d722ae267670322df76769",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-06_end.txt"
+      }
+    },
+    "obt/main/level_main_05-07_beg": {
+      "format": "avg",
+      "sha256": "42208b1429f7acdf65d388ec29c6b63c4ca81a04edae4f0b3eba0559de4ed2bc",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-07_end": {
+      "format": "avg",
+      "sha256": "8852eb5bab7acdce899f10446d982943d6a06801064eba61c114ce172205cb56",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-07_end.txt"
+      }
+    },
+    "obt/main/level_main_05-09_beg": {
+      "format": "avg",
+      "sha256": "2fcee301b3b8e69aa330e8b7bbb15dfd4d79708f757e5a408dffddbcef7b64f0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-09_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-09_end": {
+      "format": "avg",
+      "sha256": "63a90058b96fead9dabede1e834e279e5b59975a4e590a5cef0a5fe26c48b53d",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-09_end.txt"
+      }
+    },
+    "obt/main/level_main_05-10_beg": {
+      "format": "avg",
+      "sha256": "a7e12d0a97e887ccbd49e2883929e5fdc8e7395819d029302cf12bd306553cd2",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-10_beg.txt"
+      }
+    },
+    "obt/main/level_main_05-10_end": {
+      "format": "avg",
+      "sha256": "58f9eb1f4a251cf3f2e6e05891b61b676388a2a7b76430215e35a6d2557237e7",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_05-10_end.txt"
+      }
+    },
+    "obt/main/level_main_06-01_beg": {
+      "format": "avg",
+      "sha256": "e3064d01a7502b55f4736949475e23ba77a29198f170c523c75dbafcecaee035",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-01_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-01_end": {
+      "format": "avg",
+      "sha256": "abb457600828866da49f32dcb8b4d8caf0e6f6ba80e8d4d55e8d02b2d85b6695",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-01_end.txt"
+      }
+    },
+    "obt/main/level_main_06-02_beg": {
+      "format": "avg",
+      "sha256": "74c38b7eded630492d5a5d05892a93c3e188a5ba83517e174d1f75e45efe988c",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-02_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-02_end": {
+      "format": "avg",
+      "sha256": "26d0696d2e9749f1e7217b27625946b7df62b55277e83ee0964e7a6b7080a35f",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-02_end.txt"
+      }
+    },
+    "obt/main/level_main_06-03_beg": {
+      "format": "avg",
+      "sha256": "479b8573e9ce586aa906a96b7f9bd0cb50b15ac601772c6e0df7cfebba057b87",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-03_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-03_end": {
+      "format": "avg",
+      "sha256": "dfff14dd8088ce01b9fcb53655c16e8ec72846e5db716f456b68e21b8886918b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-03_end.txt"
+      }
+    },
+    "obt/main/level_main_06-04_beg": {
+      "format": "avg",
+      "sha256": "363eae5fa9713c4ab3518d47d3fd0b76c98767c958fb85e6a336ad5d90100ae4",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-04_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-04_end": {
+      "format": "avg",
+      "sha256": "9ad72616b2a7586126882d1d79aed13f2868ed9f0fca6818258c8c4cf7d1f28e",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-04_end.txt"
+      }
+    },
+    "obt/main/level_main_06-05_beg": {
+      "format": "avg",
+      "sha256": "bbff907ca47d749039bb10fb3787bb45975e5a1d5f9a81ef634fefcd0428b18f",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-05_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-05_end": {
+      "format": "avg",
+      "sha256": "ccd8d485ad8f95f697acde64637d5d2c170e2bb1901c506ef35ca9f1898f80d8",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-05_end.txt"
+      }
+    },
+    "obt/main/level_main_06-06_beg": {
+      "format": "avg",
+      "sha256": "ef2fed17c0a73ebfce86103e9ae421100de133787f5619bccc982d6df75cbbe0",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-06_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-06_end": {
+      "format": "avg",
+      "sha256": "6703ddabe27d39de25ae5e042910378db57bbc85bc51444ef9bd1f2e56c6209d",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-06_end.txt"
+      }
+    },
+    "obt/main/level_main_06-07_beg": {
+      "format": "avg",
+      "sha256": "7240ebd5b9b04ede86e42184702fc31fe5aa9cd2fd87860d89031ce290633f85",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-07_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-07_end": {
+      "format": "avg",
+      "sha256": "9d60a39bd0b7321f5a8cca8f111781636f0560a0e1c173d069acf07b0f107a26",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-07_end.txt"
+      }
+    },
+    "obt/main/level_main_06-08_beg": {
+      "format": "avg",
+      "sha256": "db258ccbf6bfebc49a717fef9ecf7c150b0032e7521b454f5b6690bd9d755ec2",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-08_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-09_end": {
+      "format": "avg",
+      "sha256": "5f85c978f705949b913617219d11ef4d7c696a3d5a870d69d0602d4dcdc5bc12",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-09_end.txt"
+      }
+    },
+    "obt/main/level_main_06-10_beg": {
+      "format": "avg",
+      "sha256": "65dd7748cd1e559a579b47ef8c0f3a036ed8827375d6efd1fa866278d1ca592b",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-10_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-10_end": {
+      "format": "avg",
+      "sha256": "d50270891baad2eb933b3f583dd8f7c035628b8a1010c6e5cac4bb0fc890aaa2",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-10_end.txt"
+      }
+    },
+    "obt/main/level_main_06-11_beg": {
+      "format": "avg",
+      "sha256": "3ab51725ee46d82d172d2436a5ee10ce5c737ae1121c7468de85248c745e6760",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-11_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-12_end": {
+      "format": "avg",
+      "sha256": "8393bfd0ab98a1b325e690a0491fb24afe6671cebca8db6e60a066dd17f2bee5",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-12_end.txt"
+      }
+    },
+    "obt/main/level_main_06-13_beg": {
+      "format": "avg",
+      "sha256": "dd239ca75b1810ebbd2628e1b7069b46700cfcc57544b01ee326b4d3fe858004",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-13_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-13_end": {
+      "format": "avg",
+      "sha256": "d09d85d91ae6693d0a18ea31730981e564378a9c9ee0ce77dfe2c2b4d5a5f908",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-13_end.txt"
+      }
+    },
+    "obt/main/level_main_06-14_beg": {
+      "format": "avg",
+      "sha256": "e0a81e9e2a25940889dbdac434663a683a431ae6739109091294eda0cfa89683",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-14_beg.txt"
+      }
+    },
+    "obt/main/level_main_06-15_end": {
+      "format": "avg",
+      "sha256": "3741df5bd78fac652043501240302ad0ee63fb8cb7fdef4b4f9aa0497d8a183a",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_main_06-15_end.txt"
+      }
+    },
+    "obt/main/level_st_05-01": {
+      "format": "avg",
+      "sha256": "88659857d375de9f957078b2a7c2e4f78371024f89b44738c3fe4c8758c50747",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_st_05-01.txt"
+      }
+    },
+    "obt/main/level_st_06-01": {
+      "format": "avg",
+      "sha256": "452c61fee14c6dba76adce258cf6e752ce8fc55231a8b0581539a41ae8afbcb7",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_st_06-01.txt"
+      }
+    },
+    "obt/main/level_st_06-02": {
+      "format": "avg",
+      "sha256": "6ac3938d2e09b4651b6d9cd1b23c406eb1f72a5f47c6be4dfe7031d1aca6ac85",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_st_06-02.txt"
+      }
+    },
+    "obt/main/level_st_06-03": {
+      "format": "avg",
+      "sha256": "628f1505710bdebbc854ea0719480374e22f372022ac4f7d46a47addb6c19d25",
+      "source": {
+        "kind": "git",
+        "repository": "ArknightsAssets/ArknightsGamedata",
+        "revision": "db6f9ef8046ad17dbebe3ff1d0dd88844a5bc78c",
+        "path": "en/gamedata/story/obt/main/level_st_06-03.txt"
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "v": 1,
+  "audited": "2026-12-07",
+  "baselineCommit": "2b8966af28a0a1172b1ca880ed049c5aa6dbdf84",
+  "checked": 153,
+  "matched": 142,
+  "inputs": {
+    "tools/tm.es.json": "a15d51fd7b358e886a5759f83c6e2941419a30a74556d0e472ca5e2a0702c5df",
+    "tools/glossary.es.json": "0ede80c8add5b20b77244fdf32bdf299abd4b1861aec9e1fde7e74800a748005",
+    "tools/lib/avg-parse.mjs": "4d53845645ec396f708540d560d11a7d323dce3c320f1b0f824c8e96f8ff8720"
+  },
+  "blocked": [
+    {
+      "key": "obt/main/level_main_03-03_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_03-03_beg: generated Spanish differs from the maintained script; review without overwriting",
+      "baselineResult": "Original pipeline also generates different Spanish from the same pinned English and preserved TM/glossary.",
+      "baselineGeneratedSha256": "579bd2ced24314545db6bd8b2f57c0c7fbdb404bba281ffb45acf3b8529c372f",
+      "sourceSha256": "06f88b00488b17503c5122ac2241d710cfacc582235b79eae1a01e79ed896a0b",
+      "spanishSha256": "b9efc12af14ac429306588ff0915d82e814ae95d8aa73f38ac514a8b892a5719"
+    },
+    {
+      "key": "obt/main/level_main_03-05_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_03-05_beg: 1 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "01a094799b1b1c19471667c84f5c397d4770699cfcc5a5a03dd36fbba96832f2",
+      "spanishSha256": "3ec06b1c154fc96f0a4b328074ed738fbd99b45685d6af719d755cc7f3fa7294"
+    },
+    {
+      "key": "obt/main/level_main_04-02_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-02_beg: 2 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "99eb045aa91597e40828dea3359bafdb11be4e07a9cce9c043bbf31157e9d47b",
+      "spanishSha256": "8f93e90bc001d2f02b15583ae1d088a3cb43fe0923e4bc33d7cecf3cb2a73e6a"
+    },
+    {
+      "key": "obt/main/level_main_04-03_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-03_beg: 1 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "c7df1ae0adec29d5e5c422439aeebaa314f0a8a3460dba9c62bb4702aca95316",
+      "spanishSha256": "b4323d50352f83e0bc1454feba40705ba8c1350f20acbb782303a8ea2229fd15"
+    },
+    {
+      "key": "obt/main/level_main_04-04_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-04_beg: 2 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "192eff504b0d61eaefe89579757fa116d9e47e25783be9936f126795d321fa76",
+      "spanishSha256": "fb9bc406f95c495a5ae142306b8f2625eb0386f67bf46d1793da1c54a5887eae"
+    },
+    {
+      "key": "obt/main/level_main_04-06_end",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-06_end: 1 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "2499431c299c2f98acdec42c3c8c90ebc1291bfa1b4655edd5d1126f5d5b6e21",
+      "spanishSha256": "1c0bf9d2d10d3959a5346eebdbca65b07d32d59d4c1e88fdc34c998169266fea"
+    },
+    {
+      "key": "obt/main/level_main_04-07_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-07_beg: generated Spanish differs from the maintained script; review without overwriting",
+      "baselineResult": "Original pipeline also generates different Spanish from the same pinned English and preserved TM/glossary.",
+      "baselineGeneratedSha256": "c46f3db1096780c2476a7a803f04b44055d39e5a09d66a7750a4803246e4fb4d",
+      "sourceSha256": "b8ee36612c5967cca53f21a75e59279c4d65a15f1bb687750f3b20d7ba3b929b",
+      "spanishSha256": "fe30bbdb41c96a3001594d2475b2c0c6cf3d51de7409090412f2d8e7120f94d5"
+    },
+    {
+      "key": "obt/main/level_main_04-09_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-09_beg: 1 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "8d47ae21b0dfac5a9de14c35f9e5377d20399860c5263b68800d696317241246",
+      "spanishSha256": "ebd174fa3594eeb77b767c384d807965229787af50f380692d635bd55f9bbda4"
+    },
+    {
+      "key": "obt/main/level_main_04-09_end",
+      "status": "blocked",
+      "detail": "obt/main/level_main_04-09_end: 1 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "4501e1747b24427cf486c010c7bd249c55959322cf59bd31cc36a17129ca3e14",
+      "spanishSha256": "c297b0016df512be95bd7afcb63abfda8b83a2055a1ad6d3080a15a78e994c3d"
+    },
+    {
+      "key": "obt/main/level_main_05-01_end",
+      "status": "blocked",
+      "detail": "obt/main/level_main_05-01_end: 2 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "8ea4769cb3e03270b2b9a07a1c47169e8c3bdc6dbf3b62dd988b75c19da2e654",
+      "spanishSha256": "b5a5cf575abf7cc4b6c6bd1c3dfd4ce71073f0907751bc931478c1fbbaf2c4c4"
+    },
+    {
+      "key": "obt/main/level_main_05-09_beg",
+      "status": "blocked",
+      "detail": "obt/main/level_main_05-09_beg: 2 missing TM segments; --check never calls a translation API",
+      "baselineResult": "Same missing TM data; original pipeline required a model call (disabled).",
+      "sourceSha256": "2fcee301b3b8e69aa330e8b7bbb15dfd4d79708f757e5a408dffddbcef7b64f0",
+      "spanishSha256": "1aa6bb61cdc818e6b8bf2be604749c4aa7c5770c5e7f13a6abb9b214e7b846d4"
+    }
+  ],
+  "nextAction": "Reconcile missing TM entries and scene-specific wording with maintained Spanish and review records before bulk regeneration. Preserve scripts, guarded overrides and approval state; no model calls or automatic rewrites are authorized by this audit.",
+  "baselineProof": "Replayed the committed translation pipeline in an isolated temporary tree against the same pinned English. Both wording differences and all nine files with missing TM entries predate S02. Network/model calls were blocked."
+}

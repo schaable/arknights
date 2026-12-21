@@ -1,0 +1,273 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 3 (después)
+[Background(image="bg_cher_11", width=1, height=1, fadetime=2)]
+[PlayMusic(intro="$chernormal_intro", key="$chernormal_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=2)]
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  *Jadea* *jadea*...
+[Character(name="char_017_homura_3#6",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  ¡Blaze!
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  ¡Estoy bien! Ellos... saben pelear.
+[name="Blaze"]  No se están congelando, ¿verdad?
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  Gracias a ti, estamos bien. Mantienes el aire lo bastante caliente para frenar su frío.
+[Character(name="char_017_homura_3#5",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  No hay de qué.
+[Character(name="char_017_homura_3#9")]
+[name="Blaze"]  Oye, Escarcha, ¿por qué no usas Artes letales?
+[Character(name="char_1505_frstar_1#7")]
+[CameraShake(duration=1, xstrength=0, ystrength=5, vibrato=10, randomness=10, fadeout=true, block=false)]
+[name="FrostNova"]  *Tose con fuerza* *tose*...
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ......
+[name="Blaze"]  Así que es por eso.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ...FrostNova, ella...
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¿Se llama FrostNova?
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  *Tose con fuerza*... Ayúdenme... Cúbranme...
+[Character(name="char_1505_frstar_1",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  Hermana...
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  Sal de aquí, Amiya. Puede que vengan más miembros de Reunion. ¿Tenemos heridos? Puedo ayudar.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ¿Así que se retiran?
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1",focus=1)]
+[name="Blaze"]  Voy a sugerirte amablemente que dejes de pelear, conejita de nieve.
+[name="Blaze"]  Si sigues usando tus Artes así, vas a morir. Estás consumiendo tu vida para convertirla en poder.
+[name="Blaze"]  O siempre puedes venir a Rhodes Island. Tenemos formas de prolongarte la vida.
+[Character(name="char_017_homura_3#5",name2="char_1505_frstar_1",focus=2)]
+[name="FrostNova"]  ......
+[name="FrostNova"]  No me mires así... No necesito tu lástima.
+[Character(name="char_017_homura_3#9",name2="char_1505_frstar_1",focus=1)]
+[name="Blaze"]  ¿Parece que te tengo lástima? Eres fuerte. Te respeto.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  ......
+[name="FrostNova"]  ¿Por qué huyen?
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="FrostNova"]  *Tose*... *Tose con fuerza* *tose con fuerza*...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  Dr. {@nickname}, corre. ¡No la mires!
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  ¡Las fuerzas de Reunion se acercan a nuestra posición!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.6, block=true)]
+[Character(name="char_1505_frstar_1#9")]
+[name="FrostNova"]  No se van a ir.
+[Character(name="char_1505_frstar_1#9",name2="avg_npc_037",focus=2)]
+[name="Miembro del Yeti Squad"]  ¡Hermana, no uses eso ahora, no desde donde estás!
+[Character(name="char_1505_frstar_1#9",name2="avg_npc_037",focus=1)]
+[name="FrostNova"]  ¡No podemos dejar que escapen!
+[name="FrostNova"]  ¡Quién sabe qué podría hacerles Rhodes Island a los nuestros en Lungmen!
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  La diferencia de temperatura... está haciendo que la estructura... ¡se debilite!
+[name="FrostNova"]  *Tose* *tose*... ¡Congélense!
+[name="FrostNova"]  ......♪......
+[name="FrostNova"]  ¡*Tose con fuerza*...!
+[Dialog]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Delay(time=2)]
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Está funcionando...
+[playsound(key="$d_gen_surfacefrozen", volume=0.8)]
+[CameraShake(duration=5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Miembro del Yeti Squad"]  ¡El Originium que enterramos cambió la estructura de los niveles inferiores, las placas se están inclinando!
+[name="Miembro del Yeti Squad"]  ¡Hermana, es demasiado peligroso! ¡Agárrate de mí!
+[Character(name="char_1505_frstar_1#7")]
+[name="FrostNova"]  ......
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  ¿¡Hermana!?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  ...Blaze. ¿Oyes eso?
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)]
+[name="Blaze"]  ¿Hm?
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  ¿Es el ruido de la estructura rompiéndose?
+[Character(name="char_017_homura_3#5",name2="char_219_meteo_1",focus=1)]
+[name="Blaze"]  Oh...
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Originium enterrado... absorción de calor... diferencia de temperatura...
+[name="Amiya"]  Se está derrumbando... ¿Las Artes de FrostNova realmente pueden hacer eso...?
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¡No!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_16",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[CameraShake(duration=10, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  ¡La placa se está deformando!
+[Character(name="char_017_homura_3#4",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  ¿Reunion es capaz de hacer algo así?
+[Character(name="char_017_homura_3#4",name2="char_219_meteo_1",focus=1)]
+[name="Blaze"]  Solo sé que... ¡todo el distrito se está hundiendo!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Corran! ¡Vayan a una zona estable! ¡El suelo de aquí se está hundiendo!
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_259_Jessica_1#3")]
+[name="Jessica"]  ...¿Doctor?
+[name="Jessica"]  Doctor, el suelo debajo de ti... ¿se está... partiendo?
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  Ay, no.
+[name="Blaze"]  ¡Dr. {@nickname}, muévete!
+[Dialog]
+[Character]
+[Decision(options="¿Mover qué...?", values="1")]
+[Predicate(references="1")]
+[CameraShake(duration=5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=false, block=false)]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Doctor!
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ¡Amiya, quédate donde estás! ¡Dr. {@nickname}, agárrate de ese poste de luz!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡Salva al Doctor!
+[Character(name="char_017_homura_3#6",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  ¡El suelo se está partiendo demasiado rápido! ¡No alcanzo!
+[Character(name="char_017_homura_3#6",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  ¡Entonces lo haré yo!
+[Character(name="char_017_homura_3#6",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  ¡No!
+[Character(name="char_017_homura_3#6",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  ¿Qué——
+[Dialog]
+[Character]
+[Decision(options="...Estoy bien.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡¡Doctor!!
+[Character(name="char_017_homura_3#6",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  ¡Los edificios ya no soportan su propio peso, se están derrumbando todos!
+[Character(name="char_017_homura_3#6",name2="char_219_meteo_1",focus=1)]
+[name="Blaze"]  ¡Meteorite, llévatela!
+[Character(name="char_017_homura_3#6",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  ¡Bien, tengo a Amiya!
+[Character(name="char_002_amiya_1#7")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Amiya"]  ¡Bájame!
+[Character(name="char_017_homura_3#9",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  Amiya, vete. ¡Yo iré por el Doctor! ¡Soy una operadora de élite, puedo hacerlo!
+[Character(name="char_017_homura_3#9",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  ......
+[Character(name="char_017_homura_3#9",name2="char_002_amiya_1#7",focus=1)]
+[name="Blaze"]  Bueno, parece que todavía no terminamos.
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  Doctor, usaré las corrientes de aire y la presión para frenar tu caída y apartar el edificio que tienes al lado. ¡No te preocupes, no te aplastará!
+[name="Blaze"]  ¡Solo mantén la calma! ¡Yo te protejo!
+[name="Blaze"]  ...¡Nos vemos pronto!
+[Dialog]
+[Character]
+[Decision(options="Nos vemos.", values="1")]
+[Predicate(references="1")]
+[CameraShake(duration=3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[CameraShake(duration=3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0, block=true)]
+[Dialog]
+[Character]
+[stopmusic(time=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_017_homura_3#5")] 
+[name="Blaze"]  ......
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  ......
+[Character(name="char_017_homura_3#9",name2="avg_npc_037",focus=1)] 
+[name="Blaze"]  ¿Qué tal? ¿Dónde está FrostNova?
+[name="Blaze"]  Su comandante también cayó ahí abajo, ¿no?
+[Character(name="char_017_homura_3#9",name2="avg_npc_037",focus=2)] 
+[name="Miembro del Yeti Squad"]  ...Sí.
+[name="Miembro del Yeti Squad"]  ¿Podríamos dejar de pelear?
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Conejita de Rhodes Island, ¿podríamos acordar una tregua temporal? La verdad es que nunca tuvimos muchas ganas de pelear con ustedes.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  Pero...
+[Character(name="avg_npc_037",name2="char_002_amiya_1#7",focus=1)]
+[name="Miembro del Yeti Squad"]  Mephisto le dijo a nuestra hermana que habían matado a Alex, y estaba muy preocupada por lo que harían después.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#6",focus=2)]
+[name="Amiya"]  ...¿Quién es Alex?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#6",focus=1)]
+[name="Miembro del Yeti Squad"]  Skullshatterer.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Lo siento. Yo sí maté a Skullshatterer.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#4",focus=1)]
+[name="Miembro del Yeti Squad"]  ...Oh.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Los Infectados de verdad no deberíamos pelear entre nosotros. Lo siento.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#4",focus=1)]
+[name="Miembro del Yeti Squad"]  ¿Por qué te disculpas? Fue una batalla, ¿no?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#4",focus=2)]
+[name="Amiya"]  Lo fue.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Entonces acordemos un alto el fuego. Nesti, ¿qué dices?
+[Character]
+[name="Miembro del Yeti Squad"]  ¿Eh? ¡*Insulto en lengua de Ursus*!
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=1)]
+[name="Miembro del Yeti Squad"]  Nesti dice que está de acuerdo.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  No creo que haya dicho eso.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=1)]
+[name="Miembro del Yeti Squad"]  Mientras no estemos en combate, no hay razón para matar a nadie, ¿verdad?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=2)]
+[name="Amiya"]  ¿Por qué... quieren un alto el fuego?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#1",focus=1)]
+[name="Miembro del Yeti Squad"]  ¿No se han dado cuenta de que ambos bandos están dirigidos por conejitas?
+[Character(name="char_017_homura_3#6")] 
+[name="Blaze"]  ...¿Eh?
+[Character(name="char_193_frostl_1#5")]
+[name="Frostleaf"]  Creo que algo se me acaba de romper en el cerebro.
+[Character(name="char_193_frostl_1#5",name2="char_259_Jessica_1#3",focus=2)]
+[name="Jessica"]  ¿Hm?
+[Character(name="char_193_frostl_1",name2="char_259_Jessica_1#3",focus=1)]
+[name="Frostleaf"]  ¿Estos son los yetis de los campos de hielo?
+[Character(name="char_193_frostl_1",name2="char_259_Jessica_1#3",focus=2)]
+[name="Jessica"]  ¿Q- qué quieres decir?
+[Character(name="char_193_frostl_1",name2="char_259_Jessica_1#3",focus=1)]
+[name="Frostleaf"]  ¿No se supone que son asesinos fríos y despiadados?
+[name="Frostleaf"]  Esto no encaja.
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  Eso es un prejuicio.
+[name="Miembro del Yeti Squad"]  Escucha, conejita.
+[name="Miembro del Yeti Squad"]  No nos importa quién gane la batalla ni adónde vayan. Lo único que nos importa es la vida de nuestra hermana.
+[name="Miembro del Yeti Squad"]  Y ustedes también están preocupados por su amigo, ¿verdad?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  ...Sí. No vinimos a hacerle daño a nadie.
+[Character(name="avg_npc_037",name2="char_002_amiya_1#7",focus=1)]
+[name="Miembro del Yeti Squad"]  No vinieron a cazar miembros de Reunion por diversión, ¿verdad?
+[Character(name="avg_npc_037",name2="char_002_amiya_1#7",focus=2)]
+[name="Amiya"]  ¡Por supuesto que no!
+[Character(name="avg_npc_037",name2="char_002_amiya_1#7",focus=1)]
+[name="Miembro del Yeti Squad"]  Saben... es curioso...
+[name="Miembro del Yeti Squad"]  Si Patriot no insistiera en mantener unido al Movimiento Reunion, nos habríamos encargado de Mephisto y su gente hace mucho.
+[name="Miembro del Yeti Squad"]  Y eso sería algo parecido a cazar miembros de Reunion por diversión, ¿no?
+[Character(name="avg_npc_037",name2="char_002_amiya_1",focus=2)]
+[name="Amiya"]  Eh...
+[Character(name="avg_npc_037",name2="char_002_amiya_1",focus=1)]
+[name="Miembro del Yeti Squad"]  Empecemos a excavar, ¿les parece?
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

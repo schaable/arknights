@@ -1,0 +1,246 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 3 (antes)
+[stopmusic]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Image(image="avg_6_14",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=2, block=false)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character]
+[ImageTween(xFrom=0, yFrom=0, xTo=30, yTo=0, xScale=1.1, yScale=1.1, duration=15, block=false)]
+9:00 a. m. / Nublado
+14 horas antes del ataque al cuartel general de la L. G. D.
+'Bad Guy': 300 metros sobre el 'Distrito 14' de Chernobog
+Objetivo de la misión: unir fuerzas con Rhodes Island para rescatar al equipo de reconocimiento
+Recursos asignados:
+'Bad Guy' y su piloto; la operadora de élite de Rhodes Island Blaze y su equipo.
+14 personas.
+[Dialog ]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Background(screenadapt="coverall", image="bg_aircraft",fadetime=1,block=true)]
+[daley(time=1)]
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Aquí te bajas. ¡Amiya y su gente están cerca!
+[name="Piloto"]  ¿De verdad estuvo bien dejar al equipo fuera de la ciudad? ¿¡Vas a bajar tú sola!?
+[Character]
+[name="???"]  Vamos, es mucho mejor que estén allá abriendo un camino y frenando a las fuerzas de Reunion que los persiguen que peleando aquí.
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Está bien. El terreno de abajo es bastante difícil. Solo puedo llevarte hasta aquí.
+[Character]
+[name="???"]  Está bien.
+[Character(name="avg_npc_012")]
+[name="Piloto"]  ...¿Al menos me dejas bajarte una cuerda?
+[Character]
+[name="???"]  ¿Cuándo me has visto usar una cuerda?
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Vas a lanzarte otra vez, ¿verdad?
+[Character]
+[name="???"]  ¿Lanzarme a qué? ¿De qué hablas?
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Cada vez que tenemos una misión juntos, te vas a hacer locuras mientras yo me quedo mirando desde la cabina, con los nervios de punta.
+[name="Piloto"]  Ya me acostumbré un poco, pero eso no cambia que seas demasiado imprudente ahí fuera.
+[Character]
+[name="???"]  ¡Eso solo demuestra lo bien que nos entendemos tú, mi equipo y yo!
+[Character(name="avg_npc_012")]
+[name="Piloto"]  ¡Entendernos, una mierda! ¡La última vez demoliste un pueblo, volaste un embalse e hiciste colapsar una mina!
+[name="Piloto"]  ¡Por favor, deja el caos en tierra y no lo traigas a mi preciosa nave!
+[Character]
+[name="???"]  Sí, sí. Entendido. Pero ¿'Bad Guy'? ¿En serio? Tal vez deberías pensarlo un poco más la próxima vez que elijas un nombre.
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Salta de una vez.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.7, block=true)]
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Creo que el comité de bienvenida ya nos vio. Aquí nos despedimos, Blaze.
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Sin problema.
+[Character(name="avg_npc_012")]
+[name="Piloto"]  Te esperaré a la entrada de las ruinas. ¡Apúrate!
+[name="Piloto"]  ¿Eh? Las comunicaciones.
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="???"]  ¿¡HOLA!?
+[Character(name="avg_npc_012")]
+[name="Piloto"]  ¡Te escucho! ¡No hace falta que grites!
+[Character]
+[name="???"]  Ah. Hola, gente de Rhodes Island. Soy de la L. G. D. ¡Me encontré con su equipo junto a las ruinas!
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  ¿No se había retirado ya la L. G. D.? ¿Qué te traes entre manos?
+[Character]
+[name="???"]  ¡No soy como esa tal Ch'en! Confíen en mí, puedo ayudarlos.
+[Character(name="avg_npc_012")]
+[name="Piloto"]  ¿Y cómo deberíamos llamarte?
+[Character]
+[name="???"]  Usen mi nombre clave. ¡Llámenme oficial Swire!
+[Character(name="avg_npc_012")]
+[name="Piloto"]  ......
+[name="Piloto"]  ¿Swire no es simplemente tu nombre?
+[name="Piloto"]  Blaze, ¿puedes encargarte? No se me da bien tratar con burócratas...
+[name="Piloto"]  ......¿Blaze?
+[Character(name="avg_npc_012",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  No me mires a mí.
+[Character(name="avg_npc_012",name2="char_017_homura_3#4",focus=1)]
+[name="Piloto"]  ¡Vuelve aquí! ¡No saltes!
+[Character(name="avg_npc_012",name2="char_017_homura_3#4",focus=2)]
+[name="Blaze"]  ¿No me acabas de decir que salte? Tú puedes encargarte. ¡Confío en ti! *Muac*
+[Character(name="avg_npc_012")]
+[name="Piloto"]  ¡Muac, una mierda!
+[stopmusic(time=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0,fadetime=1, block=true)]
+[Background(image="bg_cher_11", width=1, height=1, screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0,fadetime=1, block=true)]
+[PlayMusic(intro="$mist_intro", key="$mist_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character(name="char_193_frostl_1#5")]
+[name="Frostleaf"]  *Jadea* *jadea*...
+[Character(name="char_002_amiya_1#4", name2="char_219_meteo_1#7", focus=2)]
+[name="Meteorite"]  ...¿Está bien?
+[Character(name="char_002_amiya_1#4", name2="char_219_meteo_1#7", focus=1)]
+[name="Amiya"]  Sí, no es nada grave. Solo tiene la temperatura corporal un poco baja.
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  Siempre está... baja. Estoy bien. Solo...
+[Character(name="char_002_amiya_1#4")]
+[name="Amiya"]  Frostleaf, tranquila. Tu temperatura está más baja de lo normal.
+[name="Amiya"]  Doctor, pásame una venda.
+[Dialog]
+[Decision(options="Toma.", values="1")]
+[Predicate(references="1")]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  Ya te dije que estoy bien. Meteorite recibió golpes mucho peores.
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  No pasa nada. Soy una Sarkaz. Me preocupas más tú.
+[Character(name="char_002_amiya_1#7", name2="char_259_Jessica_1#1", focus=1)]
+[name="Amiya"]  Jessica, ¿qué está haciendo el Yeti Squad?
+[Character(name="char_002_amiya_1#7", name2="char_259_Jessica_1#1", focus=2)]
+[name="Jessica"]  ¡S- se están acercando a nuestra posición! ¡Están a unos 500 metros!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Y cómo va la retirada de escombros?
+[Character]
+[name="Operador de Rhodes Island"]  Necesitamos unos quince minutos más. La estructura del edificio derrumbado es bastante compleja y no podemos arriesgarnos a usar explosivos aquí.
+[Character(name="char_002_amiya_1#7",name2="char_219_meteo_1",focus=1)]
+[name="Amiya"]  Meteorite, prepárate para pelear. Tenemos que mantener esta línea.
+[Character(name="char_002_amiya_1#7",name2="char_219_meteo_1",focus=2)]
+[name="Meteorite"]  Recibido. ¿Tenemos virotes de reserva?
+[Character(name="char_002_amiya_1#7",name2="char_219_meteo_1",focus=1)]
+[name="Amiya"]  Sí. Logística puede conseguírtelos...
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="???"]  Amiya, ¿estás ahí?
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ......
+[Character(name="char_259_Jessica_1#1")]
+[name="Jessica"]  ......
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[Character]
+[name="Operador de Rhodes Island"]  ...ugh.
+[Character(name="char_002_amiya_1#1")]
+[name="Amiya"]  ¿Alguien dejó abierto su comunicador?
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="???"]  Este es el canal de los operadores de élite. Puedo abrirlo desde mi lado.
+[Character(name="char_259_Jessica_1#2")]
+[name="Jessica"]  ¿Esa voz...?
+[Character(name="char_193_frostl_1#5")]
+[name="Frostleaf"]  Ay, no. La enviaron a ella.
+[Character(name="char_259_Jessica_1#2",name2="char_193_frostl_1#5",focus=1)]
+[name="Jessica"]  Eh... ¿quién es?
+[Dialog]
+[Character]
+[Decision(options="Sí, ¿quién es? ¿Y por qué está tan emocionada?;......;¿De verdad puede cambiar la situación?", values="1;2;3")]
+[Predicate(references="1;2;3")]
+[Character(name="char_193_frostl_1")]
+[name="Frostleaf"]  La llaman Blaze. Sin duda puede arrasar toda la zona y dejar a todos orinándose del miedo.
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Blaze"]  ¡Claro que soy yo! Pero esa última parte no es del todo cierta.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Por favor... tomémonos esto en serio.
+[name="Amiya"]  ¿Dónde estás, Blaze? Necesitamos tu apoyo.
+[Character]
+[name="Blaze"]  Justo encima de ustedes.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¿Qué?
+[Character]
+[name="Blaze"]  ¡Me faltan unos 200 metros para llegar!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_037")]
+[name="Miembro del Yeti Squad"]  ¡No puedo darle a la máquina, está fuera de alcance!
+[name="Miembro del Yeti Squad"]  Máquinas voladoras... ¿Tienen equipo así?
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Asegúrense de que no bajen.
+[name="FrostNova"]  Eliminen al escuadrón de Rhodes Island antes de que lleguen sus refuerzos. No podemos permitir que unan fuerzas.
+[name="FrostNova"]  Esperen.
+[Character(name="char_1505_frstar_1#9")]
+[name="FrostNova"]  ———¡Apártense!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_219_meteo_1")]
+[name="Meteorite"]  ¿Volvió a saltar?
+[Character(name="char_219_meteo_1",name2="char_193_frostl_1#5",focus=2)]
+[name="Frostleaf"]  Volvió a saltar.
+[Character(name="char_002_amiya_1#5")]
+[name="Amiya"]  ......
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Blaze"]  ¡Podemos saltar juntas algún día, Amiya! Si quieres.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  Creo que lo dejaré para otra ocasión. ¿Dónde está tu equipo?
+[Character]
+[playsound(key="$d_gen_transmissionget", volume=0.4)]
+[name="Blaze"]  Los dejé fuera de la ciudad. Llegarán en un rato.
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  No oigo nada con el viento. ¡Apaga tu comunicador!
+[name="Amiya"]  Todos... vayan a apoyar a Blaze.
+[name="Amiya"]  Dr. {@nickname}, diga lo que diga...
+[name="Amiya"]  ...solo asiente.
+[Dialog]
+[Character]
+[Decision(options="......?", values="1")]
+[Predicate(references="1")]
+[Dialog]
+[Character]
+[Background(fadetime=1)]
+[CameraShake(duration=3, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(image="avg_6_11",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="Miembro del Yeti Squad"]  Soltó algo...
+[name="Miembro del Yeti Squad"]  ...¿una persona?
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Solo es una. Pero mantengan la guardia alta.
+[name="FrostNova"]  Siento calor. Está usando algún tipo de Artes de temperatura.
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Hola, amigos de Reunion.
+[name="Blaze"]  No me gusta pelear contra otros Infectados. Pero supe que lastimaron a algunos de mis compañeros de Rhodes Island...
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Background(image="bg_cher_6", width=1, height=1, fadetime=1)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_017_homura_3#4",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Blaze"]  Y siguen persiguiendo a mis amigos. Así que voy a tener que detenerlos.
+[Character(name="char_1505_frstar_1")]
+[name="FrostNova"]  Hablas demasiado...
+[Character(name="char_017_homura_3#4")]
+[name="Blaze"]  Hola. ¿Qué tal, señorita Escarcha?
+[name="Blaze"]  Quiero ver qué pasa cuando mi calor se encuentre con tu frío.
+[Delay(time=0.6)]
+[Dialog]
+[Blocker(block=true)]
+[Image]

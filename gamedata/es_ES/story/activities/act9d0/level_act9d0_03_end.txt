@@ -1,0 +1,303 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.4)]
+[Character(name="avg_npc_049")]
+[name="Kal'tsit"]  Ya tomaste una decisión.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  No parece una pregunta, Dra. Kal'tsit... Disculpe, acabo de recordarlo, debería llamarla señora Kal'tsit.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  No tiene sentido hablar de eso ahora.
+[name="Kal'tsit"]  Solo quiero expresar mi decepción por tu decisión. Podrías haber sido de gran ayuda para Theresa.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Su Majestad... vino a verme a solas después de la última misión.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  Eso es muy propio de ella.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Dijo que se acordaba de mí, de mi lugar de origen en Kazdel.
+[name="Hoederer"]  El enorme distrito industrial y la interminable ciudad de muerte, podrida y plagada de delincuencia, que se extiende a su alrededor.
+[name="Hoederer"]  La llegada de refugiados que hace crecer los barrios pobres hacia el cielo.
+[name="Hoederer"]  ¿Cuántos 'nobles' cree que hay en Kazdel? ¿Cuántos son Sarkaz que se dieron un título estúpido en una guerra aún más estúpida?
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  Tantos como hierbas malas en un jardín.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Buena comparación. Son como hierbas malas.
+[name="Hoederer"]  Pero puede que Su Majestad se acuerde.
+[name="Hoederer"]  Aprecio su bondad. Recuerda el último rastro de humanidad que queda en los Sarkaz.
+[name="Hoederer"]  Es la única que podría hacerlo.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  Entonces, ¿por qué intentas escapar?
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿Por qué no lo dice un poco más duro, doctora?
+[Character(name="avg_npc_052", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Ines, la Dra. Kal'tsit ha hecho mucho por nosotros. Lo sabes.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Jum...
+[Character(name="avg_npc_049")]
+[name="Kal'tsit"]  No pretendía ofender.
+[name="Kal'tsit"]  Si decidieron irse, no tengo derecho a detenerlos. Pueden irse y ser libres, recorrer el mundo como mercenarios.
+[name="Kal'tsit"]  No necesitan que yo se los diga.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Exacto.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  ¿Pero qué hay de los demás Sarkaz?
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  W tiene sus propios planes.
+[name="Hoederer"]  Y tampoco tenemos el poder de hacer que todos los mercenarios sigan las reglas.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  Así son los mercenarios. Es mucho más difícil mantener el orden entre estos espíritus libres que en grandes ejércitos permanentes. 
+[name="Kal'tsit"]  Pero a algunos guerreros Sarkaz que perdieron el rumbo les vendría bien aprender de ustedes... aquello que buscan.
+[name="Kal'tsit"]  En cualquier caso, ya eligieron su camino.
+[name="Kal'tsit"]  Aunque no tenga salida.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Los mercenarios solo sabemos lanzarnos a la guerra y escondernos en el humo que dejan sus ruinas.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=1)]
+[name="Kal'tsit"]  ...Espero que les funcione.
+[Character(name="avg_npc_049", name2="avg_npc_047", focus=2)]
+[name="Hoederer"]  Gracias.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Ya casi no quedan Sarkaz que nos sigan.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Muchos decidieron quedarse, pero son todavía más los que ya no pueden elegir dónde está su hogar.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  El campamento desapareció. El único equipo que queda es lo peor de lo peor que nos dejó Babel.
+[name="Ines"]  A estas alturas parecemos más excursionistas que van a subir una montaña que mercenarios...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Siempre ha sido así, desde que nos conocimos en aquel bosque de abedules y decidimos abrirnos nuestro propio camino.
+[name="Hoederer"]  Por suerte, la Dra. Kal'tsit nos dio unos contratos especiales. Al menos podremos subsistir.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Si vamos a seguir haciendo encargos para ella, ¿qué diferencia hay entre irnos de Babel o quedarnos?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Solo somos un equipo de mercenarios que lucha por dinero y acepta un contrato lucrativo.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Te estás mintiendo.
+[name="Ines"]  ...Espera, ¿dónde está nuestra bandera?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  La guardé. Y todo lo demás. Si voy a mentirme, más vale hacerlo bien.
+[name="Hoederer"]  Te acuerdas, ¿no? En aquel entonces, cada vez que caía un abanderado, otro tomaba su lugar de inmediato.
+[name="Hoederer"]  Del oeste al este, luego la vida de mercenario y todo el camino de vuelta hasta aquí. Durante todo ese tiempo, esta bandera nunca cayó.
+[name="Hoederer"]  Hasta que murió el abanderado número 70, o quizá el 80. Se atravesó el abdomen con el asta para mantenerla en alto.
+[name="Hoederer"]  Cuando escoltábamos la nave terrestre de Rhodes Island, esos enemigos... esos monstruos de Kazdel destrozaron nuestras líneas como si fueran de papel.
+[name="Hoederer"]  Cuando ocurrió, quien sostenía la bandera era apenas un niño.
+[name="Hoederer"]  El enemigo tenía la altura a su favor. Las Artes caían a nuestro alrededor como un alud de lodo.
+[name="Hoederer"]  Antes de que llegara la Dra. Kal'tsit, prácticamente no podíamos hacer nada para defendernos.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Todas las banderas están hechas jirones.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Sí...
+[name="Hoederer"]  Pero aún tengo manos. Puedo sostener un asta.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Nunca me gustó enarbolar una bandera de mercenarios.
+[name="Hoederer"]  Deberían haberla pisoteado en el lodo hace mucho.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Cuántos veteranos de aquellos tiempos siguen vivos?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Tú y yo.
+[name="Hoederer"]  ...No perdamos más tiempo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_battlefield",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...
+[name="Ines"]  Oye, Hoederer.
+[name="Ines"]  ¿Dejaste a W con Su Majestad a propósito?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ¿Qué piensas de Su Majestad? ¿Y de Kal'tsit? Y, sobre todo... ¿de ese 'Doctor'?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Nunca te creí tan chismoso.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Solo hago conversación.
+[name="Hoederer"]  No usaste tus Artes ni una vez mientras estuvimos allí. Eso no es propio de ti. Me preocupó que quizá—
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...No me atreví. No con la forma en que me miraba la Dra. Kal'tsit.
+[name="Ines"]  No sé de qué es capaz.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Sí, mejor no indagar demasiado. Con solo saber quién es esa Kal'tsit...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Pero quizá eché un vistazo a Su Majestad sin querer. Mis Artes no pueden ver directamente la mente de la gente. Más bien me permiten percibir cómo son al observar sus 'sombras'...
+[name="Ines"]  Su Majestad es muy especial.
+[name="Ines"]  Está... llena de tristeza. Pero es sumamente fuerte y amable.
+[name="Ines"]  La Dra. Kal'tsit es extraña. Tiene algo casi mecánico, pero como una máquina, ¿cómo decirlo? Llena de humanidad.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...¿Estás hablando de Kal'tsit?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  No puedes sentirlo, ¿verdad?
+[name="Ines"]  Nos ve a todos como iguales. No nos llamó 'demonios'.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Quizá solo porque Su Majestad estaba allí.
+[name="Hoederer"]  ¿Qué hay del que solo llaman 'el Doctor'?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Digámoslo así: los soldados son las piezas de la partida. El comandante es el jugador.
+[name="Ines"]  Cuando vi al Doctor, tuve la sensación de que yo siempre sería una pieza.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Él no es un comandante de campo. El Doctor dirige toda la guerra.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  No es por eso.
+[name="Ines"]  ¿Sabes cuál es la mayor diferencia entre la pieza y el jugador?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No... ¿Pero por qué ahora hablas como W? Siempre fuiste impaciente. Nunca te había oído hablar con tantos acertijos.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  La atención de un jugador de ajedrez nunca se centra en las piezas, ni siquiera en la partida. Siempre está puesta en el otro jugador. Siempre quiere vencer a un rival a su altura.
+[name="Ines"]  Después de ganar, el jugador vuelve a casa a disfrutar de una buena comida caliente. Las piezas regresan a la caja y las guardan.
+[name="Ines"]  El jugador puede dormir, despertar, caminar y hablar.  Las piezas solo se quedan ahí, en el armario.
+[name="Ines"]  Todos somos objetos. Objetos inanimados. Solo había una persona, una sola cosa realmente viva en ese campo de batalla. Y era él.
+[name="Ines"]  Si vamos a seguir llamándonos personas, entonces, bueno... el Doctor es otra cosa.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Bueno. Creo que podemos decir que estamos de acuerdo en eso.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  Pero parece que a Su Majestad, a Kal'tsit y a los demás no les importa mucho.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  La Dra. Kal'tsit siempre ha sido cautelosa. Y aunque no trabajamos juntos mucho tiempo, tuve la impresión de que sus tropas no saben mucho del asunto.
+[name="Hoederer"]  Se lo dije a W: algunas cosas ya están empezando a cambiar.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Quizá irnos sea lo correcto.
+[name="Ines"]  Espera, todavía no respondiste mi pregunta. Si pensamos igual, ¿por qué dejaste a W allí?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ¿Te preocupa?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ¿Y si así fuera? Contéstame de una vez.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  ...Como garantía. Por si algún día tenemos que cambiar de bando.
+[name="Hoederer"]  ¿O crees que el regente, el hermano de Su Majestad, abrirá su corazón, dirá 'todo está perdonado' y nos dejará seguir asaltando a la gente de Laterano?
+[name="Hoederer"]  Quiero alejarme de esta guerra. Estoy harto de luchar contra nuestra propia gente... y ya sufrimos bastante.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Jum.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  No me malinterpretes, dejar que W nos sirviera de garantía no era el plan original...
+[name="Hoederer"]  Pero se le iluminó la cara cuando le dije que podía quedarse...
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...
+[name="Ines"]  Tch... Qué ingrata.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_corridor_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.4)]
+[Character(name="avg_npc_026",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Scout"]  Te adaptaste a nuestro trabajo más rápido de lo que esperaba.
+[name="Scout"]  Y lo mismo vale para tus dos amigos. Aunque no aceptaron la invitación del Doctor para quedarse, hicieron un trabajo admirable.
+[Dialog]
+[Character]
+[Character(name="avg_npc_046#2",fadetime=1,block=true)]
+[delay(time=2)]
+[name="W"]  Ajá. Entonces, ¿Theresa dijo algo?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ...Si buscas los elogios de Su Majestad, puedes solicitar una audiencia con ella tú misma.
+[name="Scout"]  Suponiendo que logres evitar a la señorita Kal'tsit, claro.
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Adiós a esa idea. Esa perra no se despega de Theresa. Tch, qué dolor de cabeza.
+[name="W"]  En fin, ¿dónde están ahora?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ¿Y aun así piensas ir a buscarla?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Solo quiero ir a echar un vistazo. No me van a regañar por eso, ¿verdad?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ¿Y ahora quién es el mayor dolor de cabeza?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Oye, me partí el lomo para descubrir a siete espías infiltrados entre sus refugiados. ¡Siete! ¡Y un hechicero también! ¿Sabes lo difícil que fue?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Baja la voz. Tanto tu presencia como los detalles de tu misión son confidenciales... Shh.
+[name="Scout"]  Ese era tu trabajo y, si no recuerdo mal, el Doctor te pidió que dejaras al menos a uno vivo.
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Sí, la parte de 'vivo' es más complicada de lo que crees. El tipo se mató antes de que yo pudiera liquidarlo. ¿Qué se supone que haga una?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ...*Suspiro*.
+[name="Scout"]  Están en el puente de mando. Amiya también debe de estar allí.
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Hablas como si recordara todos esos nombres. Como si me importaran.
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  Eso es asunto tuyo...
+[name="Scout"]  ...Un momento, ¿qué tienes en la mano?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Ah, ¿esto? Una camarita que le quité a uno de los espías. Bastante rara, ¿no?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  No me digas que vas a...
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  ¿Qué? ¿Una Sarkaz va a dejar pasar la oportunidad de tomarse una selfie con Su Majestad?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ...Bueno, si la señorita Kal'tsit te detiene por espía, no esperes que vaya a sacarte.
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  Sí, sí.
+[name="W"]  ¿Cómo lograron infiltrarse esos espías aquí?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  ......
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=1)]
+[name="W"]  ¿No crees que... últimamente estamos peleando de una forma un poco extraña?
+[Character(name="avg_npc_046#2",name2="avg_npc_026",focus=2)]
+[name="Scout"]  No nos corresponde a ti ni a mí criticar eso. Si no estás conforme, háblalo con el Doctor.
+[Character(name="avg_npc_046#2")]
+[name="W"]  El Doctor, ¿eh?
+[name="W"]  Quizá la próxima vez.
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_corridor_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="avg_npc_046#2")]
+[name="W"]  (¿Por allá? Sí, ahí están todos. Voy a esconderme un momento.)
+[name="W"]  (¿Qué le pasa a la conejita? ¡Las orejas de esa mocosa de mierda tapan a Theresa!)
+[name="W"]  (¡Ay, no! Kal'tsit...)
+[name="W"]  （......）
+[name="W"]  (...¿No viene hacia aquí? ¿No me vio?)
+[name="W"]  (Maldición, ¿qué hace el Doctor aquí? Si sale en mi foto, queda maldita al 100%...)
+[name="W"]  （......）
+[name="W"]  (Ah, Theresa se está riendo.)
+[name="W"]  (¡Al diablo, no tendré otra oportunidad como esta!)
+[name="W"]  ¡Sonrían—!
+[Dialog]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Image]
+...W, ¿siquiera sabes lo que está pasando ahora?
+Eh, ¿quizá mejor que tú? Soy yo la que está en el campo de batalla haciendo el trabajo, 'Dra. K'~
+Está bien, Kal'tsit. No hace falta enojarse—
+[Dialog]
+[delay(time=3)]
+[name="W"]  Ugh, qué perra... ¡Todo eso por una estúpida foto!
+[name="W"]  Pero puede que el siguiente trabajo no le guste tanto, señor prisionero.
+[name="Prisionero Sarkaz"]  ¡Mmmf! ¡Nnnngh...!
+[name="W"]  Vamos, no te pongas tan nervioso. Tuviste el valor de acercarte tanto al Despacho del presidente. ¿Seguro que venías preparado para que te descubrieran?
+[name="W"]  Y estoy de bastante mal humor, así que no la vas a pasar bien.
+[name="Prisionero Sarkaz"]  ——
+[name="W"]  ¿Mmm? ¿Intentas matarte?
+[name="W"]  No te apresures. Todavía no toca. No sin que antes te haga unas preguntas. A ver, ¿qué era...?
+[name="W"]  ¿Qué pasó en la Batalla del Molino el mes pasado?
+[name="W"]  ¿Qué motivo tienes para estar aquí? ¿Por qué estás tan cerca de la capital?
+[name="W"]  ¿Qué buscas? ¿Para quién trabajas? ¿Qué intentabas darle a Theresis?
+[name="W"]  Ah, tómate tu tiempo, no hace falta que me respondas por impulso.
+[name="W"]  Lo que de verdad quiero saber es: digamos que hay una aguja de Originium frente a ese ojo que no puedes cerrar. Si la introdujera despacio, a una velocidad de tres milímetros por segundo—
+[name="W"]  ¿Tendrías miedo?
+[Dialog]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Image]
+La predicción de Hoederer era correcta. La guerra está empezando a cambiar.
+Pero, para ser sincera, perdí el interés en observar cómo se desarrolla la situación en Kazdel... Tampoco es que me afecte.
+Solo estoy preocupada... por Theresa.
+Aunque ver a esa maldita mujer me repugna tanto como ver mi propio reflejo sonriéndome en el espejo, quizá sí deba hablar con ella.
+Ella y yo somos el mismo tipo de persona. Si es que se la puede considerar una 'persona'. Ese es uno de los muchos misterios que la rodean.
+Pero es mucho más fuerte que yo. Quizá pueda proteger a Theresa—
+No, tiene que hacerlo.
+De lo contrario—–
+[stopmusic(fadetime=1)]
+[Dialog]
+[Character]
+[Blocker(fadetime=1,block=true)]
+[Image]

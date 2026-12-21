@@ -1,0 +1,221 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 3 (antes)
+[Background(screenadapt="coverall", image="bg_outcity_1",fadetime=2,block=true)]
+[PlayMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Delay(time=1)]
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",fadetime=1,block=true)]
+[Delay(time=2)]
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=1)]
+[name="Faust"]  ¿Mephisto?
+[name="Faust"]  ¿Qué fue eso que acabas de desatar? Tu... equipo está más alterado que antes.
+[name="Faust"]  Están... están sufriendo.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=2)]
+[name="Mephisto"]  Ah, ¿te diste cuenta? Las semillas que planté por fin florecieron.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#1",focus=2)]
+[name="Mephisto"]  No te preocupes, Faust. No nos harán daño.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#1",focus=1)]
+[name="Faust"]  ¿Sigues acelerando su infección?
+[name="Faust"]  Mephisto... basta. Tenemos una oportunidad de sobrevivir.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=2)]
+[name="Mephisto"]  ¡Soy el único capaz de usar estas Artes! ¡Y solo gracias a mis Artes podremos escapar!
+[name="Mephisto"]  Lo viste con tus propios ojos. ¡Si seguimos avanzando así, la L. G. D. nos matará a todos mucho antes de que lleguemos al túnel de escape en los barrios bajos!
+[name="Mephisto"]  ¿Alguna vez habías visto esas armas? ¡Nadie en Chernobog tenía armas así!
+[name="Mephisto"]  ¡Esta es su ciudad, la conocen mucho mejor que nosotros! ¿De dónde salieron? ¡¿Dónde se meten?! ¡Somos demasiado pocos para enfrentarlos!
+[name="Mephisto"]  Los Ursus de Chernobog son demasiado débiles... Lungmen nos trata como si fuéramos un ejército, pero no lo somos. ¡Solo somos un grupo de personas con las mismas ideas que intenta sobrevivir!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#3",focus=1)]
+[name="Faust"]  Baja la voz. La moral ya está bastante baja.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#5",focus=2)]
+[name="Mephisto"]  ¡Pero mi rebaño jamás flaqueará ante semejantes obstáculos!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#5",focus=1)]
+[name="Faust"]  ...y eso sin mencionar a todos los miembros de Reunion que acaban de unirse a nosotros.
+[name="Faust"]  FrostNova sin duda nos ayudará.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=2)]
+[name="Mephisto"]  ¿FrostNova? ¿Esa FrostNova?
+[name="Mephisto"]  ¡Ja! ¡Jajaja! ¿Acaso no se fue con sus Yetis y nos traicionó?
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=1)]
+[name="Faust"]  ¡Mephisto!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=2)]
+[name="Mephisto"]  ¡Si no nos traicionaron, con su fuerza podremos aplastar a nuestros enemigos!
+[name="Mephisto"]  Pero aunque se hayan vuelto contra nosotros, no puedo culparlos por hacer lo necesario para sobrevivir.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=1)]
+[name="Faust"]  FrostNova no es una traidora. Ya te lo dije. Mira los hechos.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=2)]
+[name="Mephisto"]  Así es... todos hacemos lo necesario para sobrevivir.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#2",focus=1)]
+[name="Faust"]  ¡Cálmate y no vayas a caer en las trampas de la L. G. D.!
+[stopmusic(fadetime=2)]
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#1",focus=2)]
+[name="Mephisto"]  Lo tengo bajo control, Faust. Me aseguraré de que todos los míos sobrevivan sin penurias.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#1",focus=1)]
+[name="Faust"]  ¿Qué...? ¿Qué vas a hacer?
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#5",focus=2)]
+[name="Mephisto"]  Le mostraré a la L. G. D. algo mucho más aterrador que un ejército. Ya verán las flores que brotan de los míos.
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#5",focus=1)]
+[name="Faust"]  ¡¿Mephisto?!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#5",focus=2)]
+[name="Mephisto"]  La L. G. D. debe pagar por sus atrocidades... Y esa Ch'en... ¡Ella pagará por lo que te hizo!
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]  ¡Compañeros, mi gente, escuchen mis palabras!
+[PlayMusic(intro="$longmenbatimp_intro", key="$longmenbatimp_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Character]
+[Character(name="avg_npc_015",name2="avg_npc_015")]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Rebaño de Mephisto"]  ......!
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]  Una magnífica vitalidad florece en su interior... ¡Adelante, déjense llevar por sus impulsos, esparzan sus semillas y tomen las riendas de su futuro!
+[Character(name="char_1508_Faust_1#1",name2="char_1507_Mephisto_1#5",focus=1)]
+[name="Faust"]  ¡No, Mephisto!
+[name="Faust"]  ¡Son seres vivos!
+[Character]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Rebaño de Mephisto"]  (Aullidos y alaridos caóticos).
+[Character(name="char_1507_Mephisto_1#5")]
+[name="Mephisto"]  ¡Todo Lungmen es su jardín! ¡Vayan, lleven la vida que hay dentro de ustedes a todos sus habitantes! ¡Vamos, vamos, vamos!
+[Character]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=1, block=true)]
+[Dialog]
+[Character]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Image(image="avg_6_7",x=0, y=0, xScale=1.1, yScale=1.1,)]
+[ImageTween(xFrom=0, yFrom=0, xTo=30, yTo=30, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.8, yScaleTo=1.8, duration=0.01, block=true)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=0.1, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Image]
+[Image(image="avg_6_7",x=0, y=0, xScale=1.1, yScale=1.1,)]
+[ImageTween(xFrom=0, yFrom=0, xTo=-30, yTo=-80, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.2, yScaleTo=1.2, duration=0.01, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=0.25, block=true)]
+[Image]
+[Image(image="avg_6_7",x=0, y=0, xScale=1.1, yScale=1.1,)]
+[ImageTween(xFrom=0, yFrom=0, xTo=90, yTo=-30, xScaleFrom=1, yScaleFrom=1, xScaleTo=1.2, yScaleTo=1.2, duration=0.01, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=1, g=0, b=0, fadetime=0.02, block=true)]
+[Blocker(a=0, r=1, g=0, b=0, fadetime=0.25, block=true)]
+[Image(image="avg_6_7",x=0, y=0, xScale=1.1, yScale=1.1, fadetime=0)]
+[Blocker(a=0, fadetime=1, block=false)]
+[Character]
+[ImageTween(xScaleFrom=1.1, yScaleFrom=1.1, xScaleTo=1, yScaleTo=1, duration=15, block=false)]
+[name="Miembro de Reunion"]  ¿Eh? ¡¿Qué?! ¿Qué está pasando?
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Miembro de Reunion"]  ¿Q-qué haces? ¡Tú no eres de nuestro escuadrón!
+[name="Miembro de Reunion"]  ...¡¿Qué te hice yo?! ¿O qué le hice a Mephisto...?
+[name="Miembro de Reunion"]  ¿Capitán? ¡¿Capitán?! ¡¡Capitáaaaaaan!!
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Miembro de Reunion"]  ¡Agh! ¡¿E-estás... tratando de... MORDERME?! ¡¿Por qué...?! ¡A-aaaaaaaaagh!
+[name="Miembro de Reunion"]  ¡Ayuda! ¡¡Que alguien me ayude!!
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Miembro de Reunion"]  ¡Aaaaaaaaagh!
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Dialog]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=0.6, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.6, block=false)]
+[Character(name="char_1507_Mephisto_1#1")]
+[name="Mephisto"]  Je, je...
+[name="Mephisto"]  Son mucho más fuertes que antes.
+[name="Mephisto"]  Ya no pueden oír mi voz, pero no volverán a atacarnos... Serán cada vez más fuertes, más resistentes y más numerosos.
+[name="Mephisto"]  Y consumirán Lungmen por completo. Ja. ¡Si los míos no pueden quedarse con esta ciudad, tampoco se la dejaré a sus habitantes!
+[name="Mephisto"]  Faust, ven, es hora...
+[name="Mephisto"]  ¿Faust?
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ......
+[name="Faust"]  ¿Qué has hecho?
+[Character]
+[name="Rebaño"]  ......
+[name="Rebaño"]  (Gemidos de dolor).
+[Dialog]
+[Character(name="char_1508_Faust_1#1")]
+[Delay(time=1)]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[Character(fadetime=1,block=true)]
+[Delay(time=1)]
+[Character(name="char_1507_Mephisto_1#2")]
+[name="Mephisto"]  ¿Faust? ¡¿Adónde vas?!
+[name="Mephisto"]  ¡Faust!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_uptown_2",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[Character(name="char_1002_nsabr_1")]
+[name="Miembro de Reunion"]  ¡¿Por qué nos ataca la gente de Mephisto?!
+[name="Miembro de Reunion"]  Lo vi... Fue.. Fue horrible... Esas cosas se llevaron a Ivan... Y... ¡Y luego Ivan se volvió como ellos!
+[name="Miembro de Reunion"]  ¡Suka! ¡¿Qué eres... alguna clase de monstruo?! No sienten dolor. ¡Los apuñalo y no mueren!
+[name="Miembro de Reunion"]  ¡Se están volviendo más fuertes! ¡No podemos detenerlos!
+[Dialog]
+[Character]
+[PlaySound(key="$rungeneral", volume=0.9)]
+[delay(time=1)]
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ¡Vengan conmigo!
+[Character(name="char_1508_Faust_1#1",name2="char_1002_nsabr_2",focus=2)]
+[name="Miembro de Reunion"]  ¡¿Faust?!
+[Character(name="char_1002_nsabr_1")]
+[name="Miembro de Reunion"]  ¡No! ¡Podría ser una de las trampas de Mephisto!
+[Character(name="char_1002_nsabr_1",name2="char_1002_nsabr_2",focus=2)]
+[name="Miembro de Reunion"]  ...Él me salvó la vida.
+[Character(name="char_1002_nsabr_1",name2="char_1002_nsabr_2",focus=1)]
+[name="Miembro de Reunion"]  Mephisto es una mierda. Pero él podría ser buena persona.
+[Character(name="char_1508_Faust_1#1",name2="char_1002_nsabr_2",focus=1)]
+[name="Faust"]  ......
+[name="Faust"]  Salgan de aquí. Rápido. Los Ballesteros Fantasma los cubrirán.
+[Character(name="char_1508_Faust_1#1",name2="char_1002_nsabr_2",focus=2)]
+[name="Miembro de Reunion"]  Entendido.
+[name="Miembro de Reunion"]  Gracias... ¡O-oye!
+[name="Miembro de Reunion"]  ¡¡Cuidado!!
+[Character(name="char_1508_Faust_1#1")]
+[name="Faust"]  ——¿Originium...?
+[name="Faust"]  ¡Corran! ¡El rebaño va tras ustedes!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_uptown_2",fadetime=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_002_amiya_1#7",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  GreyThroat, el enemigo se mueve de forma errática.
+[name="Amiya"]  Los defensores mantendrán la línea mientras los hechiceros reducen el número de enemigos. Tú y los francotiradores se encargarán de los Infectados capaces de usar Artes.
+[Character(name="char_002_amiya_1#7",name2="char_367_swllow_1",focus=2)]
+[name="GreyThroat"]  ¿Puedo disparar a matar contra los Infectados?
+[Character(name="char_002_amiya_1#4",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  GreyThroat...
+[Character(name="char_002_amiya_1#7",name2="char_367_swllow_1",focus=1)]
+[name="Amiya"]  Por principio, no puedo permitir que nadie les haga daño a los Infectados.
+[name="Amiya"]  Porque, si lo permitiera, ¿no habría alguien más que permitiera que los Infectados les hicieran daño a otros? Es un círculo vicioso.
+[name="Amiya"]  Pero no tiene caso. No hay lugar para debates sobre ética en el campo de batalla.
+[name="Amiya"]  Lo ideal sería que nadie le hiciera daño a nadie. Sin importar si están infectados o no.
+[Character(name="char_002_amiya_1#7",name2="char_367_swllow_1#3",focus=2)]
+[name="GreyThroat"]  ......
+[name="GreyThroat"]  Entendido.
+[Character(name="char_002_amiya_1#1",name2="char_367_swllow_1#3",focus=1)]
+[name="Amiya"]  Gavial nos brinda apoyo médico, así que... Cuídate ahí afuera. Que no te lastimen.
+[Character]
+[Dialog]
+[Character(name="avg_npc_015",name2="avg_npc_015",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="char_002_amiya_1#6")]
+[name="Amiya"]  ¿Qué es eso...? Parece... ¿el rebaño de Mephisto...?
+[name="Amiya"]  Pero... ¿no puedo percibir ninguna emoción en ellos?
+[name="Amiya"]  ¡No!
+[Character(name="char_002_amiya_1#7")]
+[name="Amiya"]  ¡GreyThroat, agáchate! ¡Algo anda mal!
+[Character(name="char_002_amiya_1#7",name2="char_367_swllow_1#4",focus=2)]
+[name="GreyThroat"]  ¿Están... sacándose Originium del cuerpo?
+[Character(name="char_002_amiya_1#7",name2="char_367_swllow_1#4",focus=1)]
+[name="Amiya"]  ¡GreyThroat!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¡Doctor! ¿Estás bien?
+[Decision(options="¡Estoy bien! ¡Ten cuidado!", values="1")]
+[Predicate(references="1")]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ¿Qué le pasa a este rebaño? ¡Se comportan de una forma completamente distinta!
+[name="Blaze"]  No importa. Aquí estás a salvo. Más o menos. ¡No te muevas!
+[name="Blaze"]  ¡Me encargo de ellos y vuelvo enseguida!
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

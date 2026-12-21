@@ -1,0 +1,355 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 4 (antes)
+[stopmusic]
+[Background(screenadapt="coverall", image="bg_uptown_2", width=1, height=1, fadetime=2,block=true)]
+[Delay(time=0.6)]
+[PlayMusic(intro="$indust_loop", key="$indust_loop", volume=0.8, crossfade=3)]
+[name="Oficial de la L. G. D."]  ¡Rápido! ¡Retrocedan! ¡Los Infectados se convirtieron en monstruos!
+[name="Oficial de la L. G. D."]  ¡Agh! ¡Me mordieron! ¡Me mordieron!
+[name="Rebaño"] Ung.
+[name="Rebaño"] ¡Aaaahh!
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Rebaño"] (Gritos aterradores).
+[Dialog]
+[delay(time=1)]
+[Character(name="char_017_homura_3#5")]
+[name="Blaze"]  ......
+[name="Blaze"]  ¿Cómo pudo pasar esto...?
+[Character(name="char_017_homura_3#6")]
+[name="Blaze"]  ¡¿Qué ha hecho ese mocoso despreciable?!
+[name="Blaze"]  ¡Doctor, tenemos que movernos! ¡Debemos reunirnos con Amiya!
+[name="Blaze"]  Un pequeño equipo de combate no puede hacerle frente a un rebaño de este tamaño. ¡Debemos andar con cuidado!
+[name="Blaze"]  Ya no podemos hacer nada por la L. G. D. Estamos en una situación mucho peor que ellos.
+[name="Blaze"]  Déjalos por ahora. Mi prioridad es garantizar tu seguridad.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_outcity_1",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ¡Nos están rebasando!
+[name="Oficial de la L. G. D."]  ¡Si no nos retiramos, estamos muertos!
+[Character]
+[name="???"] No pierdan la calma.
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ¡¿Eh?! ¿Quién...?
+[name="Oficial de la L. G. D."]  Ese uniforme... Usted es...
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n")]
+[Character(name="avg_npc_041",fadetime=1,block=true)]
+[delay(time=1)]
+[name="???"]  Ya llegaron los refuerzos. Manténganse firmes.
+[name="???"]  Formen dos equipos y avancen por los flancos.
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  Pero, maestro...
+[Character(name="avg_npc_041")]
+[name="???"]  Confíen en mí. Aunque no puedo intervenir personalmente, este método funcionará.
+[name="???"]  Ejecuten un ataque de pinza, inmovilicen al enemigo y dejen a los rezagados en manos de los refuerzos.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0,fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_indoor_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Rebaño"]  ¡Nnng... Ngaaaa!
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ...¡Gracias, señor!
+[name="Oficial de la L. G. D."]  Si no hubiera venido a ayudarnos...
+[Character]
+[Dialog]
+[Character(name="avg_npc_040",fadetime=1,block=true)]
+[delay(time=1)]
+[name="???"]  ......
+[Character(name="avg_npc_040")]
+[name="???"]  Detrás de ustedes.
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ¡C-contraataquen!
+[Character(name="avg_npc_040")]
+[name="???"]  Es inútil.
+[name="???"]  Formen filas. Y retrocedan.
+[Character(name="char_015_lmg",name2="avg_npc_040",focus=1)]
+[name="Oficial de la L. G. D."]  ¡Sí, señor!
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  No, si hacemos eso...
+[name="Oficial de la L. G. D."]  No podemos resistir aquí. Debemos encontrar una salida...
+[name="Oficial de la L. G. D."]  ¡Claro! ¡Una posición elevada! ¡Subamos las escaleras y ataquemos el pasillo desde arriba!
+[name="Oficial de la L. G. D."]  ...No. Solo podremos resistir. ¡Pero al menos esta multitud de locos no nos acorralará!
+[name="Oficial de la L. G. D."]  Bien. ¡Den la vuelta, reúnanse en cada puerta, replieguen los equipos y adopten una formación defensiva! ¡Rápido! ¡Muévanse!
+[Character(name="avg_npc_040")]
+[name="???"]  Bien hecho. Estoy de acuerdo.
+[Character(name="char_015_lmg",name2="avg_npc_040",focus=1)]
+[name="Oficial de la L. G. D."]  ¡Señor, venga con nosotros!
+[Character(name="char_015_lmg",name2="avg_npc_040",focus=2)]
+[name="???"]  No hace falta.
+[Character(name="char_015_lmg",name2="avg_npc_040",focus=1)]
+[name="Oficial de la L. G. D."]  ¿Qué?
+[Character(name="char_015_lmg",name2="avg_npc_040",focus=2)]
+[name="???"]  Vayan.
+[name="???"]  Me moveré a nivel del suelo.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0,fadetime=1, block=true)]
+[Background(screenadapt="coverall", image="bg_outcity_1")]
+[Blocker(a=0, r=0, g=0, b=0,fadetime=1, block=true)]
+[Character(name="avg_npc_039_1")]
+[name="???"]  ......
+[Character]
+[name="Oficial de la L. G. D."]  ¡No podemos contenerlos!
+[name="Oficial de la L. G. D."]  ¡Solo tenemos armas perforantes, y no sirven contra estas cosas!
+[name="Capitán de la L. G. D."]  ¡Mantengan la posición!
+[name="Capitán de la L. G. D."]  ¡Somos la última línea de defensa de los civiles que tenemos detrás!
+[name="Oficial de la L. G. D."]  ¡¿Entonces qué hacemos?!
+[name="Capitán de la L. G. D."]  ¡Lucharemos hasta el último hombre!
+[name="Capitán de la L. G. D."]  Cuidado con el Originium que lanzan. Corroe el equipo, ¡y algunos fragmentos explotan!
+[name="Oficial de la L. G. D."]  ¡Ah...! ¡Le dieron a Ah Chung!
+[name="Capitán de la L. G. D."]  ¡Ah Chung, retrocede! ¡Tú, avanza! ¡No los dejen pasar!
+[name="Rebaño"]  Guuhhh.
+[CameraShake(duration=1, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[name="Oficial de la L. G. D."]  ¡Aaaaaagh! ¡M-me atraparon! ¡Me están devorando! ¡Nooo! ¡¡¡Aaaaieeeee!!!
+[name="Capitán de la L. G. D."]  ¡¡¡Ah Yee!!!
+[Character(name="avg_npc_039_1")]
+[name="???"]  ¡Qué vergüenza!
+[Character(name="avg_npc_039_1")]
+[name="???"]  ¡Zongguan Bailei Zhengfa, desátate!
+[Dialog]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_elecball_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_elecball_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_elecball_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_elecball_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.06, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_elecball_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.05, block=true)]
+[CameraShake(duration=0.3, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$p_atk_elecball_n")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character]
+[name="Rebaño"]  ¡¡Nnng...!!
+[name="Capitán de la L. G. D."]  ¡¿Artes de rayos?!
+[name="Capitán de la L. G. D."]  ¿C-cómo...? ¿Acabó con todos de un solo destello?
+[Character(name="avg_npc_039_1#1")]
+[name="???"]  *Jadea...* *jadea...*
+[name="???"]  Acabo de decir que no intervendría. No imaginaba lo incapaces que son de proteger a la población.
+[name="???"]  ¡Es humillante que me vea obligada a actuar así!
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  Señora censora...
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=2)]
+[name="Censora"]  ¡Nada de 'señora'! ¿No les dijeron que ignoraran mi presencia?
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  ...Nunca pensamos...
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=2)]
+[name="Censora"]  Su determinación me pareció admirable. Qué decepción verlos ir de un lado a otro sin rumbo y tener que hacer yo su trabajo. En serio, ¿qué estaban haciendo?
+[name="Censora"]  ¡Ahora! ¡A sus puestos!
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  Pero usted acaba de decir...
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=2)]
+[name="Censora"]  ¡Vamos, rápido! ¿Cómo es que todavía no aprenden a moverse con rapidez después de verme actuar?
+[name="Censora"]  Ah, pero claro. No me vieron. Yo no hice nada. ¿Quedó claro?
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  ¡Clarísimo!
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=2)]
+[name="Censora"]  Pero si a un solo civil le tocan siquiera un pelo, todos ustedes estarán despedidos. Incluso yo tendré que renunciar. Todos nos quedaremos sin trabajo.
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  S-sí, por supuesto... Lucharemos con todas nuestras fuerzas.
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=2)]
+[name="Censora"]  Muy bien. ¿Y ahora por qué siguen ahí parados? ¡Muévanse!
+[name="Censora"]  Por cierto... ¿Conocen a esos Black Cloaks?
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  ¿Black Cloak? ¿Qué es eso?
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=2)]
+[name="Censora"]  ¡Háganse revisar la vista! Esa gente en los tejados, con las capas negras ondeando al viento.
+[Character(name="char_015_lmg",name2="avg_npc_039_1",focus=1)]
+[name="Capitán de la L. G. D."]  Disculpe, señora. ¿De qué está hablando?
+[Dialog]
+[Character]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(screenadapt="coverall", image="bg_outcity_1", width=1, height=1)]
+[PlayMusic(intro="$darkness02_loop", key="$darkness02_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  ¡Defensores, despléguense!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡Equipo de reconocimiento, retrocedan! ¡Mantengan la posición de tiro!
+[name="Ch'en"]  ¿Estos Infectados mutantes están interfiriendo con las ondas de radio? Nuestros exploradores podrían estar en problemas.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¡No podemos contenerlos...! ¡Son demasiados! ¿No acabas de atravesar una oleada entera de estas cosas? ¡¿Por qué no lo has vuelto a hacer?!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Esto es diferente!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  Ja. ¡Esta Lung puk gaai tenía que ser tan inútil justo cuando más la necesitamos!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Entonces muéstranos lo que tú puedes hacer!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¡Dron!
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  Ah.
+[Character]
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="char_308_swire_1#6")]
+[name="Swire"]  LA SUPERINTENDENTE CH'EN DICE: ¡EQUIPO DE RECONOCIMIENTO! ¡RETROCEDAN! ¡MANTENGAN LA POSICIÓN DE TIRO!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¿Qué te pareció?
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#4",focus=2)]
+[name="Ch'en"]  ¿Eh?
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#4",focus=1)]
+[name="Swire"]  ¡¿Que qué te pareció?! ¡Equipo de combate, disparen virotes explosivos!
+[Character]
+[Dialog]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$e_atk_arrow_h")]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡¿Qué dijiste?!
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ......
+[Character(name="char_308_swire_1#5",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡¿Ahora estoy sorda por tu culpa?!
+[name="Ch'en"]  Ve. Usa tus talentos para llevarle el mensaje al equipo de comunicaciones del transceptor de Originium Beta. Que les digan a todos: el rebaño es resistente, mantengan sus posiciones, reduzcan las bajas al mínimo y no escatimen potencia de fuego.
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  ¡De verdad eres una *grosería de Lungmen*!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=2)]
+[name="Ch'en"]  ¡Puedo leerte los labios!
+[Character(name="char_308_swire_1#6",name2="char_010_chen_1#2",focus=1)]
+[name="Swire"]  (Dice la palabra 'diu' sin emitir sonido).
+[Character(name="char_015_lmg")]
+[name="Oficial de la L. G. D."]  ¡Señora!
+[Character(name="char_010_chen_1#2")]
+[name="Ch'en"]  ¡No te oigo!
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡SEÑORA!
+[Character]
+[CameraShake(duration=1, xstrength=15, ystrength=10, vibrato=30, randomness=90, fadeout=true)]
+[name="Rebaño"]  (Estruendo de rugidos).
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¡Habla más fuerte!
+[Character(name="char_010_chen_1#2",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ¡¡¡SEÑORA!!!
+[Character]
+[name="Defensor de la L. G. D."]  ¡Usen las armas antibúnkeres! ¡Rápido!
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0.95, g=0.95, b=0.95, fadetime=0.25, block=true)]
+[Delay(time=0.3)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[delay(time=2)]
+[name="Oficial de la L. G. D."]  ......
+[Character(name="char_010_chen_1#1")]
+[name="Ch'en"]  ......
+[name="Ch'en"]  Qué silencio.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Señora.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Bien. Ya te oigo.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  ......
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Adelante. Habla.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Tenemos... invitados.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿Ya? Aprovecharon la oportunidad para infiltrarse en nuestra unidad, ¿eh?
+[name="Ch'en"]  Supongo que era de esperarse. Nunca iban a dejarnos actuar con libertad.
+[name="Ch'en"]  En fin, eso no cambia nuestros planes. Que vean la fuerza de Lungmen.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Una cosa más. Yo... No sé qué tan precisos sean los informes.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Dilo de una vez.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Algunas unidades han informado que vieron individuos con impermeables negros.
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿Reunion?
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Por suerte, no. Hemos visto pruebas de que se han enfrentado a Reunion. Y...
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  ¿Y qué?
+[Character(name="char_010_chen_1#1",name2="char_015_lmg",focus=2)]
+[name="Oficial de la L. G. D."]  Y... parece que todos los de Reunion con los que se enfrentaron murieron de una forma... ¿cómo describirlo...?
+[Character(name="char_010_chen_1#4",name2="char_015_lmg",focus=1)]
+[name="Ch'en"]  Parece una leyenda urbana. ¿Figuras misteriosas recorriendo Lungmen con impermeables negros en pleno día soleado? Alguien necesita ayuda...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[name="Ch'en"]  ......
+[name="Ch'en"]  ¿Impermeables negros?
+[Dialog]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ......
+[name="GreyThroat"]  ¿Qué es... eso?
+[Dialog]
+[Character]
+[Character(name="avg_npc_038",fadetime=2,block=true)]
+[delay(time=2)]
+[name="???"]  ......
+[name="???"]  Sector 12 despejado. Purga de Infectados completada.
+[name="???"]  Equipos 3 y 4 en operación.
+[name="???"]  Avanzando al siguiente sector.
+[Character]
+[name="Rebaño"]  Guh... Ugh...
+[name="Rebaño"]  (Llanto extraño).
+[name="Miembro de Reunion"]  ¡¿P-por qué?! ¿Por qué atacan a los suyos? ¡Reaccionen!
+[name="Miembro de Reunion"]  ¡N-no! ¡Corran! ¡Rápido!
+[name="Miembro de Reunion"]  ¡Salgan de aquí! ¡No dejen que los atrapen! ¡Corran!
+[Character(name="avg_npc_038")]
+[name="???"]  Objetivo adicional localizado.
+[name="???"]  Grupo de Infectados fugitivos en el límite entre los sectores 13 y 6. 44 individuos.
+[name="???"]  Finalización estimada: en un máximo de cinco minutos.
+[name="???"]  Iniciando operación.
+[PlaySound(key="$d_gen_soldiersrun",volume=0.5)]
+[Character]
+[name="Miembro de Reunion"]  ¡Agh! ¡A-ayuda!
+[name="Miembro de Reunion"]  ¡Nos rendimos! Nosotros——
+[Character(name="char_367_swllow_1#4")]
+[name="GreyThroat"]  ......
+[name="GreyThroat"]  ............
+[Character(name="char_367_swllow_1#3")]
+[name="GreyThroat"]  Eh... N-no...
+[Delay(time=1)]
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

@@ -1,0 +1,312 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] Etapa 6 (después)
+[delay(time=1)]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1)]
+[Background(image="bg_cherbefore_1", width=1, height=1,screenadapt="coverall",  fadetime=1)]
+[PlayMusic(intro="$newhope01_loop", key="$newhope01_loop", volume=0.8, crossfade=1.5, delay=0.5)]
+[name="???"]  Eno, ¿de qué trata este libro?
+[name="Eno"]  Ah, ya lo leí. Por eso te lo traje.
+[name="Eno"]  ¡Creo que te gustará, Sasha! Es un libro sobre ideales.
+[name="Sasha"]  ¿Ideales?
+[name="Eno"]  Sí.
+[name="Sasha"]  ¿Cuáles son tus ideales, Eno?
+[name="Eno"]  ...Ideales, eh.
+[name="Eno"]  No sé. ¿Puedo tener ideales?
+[name="Sasha"]  ¡Claro que puedes! ¿Por qué no?
+[name="Eno"]  Ah, mierda, ya es hora de volver a casa...
+[name="Sasha"]  ¿No quieres ir?
+[name="Eno"]  ...No quiero volver a casa.
+[name="Sasha"]  Pero, Eno, dijiste que si no volvías a casa, tu padre te golpearía...
+[name="Sasha"]  Pero te veré mañana, ¿verdad? Todavía puedo verte mañana.
+[name="Eno"]  Lo sé. Dejaré el libro y un poco de pan aquí.
+[name="Eno"]  ...Sasha, no quiero ir. Es horrible. Me van a golpear aunque vuelva ahora.
+[name="Sasha"]  ........
+[name="Sasha"]  Entonces ven mañana. Si te golpean, puedes golpearme a mí.
+[name="Eno"]  ¿Eh...? Jajaja, Sasha, ¿te metiste en otra pelea? ¿Te golpearon la cabeza?
+[name="Eno"]  Tienes moretones y tantas heridas.
+[name="Sasha"]  Así alguien sabrá que estás sufriendo. Al menos alguien lo sabrá.
+[name="Eno"]  Bueno, sé lo que estás pensando. Pero no lo haré.
+[name="Sasha"]  ¡Si esos niños siguen molestándote, avísame! ¡Les daré una paliza a todos!
+[name="Eno"]  ¡Lo sé!
+[name="Eno"]  ¡Nos vemos mañana! ¡Vendré a cantarte otra vez!
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+Ni siquiera sé qué le pasó.
+Solo sé que me daba comida.
+Solo sé que él sabía leer, que yo quería aprender y que él me enseñó.
+Solo sé que a los otros niños les gustaba acosarlo porque me daba pan, y yo era más fuerte, y les pegaba y ellos me pegaban a mí.
+Pero no sé qué le pasó.
+[Dialog]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1)]
+[Background(image="bg_indoor_u", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Eno"]  Tengo miedo. Sasha, tengo mucho miedo.
+[name="Eno"]  Creo que.... No pertenezco a esa casa. Oí por ahí que mi mamá.... Mi mamá ni siquiera está en la casa.
+[name="Eno"]  La forma en que me miran, todos me dan mucho miedo, y no quiero volver. No quiero volver....
+[name="Sasha"]  Pero aquí no hay comida ni un lugar donde quedarse, solo son.... Solo alcantarillas.
+[name="Eno"]  No me importa.
+[name="Sasha"]  Pero....
+[name="Eno"]  ........
+[name="Eno"]  ¿Tú también me odias?
+[name="Sasha"]  ¿Qué...? ¿Por qué?
+[name="Eno"]  ¿Porque me gusta reír?
+[name="Sasha"]  No.... No. ¿Por qué te odiaría?
+[name="Eno"]  Porque no debería reírme.
+[name="Sasha"]  ¡Eso no es cierto! Eno, deberías seguir riendo.
+[name="Eno"]  ¿En serio?
+[name="Sasha"]  De verdad.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+¿Las cosas serían distintas si no hubiera vuelto ese día?
+¿Lo mandé a casa solo porque creía que mi refugio era demasiado frío y sucio?
+Si no hubiera vuelto, ¿todo habría cambiado?
+[Dialog]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1)]
+[Background(image="bg_indoor_u", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Sasha"]  ¡Estás herido! La herida en tu estómago.... ¿¡Qué pasó, qué pasó!?
+[name="Eno"]  Sasha.... Me he estado riendo.
+[name="Eno"]  Verás, me dijiste que podía reírme, así que seguí riendo.
+[name="Eno"]  Nunca dejé de reírme....
+[name="Eno"]  Sasha, ¿todavía quieres oírme cantar?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+Después de eso, venía a verme de vez en cuando.
+Y cada vez tenía más y más cicatrices....
+Muchísimas más.
+Me di cuenta de cuánto influía en él lo que yo decía. Así que empecé a hablar menos.
+¿Eso mejoraría las cosas?
+[Dialog]
+[CameraEffect(effect="Grayscale", fadetime=0, keep=true, initamount=0, amount=1)]
+[Background(image="bg_cherbefore_1", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Sasha"]  ¡Tu espalda!
+[name="Sasha"]  Tu espalda....
+[name="Eno"]  ........
+[name="Sasha"]  ......¿Te duele?
+[name="Eno"]  ........
+[name="Sasha"]  Esto no puede seguir pasando.
+[name="Sasha"]  ¿¡Quién demonios hizo esto!? ¿¡Por qué te hacen esto!?
+[name="Sasha"]  Quienquiera que sea.... ¡Hay que castigarlo! ¡Sea lo que sea, hay que destruirlo!
+[name="Sasha"]  ¡Eno, llévame contigo!
+[name="Eno"]  ...Está bien.
+[name="Sasha"]  ¿Eh?
+[name="Eno"]  Lo haré.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+No sabía lo que había dicho.
+No sabía si todavía podía decir algo.
+¿Qué hice? ¿Qué demonios hice?
+Yo también he leído muchos libros, pero ninguno me lo dijo.
+Nada me lo dijo jamás.
+[Dialog]
+[Background]
+[Background(image="bg_cherbefore_1", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Eno"]  Mira. Míralo, Sasha...
+[name="Eno"]  Me dijiste que querías destruir todo lo que me hacía daño, ¿verdad?
+[name="Sasha"]  ........
+[name="Sasha"]  Ven.
+[name="Sasha"]  Tus heridas...
+[name="Eno"]  No son importantes. No importa.
+[name="Eno"]  Mira, con un pequeño soplido.... Ya está mejor. Ya está todo bien.
+[name="Sasha"]  ¡Ven, voy a vendarte! ¡Tiene que haber alguna tela por aquí...!
+[name="Eno"]  Ese hombre me cortó la pierna.... Y con un soplido, se curó.
+[name="Eno"]  Un anciano me cortó la espalda. Bastó con tocarla suavemente para que se curara.
+[name="Eno"]  ¡Y todo gracias a esa piedra de Originium que esa mujer gorda me metió por la garganta!
+[name="Sasha"]  Basta, Eno. De verdad...
+[name="Eno"]  ¡Ya no puedo cantar, pero todo es gracias al Originium!
+[name="Eno"]  ¡No hay nada que no pueda hacer!
+[name="Sasha"]  ¡Eno!
+[name="Eno"]  ...No estás contento. ¿Por qué? Solo hice lo que me dijiste.
+[name="Eno"]  ¿Por qué no estás contento?
+[name="Eno"]  Está claro que todos están contentos. Basta con hacer lo que dicen para que todos estén contentos....
+[name="Sasha"]  ...Porque toda tu familia es una mierda. Toda.
+[name="Eno"]  ¡Sí!
+[name="Eno"]  Así que los niños los mataron.
+[name="Sasha"]  ...¿Qué?
+[name="Eno"]  Los niños Infectados que todavía no habían expulsado de la ciudad....
+[name="Sasha"]  ¿Qué les hiciste?
+[name="Eno"]  Ellos también me pegaban. Y también te hacían daño a ti.
+[name="Eno"]  Ahora son como piezas en un tablero de ajedrez. Literalmente, mis peones.
+[name="Eno"]  En cuanto curé sus heridas, obedecieron todas mis órdenes.
+[name="Eno"]  Tomaré a ese montón de gente fea y repugnante, a todos.... ¡A todos!
+[name="Eno"]  ¿Lo ves, Sasha? ¿Ves lo que hice?
+[name="Eno"]  ¡Lo quemaremos en una llamarada magnífica! ¡Todo!
+[name="Sasha"]  ........
+[name="Eno"]  Sasha, ¿qué te pasa?
+[name="Sasha"]  No vuelvas a hacer algo así jamás.
+[name="Eno"]  Pero pensé que habías dicho....
+[name="Sasha"]  No pensé que terminaría así.
+[name="Sasha"]  Eno, haz lo que de verdad quieres hacer. Esto no.
+[name="Sasha"]  Puedo ayudarte. No tienes que hacer esto.
+[name="Eno"]  Pero yo....
+[name="Sasha"]  ¡Basta! ¡Haz lo que de verdad quieras, Eno!
+[name="Sasha"]  ¡No lo que te obligan a hacer! ¡Ni derramar sangre, ni causar dolor, ni vengarte!
+[name="Sasha"]  ¡A ti ni siquiera te gustan estas cosas...!
+[name="Eno"]  ...Sasha...
+[name="Eno"]  Yo....
+[name="Eno"]  Quiero.... Cantar....
+[name="Eno"]  Ugh....
+[name="Sasha"]  ........
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+No pude hacer nada.
+No servía para nada.
+[Dialog]
+[Background]
+[Background(image="bg_indoor_u", width=1, height=1,screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="Sasha"]  Eno....
+[name="Eno"]  Ya no puedo cantar.
+[name="Sasha"]  Nos iremos juntos. Sobreviviremos.
+[name="Eno"]  ¿Sobrevivir?
+[name="Eno"]  ¿Qué tiene de bueno eso?
+[name="Sasha"]  ........
+[name="Sasha"]  Nada.
+[name="Sasha"]  Pero podemos hacerlo juntos.
+[name="Eno"]  ¿Qué vas a hacer?
+[name="Sasha"]  Este es el Originium que robé de la mina. Iba a venderlo para comprar comida.
+[name="Eno"]  ¡Sasha!
+[CameraShake(duration=0.3, xstrength=15, ystrength=10, vibrato=30, randomness=30, fadeout=false)]
+[name="Sasha"]  ¡Mmm!
+[delay(time=0.5)]
+[name="Sasha"]  Así los dos estamos infectados.
+[name="Sasha"]  Sobrevivamos juntos.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[name="???"]  ¿Esas cosas? No me interesan.
+[name="???"]  No hay una razón para nada de lo que haces. Tu vida en este planeta no tiene sentido.
+[name="???"]  No, no necesitas que nadie te salve...
+[name="????"]  Elige un nombre que te guste.
+[name="???"]  ¿Este? Bien.
+[name="???"]  Mephisto...
+[name="???"]  Mephisto. Desde ahora, eres Mephisto. Ya no eres lo que eras antes.
+[name="???"]  No confío en ti. No tengo derecho a confiar en ti. La única persona en quien puedes confiar es en ti mismo.
+[name="???"]  Lo que hiciste no se puede borrar. Siempre cargarás con tu pasado, aunque lo olvides, aunque no puedas comprender lo que hiciste.
+[name="???"]  Todo lo que hagas, todo lo que vivas, se convertirá en leña para tu fuego. Te impulsará a mantener ese fuego ardiendo dentro de ti....
+[name="???"]  Hasta que toda la tierra sea libre, hasta que te desprendas de todo lo que otros te han dado, hasta que finalmente te comprendas a ti mismo.
+[name="???"]  Entonces podrás incluso desechar ese nombre. Tú decidirás si te quedas o te vas, si vives o mueres.
+[name="???"]  Mephisto, no puedo cambiar tus ideales. Si no los tienes, ve a buscarlos. Nos ayudaremos a nosotros mismos.
+[name="???"]  ¿Quién soy? Eso no importa.
+[name="???"]  ¿Cómo deberías llamarme?
+[name="???"]  ......Talulah
+[Dialog]
+[Character(name="char_011_talula_1",fadetime=2,block=true)]
+[delay(time=2)]
+[name="Talulah"]  Soy una rebelde, una mujer común. No soy nadie. Pero por ahora, puedes llamarme Talulah
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character]
+Y Talulah no me dijo mucho.
+Me abrazó con fuerza y me dio tres palmadas en la espalda.
+Talulah confiaba en mí. Yelena, Buldrokkas'tee, Lyudmila. Todos creían en mí.
+Pensé que podría dejar atrás la infancia que pasé en esa ciudad.
+Pero las cosas cambiaron rápido. Todo comenzó con lo que pasó en aquella aldea.
+Fue una tragedia. Pero ¿por qué esa tragedia la volvió así?
+¿Por qué las cosas terminaron así?
+[Dialog]
+[Background(image="bg_windows", width=1, height=1,screenadapt="coverall")]
+[Dialog]
+[Character]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Character(name="char_1507_Mephisto_1#1")]
+[name="Mephisto"]  Haré lo que quieras que haga....
+[Character(name="char_1507_Mephisto_1#1",name2="char_011_talula_1",focus=2)]
+[name="Talulah"]  No hace falta. Haz lo que quieras.
+[name="Talulah"]  Te lo permito. Después de todo, eres Mephisto.
+[Character(name="char_1507_Mephisto_1#2",name2="char_011_talula_1",focus=1)]
+[name="Mephisto"]  Pero antes dijiste....
+[Character(name="char_1507_Mephisto_1#2",name2="char_011_talula_1",focus=2)]
+[name="Talulah"]  Eso fue hace años.
+[name="Talulah"]  Es natural que algunas cosas cambien a lo largo del camino.
+[name="Talulah"]  Si no nos adaptamos a los tiempos, estamos condenados.
+[name="Talulah"]  Por eso, nosotros y nuestros compañeros Infectados debemos luchar por un futuro común.
+[name="Talulah"]  Cualquiera puede ser sacrificado por ese ideal.
+[Character(name="char_1507_Mephisto_1#1",name2="char_011_talula_1",focus=1)]
+[name="Mephisto"]  Puedo confiar en ti, ¿verdad?
+[Character(name="char_1507_Mephisto_1#1",name2="char_011_talula_1",focus=2)]
+[name="Talulah"]  Sí. Porque soy Talulah.
+[Character(name="char_1507_Mephisto_1#1",name2="char_011_talula_1",focus=1)]
+[name="Mephisto"]  ¡Entonces lo haré!
+[Character(name="char_1507_Mephisto_1#1",name2="char_011_talula_1",focus=2)]
+[name="Talulah"]  Lo harás, estoy segura de que lo harás.
+[name="Talulah"]  No podemos hacerlo sin ti. Puedes hacer cualquier cosa y lograr lo que sea.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_011_talula_1")]
+[name="Talulah"]  Adelante.
+[Dialog]
+[Character]
+[Character(name="char_1508_Faust_1#1",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Faust"]  ........
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Talulah"]  Debiste haberlo visto todo.
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ¿Quién eres?
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Talulah"]  Soy Talulah, por supuesto.
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  La Talulah que conocí... no eres tú.
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Talulah"]  Talulah es solo un nombre. Talulah es solo Talulah
+[name="Talulah"]  Ayúdalo. Mephisto necesita tu ayuda. Mephisto necesita que le des valor. Solo confía en ti y en mí.
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Talulah jamás haría eso. ¡Te estás aprovechando de su confianza!
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Talulah"]  Ninguno de nosotros tiene el poder de elegir.
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ........
+[Character(name="char_011_talula_1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Talulah"]  Lo harás por él. Todo.
+[Character]
+[Dialog]
+[Background]
+[name="Talulah"]  ¿O prefieres verlo morir?
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ¿No te das cuenta de lo que pasó? ¡Después de pasar por esa aldea, Talulah cambió por completo! ¡Ya no es la misma persona!
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Lo sé.
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ¿Entonces por qué haces esto?
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  No confío en nadie más que en ti y en ella.
+[name="Mephisto"]  Y no quiero elegir.
+[Character(name="char_1507_Mephisto_1#1",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ........
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Faust, ¿adónde vamos?
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ........Yo........
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  Faust, dime. ¿Qué debemos hacer?
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  ......Sobrevivir.
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=1)]
+[name="Mephisto"]  ¿No duele estar vivo?
+[Character(name="char_1507_Mephisto_1#2",name2="char_1508_Faust_1#1",focus=2)]
+[name="Faust"]  Duele.
+[name="Faust"]  Pero podemos hacerlo juntos.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+Este libro es un libro sobre ideales.
+Mis ideales son....
+[Dialog]
+[Blocker(fadetime=2,block=true)]
+[Image]

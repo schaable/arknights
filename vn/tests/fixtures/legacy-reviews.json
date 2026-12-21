@@ -1,0 +1,30 @@
+[
+  {
+    "id": "[\"obt/guide/beg/0_welcome_to_guide\",\"free\",[161]]",
+    "story": { "key": "obt/guide/beg/0_welcome_to_guide", "name": "Prologue, Part 1", "code": "" },
+    "field": "free",
+    "lines": [161],
+    "speaker": "Amiya",
+    "spanish": "   ...Dr. {@nickname}.",
+    "sourceUrl": "https://example.test/classic-original.txt",
+    "english": "   ...Dr. {@nickname}.",
+    "sourceError": null,
+    "comment": "Classic note",
+    "proposal": "",
+    "created": 1700000000005
+  },
+  {
+    "id": "[\"other/story\",\"text\",[10,11]]",
+    "story": { "key": "other/story", "name": "Unpublished fixture" },
+    "field": "text",
+    "lines": [10, 11],
+    "speaker": "Narración",
+    "spanish": "   Primera línea.\nSegunda línea.  ",
+    "sourceUrl": "https://example.test/legacy-source/other/story.txt",
+    "english": "   First line.\nSecond line.  ",
+    "sourceError": null,
+    "comment": "Keep me",
+    "proposal": "Keep this proposal too.",
+    "created": 1700000000006
+  }
+]

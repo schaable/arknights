@@ -1,0 +1,312 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")] 
+[stopmusic]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=1, block=true)]
+[Background(image="bg_barracks",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$m_bat_epic_intro", key="$m_bat_epic_loop", volume=0.4)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[PlaySound(key="$d_sp_ballista")]
+[delay(time=0.7)]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_053",fadetime=0.5,block=true)]
+[PlaySound(key="$d_gen_soldiersrun", volume=0.9)]
+[delay(time=0.7)]
+[name="Guerrero Sarkaz"]  Tsk... Son los mismos matones de la otra vez— ¡¿Cómo nos encontraron aquí?!
+[Character(name="avg_npc_053",name2="avg_npc_053",focus=2)]
+[name="Guerrero Sarkaz"]  ¡Retírense, rápido! ¡No pierdan tiempo!
+[Dialog]
+[Character]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_046",fadetime=1,block=true)]
+[delay(time=1)]
+[name="W"]  Nos tienen rodeados. Y nos superan en número.
+[Dialog]
+[Character(name="avg_npc_053")]
+[CameraShake(duration=0.4, xstrength=0, ystrength=8, vibrato=30, randomness=30, fadeout=true, block=false)]
+[name="Guerrero Sarkaz"]  ¡Entonces hay que encontrar por dónde abrirnos paso!
+[Character(name="avg_npc_046")]
+[name="W"]  Sus exploradores eliminaron a todos nuestros centinelas. Estamos a ciegas...
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ¡Una mierda! ¿Te vas a quedar esperando a que sus Hechiceros te frían? 
+[name="Guerrero Sarkaz"]  Oye, tú... Eres del grupo de Hoederer... ¿Qué haces aquí?
+[Character(name="avg_npc_053",name2="avg_npc_046",focus=1)]
+[name="Guerrero Sarkaz"]  ¿Dónde está Hoederer? ¿Y sus hombres? Se supone que él—
+[Dialog]
+[stopmusic(fadetime=0.6)]
+[Character(name="avg_npc_046")]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=true)]
+[PlaySound(key="$bottlebroken", volume=0.9)]
+[delay(time=2)]
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ¡¿Q-qué le haces a mi comunicador?! ¡¿Qué demonios—?!
+[Character(name="avg_npc_046")]
+[name="W"]  ...¿Ya te puedes callar?
+[name="W"]  ¿Recuerdas que patrullaba esta zona? Eso me facilitó mucho poner bombas por todo su campamento.
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  ...¡Tú! ¡Hoederer! ¡Nos vendieron...!
+[Character(name="avg_npc_046")]
+[name="W"]  No lo hagas sonar tan mal.
+[name="W"]  Nos vamos de viaje, uno muy, muy largo. ¿Y qué crees? Llegaron invitados justo cuando nos íbamos. Así que alguien tiene que quedarse a cuidar la casa.
+[name="W"]  Si dejamos unos bocadillos para nuestros invitados, como buenos anfitriones, ¿quizá dejen de perseguirnos?
+[name="W"]  Tengo que decirlo, les agradezco todo lo que hacen por nosotros~
+[Character(name="avg_npc_053")]
+[name="Guerrero Sarkaz"]  Maldita seas... Sabías que venían desde el principio... ¡¿Y vas a dejarnos aquí para que muramos—?!
+[Dialog]
+[Character]
+[CameraShake(duration=1, xstrength=8, ystrength=6, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=0.7, r=0.95, g=0.95, b=0.95, fadetime=0.02, block=true)]
+[PlaySound(key="$d_sp_ballista")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.25, block=true)]
+[delay(time=1)]
+[Character(name="avg_npc_046")]
+[name="W"]  Mmmm...
+[name="W"]  Bueno, al menos intenten dar un poco de pelea. Cuanto más resistan, más ventaja tendremos.
+[name="W"]  Pero en serio, un kilotón de gracias.
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_barracks",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=3, block=true)]
+[playMusic(intro="$nervous_intro", key="$nervous_loop", volume=0.4)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[name="Hoederer"]  Te ordené ayudar a los equipos que no tuvieron tiempo de escapar, pero...
+[name="Hoederer"]  ...¿Por qué no salió nadie más?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Se ofrecieron a quedarse.
+[name="W"]  No te preocupes. Les dejé un regalito... Así que estuvieron más que felices de ayudarnos a frenar a los malos.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...Dudo que alguien de aquí esté dispuesto a sacrificarse.
+[name="Ines"]  No hace falta mentir. Nadie te va a culpar por sacrificar a otros para salvar a tu propio escuadrón.
+[name="Ines"]  Pero mentirle a tu comandante es otra cosa.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ......
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  No puedes engañar a mis ojos, W. Te estás arriesgando demasiado.
+[name="Ines"]  No olvides que eres una novata.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ...Reflexionaré sobre mis actos, capitana Ines.
+[name="W"]  Porque vamos a trabajar juntas... durante mucho tiempo.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Entonces, ¿cuál es el plan ahora?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Mientras no nos perjudique, no hay problema. Lo hecho, hecho está, y probablemente habría terminado así de todos modos.
+[name="Hoederer"]  Puede que W haya tomado la decisión correcta.
+[Character(name="avg_npc_052", name2="avg_npc_047", focus=1)]
+[name="Ines"]  ...¿De verdad crees eso?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Esos Sarkaz no tienen nada que ver con nosotros.
+[name="Hoederer"]  Quiénes eran, qué hicieron. Cómo vivieron, cómo murieron. No es asunto nuestro.
+[Character(name="avg_npc_046", name2="avg_npc_047", focus=1)]
+[name="W"]  Qué cruel.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  Hablemos primero del trabajo. Ines, tú y W sepárense y saquen a sus equipos de aquí. Los mensajeros deben mantener silencio de radio y luego reagruparse en el punto de encuentro.
+[name="Hoederer"]  ...Los alcanzaré después.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...
+[Character(name="avg_npc_046")]
+[name="W"]  ......
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...Una cosa más.
+[name="Hoederer"]  No me importa qué se traigan entre manos, cómo se aprovechen la una de la otra o lo que sea, pero no voy a tolerar que peleen de verdad, directamente.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿Pero indirectamente sí?
+[Character(name="avg_npc_046")]
+[name="W"]  Qué reglas tan flexibles.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...*Suspiro*.
+[name="Hoederer"]  De verdad espero que no lleguemos a eso. Aunque tampoco podría impedirlo.
+[name="Hoederer"]  Al menos por ahora, si piensan seguir vivas, aprovechen hasta al último Sarkaz que tengan.
+[Dialog]
+[Blocker(fadetime=1,block=true)]
+Hoederer siempre ha sido así.
+Piensa muy poco en lo que de verdad importa y desperdicia tanto esfuerzo en cosas sin sentido.
+...Nadie niega que W sea una gran combatiente. Pero le falta mucho.
+Si de verdad no es más que una guerrera Sarkaz increíble...
+....Jum.
+[stopmusic(fadetime=2)]
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[Character(name="avg_npc_052",name2="avg_npc_046",fadetime=1,block=true)]
+[delay(time=2)]
+[Character(name="avg_npc_046")]
+[name="W"]  Ni siquiera oscureció. ¿Y aun así tienes que esconderte aquí junto al fuego?
+[name="W"]  ¿O será que te gusta el fuego?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Lo que seguro no me gusta es que me molesten.
+[name="Ines"]  Tu equipo lleva tres horas de retraso.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Esa emboscada... ¿la planearon tú y Hoederer?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Ve a preguntarle.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Él no sabe nada de eso.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ...Entonces habrá sido una coincidencia. Tratar con mercenarios es un dolor de cabeza. Te cruzas en su camino y te joden.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Ah, ¿solo eso? Y yo preocupada de que Hoederer hubiera vendido mi ubicación.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Crees que debería haberlo hecho?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Por qué no?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Cómo sabes que no te estamos mintiendo?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Podrían haberme matado hace mucho. Hacerlo ahora no serviría de mucho, ¿no?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Mmm...
+[name="Ines"]  ¿Qué hacías antes de encontrarnos?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ¿Eh? ¿Después de todo lo que pasamos, apenas ahora me haces la entrevista de trabajo?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Hoederer nunca pregunta por el pasado de su gente. Pero yo no soy Hoederer.
+[stopmusic(fadetime=1)]
+[Character(name="avg_npc_046")]
+[name="W"]  Sí, tú eres de una especie completamente distinta a la nuestra.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ¿Estás buscando problemas?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Por lo que veo, la 'señorita Ines' no es tan buena en el combate cuerpo a cuerpo.
+[Dialog]
+[Character]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1, g=1, b=1, afrom=0, rfrom=0, gfrom=0, bfrom=0, fadetime=0.1, block=true)]
+[Image(image="avg_ac9_5",x=20, y=0,xScale=1.05, yScale=1.05, fadetime=0)]
+[ImageTween(xFrom=20, yFrom=0, xTo=-20, yTo=0, xScale=1.05, yScale=1.05, duration=10, block=false)]
+[Blocker(a=0, fadetime=1.5, block=false)]
+[playMusic(intro="$escape_intro", key="$escape_loop", volume=0.4)]
+[name="W"]  ——!
+[name="Ines"]  Una lección para ti: si quieres vivir un poco más, no apuestes todo a una sola carta.
+[name="Ines"]  Todo mercenario Sarkaz lleva una espada. 
+[name="W"]  Vaya sorpresa. Todo este tiempo creí que era tu bastón. Pero...
+[name="W"]  —Ah, pero ¿tú, una 'mercenaria Sarkaz'?
+[dialog]
+[PlaySound(key="$e_skill_skulsrsword", volume=0.9)]
+[CameraShake(duration=0.5, xstrength=10, ystrength=12, vibrato=30, randomness=90, fadeout=true, block=false)]
+[Blocker(a=1, r=1,g=1, b=1, fadetime=0.1, block=true)]
+[Image(fadetime=0)]
+[Blocker(a=0, fadetime=0.8, block=true)]
+[Character(name="avg_npc_052")]
+[name="Ines"]  —Tch...
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Sigo bastante segura de que te gano de cerca, pero... Mmm, admito que me descuidé un poco.
+[name="W"]  Bueno, gracias. Un rasguño en el brazo es un precio bastante bajo por esa lección.
+[name="W"]  Tú y Hoederer saben muy bien cómo ocultar sus cartas.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Prefiero hablar de ti. Los mercenarios que llaman tanto la atención como tú ya están casi todos muertos.
+[name="Ines"]  Has dado mucho de qué hablar en muy poco tiempo, pero nunca oí nada sobre ti antes de que te unieras a nosotros. Es bastante sospechoso.
+[name="Ines"]  Y viniste buscando a Hoederer. ¿Por qué?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Tú misma lo dijiste.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Qué?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Hay mucha gente en Kazdel que quiere su cabeza.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Soltaste esa bomba con mucha calma. ¿Por qué cambiaste de idea?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  Mmm... Pensé que así conseguiría lo que quiero más fácilmente.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  ¿Y qué es lo que quieres?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ...No es asunto tuyo.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Te alteraste. Qué gracioso. ¿Por qué no inventas algo para esquivar la pregunta?
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ...¿Otra vez tus Artes?
+[name="W"]  Esos malditos ojos. Mis motivos no tienen nada que ver contigo.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
+[name="Ines"]  Y mis ojos no tienen nada que ver contigo.
+[Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
+[name="W"]  ......
+[Dialog]
+[Character]
+[CameraShake(duration=2, xstrength=10, ystrength=12, vibrato=30, randomness=20, fadeout=true, block=false)]
+[stopmusic(fadetime=1)]
+[delay(time=1)]
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Qué fue eso?
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Desde el este. Algo se acerca.
+[name="Ines"]  Hay más de un escuadrón, pero solo uno es el verdadero. Jum, sí que son cautelosos...
+[Character(name="avg_npc_046")]
+[name="W"]  Eh, suena como un grupo bastante grande. ¿A cuánta gente contrataron? 
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...Hoederer tenía razón. Esta va a ser nuestra batalla más grande hasta ahora.
+[name="Ines"]  Estamos entrando en terreno desconocido.
+[Character(name="avg_npc_046")]
+[name="W"]  ¿Tienes miedo?
+[Character(name="avg_npc_052")]
+[name="Ines"]  Ja.
+[Character(name="avg_npc_046")]
+[name="W"]  Hoederer debe de estar por llegar con su escuadrón. Dile al mensajero que restablezca las comunicaciones.
+[Character(name="avg_npc_052")]
+[name="Ines"]  No recuerdo que nadie te pusiera al mando. No me des órdenes.
+[Character(name="avg_npc_046")]
+[name="W"]  Uuuy, perdón...
+[name="W"]  Tú sigue cuidando esta fogata. Yo bajaré al campamento a ver qué pasa.
+[Character(name="avg_npc_052")]
+[name="Ines"]  ...
+[name="Ines"]  Eso es... de Babel...
+[Dialog]
+[Character]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[Background(image="bg_coldforest",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_gen_walk_n", volume=1)]
+[Character(name="avg_npc_047",fadetime=1,block=true)]
+[delay(time=1)]
+[playMusic(intro="$darkness02_intro", key="$darkness02_loop", volume=0.6)]
+[name="Hoederer"]  Perdón, tuve que desviarme un poco por el camino. Terminé perdiendo algo de tiempo.
+[name="Hoederer"]  Pero ya es hora de ponernos a trabajar en serio.
+[Character(name="avg_npc_052")]
+[name="Ines"]  Todos a sus posiciones.
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  Mmm... ¿Y tú cómo estás por ahí?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  De maravilla.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...A juzgar por el pasto quemado y los cortes limpios en el barro, ustedes dos estuvieron ocupadas.
+[Character(name="avg_npc_046")]
+[name="W"]  Vamos, solo practicábamos un poco para calentar. Nada de peleas ni nada parecido.
+[name="W"]  ¿Verdad?
+[Character(name="avg_npc_052")]
+[name="Ines"]  No te preocupes. La próxima vez te enterraré donde nunca encuentren tu cuerpo.
+[Character(name="avg_npc_047")]
+[name="Hoederer"]  ...*Suspiro*.
+[name="Hoederer"]  Lo repito: nuestro trabajo es sencillo. No dejen que nadie se acerque a lo que protegemos.
+[name="Hoederer"]  Eliminen a cualquiera que les parezca sospechoso en el cañón. Abran fuego contra todo el que se acerque.
+[name="Hoederer"]  ¿Alguna pregunta?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
+[name="W"]  Entonces, ¿cuál es nuestro destino?
+[Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
+[name="Hoederer"]  No puedo revelarlo. Esta escolta se hará por etapas, y ya se repartió el mapa de nuestra ruta. Cuando lleguemos al destino dentro de tres días, alguien se pondrá en contacto con nosotros.
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
+[name="Ines"]  ...Hoederer.
+[name="Ines"]  ¿Qué están transportando?
+[Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
+[name="Hoederer"]  Eso tampoco puedo— Espera, Ines.
+[name="Hoederer"]  Usar tus Artes para examinar al equipo de transporte viola el contrato. ¡No los subestimes! ¡Detente ahora mismo!
+[Character(name="avg_npc_052")]
+[name="Ines"]  Dijiste que era un equipo de transporte cualquiera—
+[name="Ines"]  Yo... no, sin duda es un convoy que necesita protección.
+[name="Ines"]  Pero esta cosa enorme que transportan... Solo veo una sombra...
+[name="Ines"]  ...¿Una nave terrestre? No, es...
+[name="Ines"]  ...¿un esqueleto?
+[stopmusic(fadetime=1)]
+[Dialog]
+[Blocker(fadetime=1,block=true)]
