@@ -1,0 +1,63 @@
+# Copy into .github/workflows/deploy-reader.yml in the independent repository.
+name: Deploy reviewed VN reader
+
+on:
+  workflow_dispatch:
+    inputs:
+      manifest_sha256:
+        description: SHA-256 of the locally reviewed dist/manifest.json
+        type: string
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && !github.event.repository.fork
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit
+      - run: npm run check
+      - name: Verify the reviewed site and package only its files
+        env:
+          EXPECTED: ${{ inputs.manifest_sha256 }}
+        run: |
+          actual=$(sha256sum dist/manifest.json | cut -d ' ' -f1)
+          echo "Built manifest $actual"
+          test "$actual" = "$EXPECTED"
+          # Archive the allowlisted tree, including its .nojekyll file.
+          tar --directory dist/site --create --file "$RUNNER_TEMP/artifact.tar" .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          if-no-files-found: error
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
