@@ -556,7 +556,9 @@ On a fresh Linux CI runner use `playwright install --with-deps --only-shell chro
 through the local Playwright CLI. Installation needs network access. The
 [CI job](../.github/workflows/reader-checks.yml) then runs `npm run check`,
 `npm run test:publication` and `npm run test:browser` with read-only repository permissions. These checks
-need no translation API credentials. The workflow has no deployment step.
+need no translation API credentials. To publish a reviewed build, follow
+[Deploy to GitHub Pages](../README.md#deploy-to-github-pages) in the root
+README. Deployment uses a separate manual workflow.
 
 - `npm test` runs the Node suites. `npm run verify` uses exact publication keys
   including guides, interludes and events. It verifies structure and runs
