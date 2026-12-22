@@ -112,8 +112,9 @@ changed publication, aliases, source hashes and audio, then run the
 [release checks](../../vn/README.md#validation). Inspect the new story in
 both languages, try each alternative, reload, compare a note to the
 physical source and check the artwork and sound with a network connection.
-Record pending review and update the published counts. Advance the accepted
-release list only when accepting a release.
+New translations default to `pending`. Keep the existing review status for
+corrections. Update the published counts and advance the accepted release
+list only when accepting a release.
 
 Sync previews by default. `--keys=k1,k2` selects exact keys; `--all` explicitly
 selects every local Spanish counterpart. Both require `--revision=<commit/ref>`
@@ -133,7 +134,7 @@ Spanish and never writes files or calls an API. It currently exposes historical
 reconstruction gaps in 11 of 153 stories; see `translation-reconstruction.json`.
 All 153 pass pinned-source structural verification. Reconcile those gaps against
 reviewed text before any bulk regeneration; do not overwrite the scripts to make
-the check pass. No translation approval status changes through these commands.
+the check pass. These commands leave recorded reviews unchanged.
 
 Sync validates the existing snapshot before fetching, guards against concurrent
 edits, and stages backups plus a journal in `vn/sources/.sync-*`. It writes the

@@ -208,11 +208,15 @@ const output = process.env.VN_SCREENSHOTS || '/tmp/arknights-vn';
     await page.locator('#history').click(); await page.locator('.history-line').first().click(); await advance();
     assert.equal((await stored()).groups[groupKey(main)].stories[story.id].read, false);
 
-    // Pending-review stories also support keyboard undo on mobile.
+    // Check the reviewed release, then simulate a pending translation for one reload.
     await collection(sideGroup);
-    assert.equal(await page.locator('.review-pending').first().innerText(), 'Pendiente de revisión');
+    assert.equal(await page.locator('.review-pending').count(), 0);
+    const pending = structuredClone(catalog);
+    pending.groups.find((g) => g.id === sideGroup.id).stories[0].review = 'pending';
+    await page.route('**/data/catalog.json', (route) => route.fulfill({ json: pending }), { times: 1 });
     await mark(sideStory).click();
     await page.reload(); await mark(sideStory).waitFor();
+    assert.equal(await page.locator('.review-pending').innerText(), 'Pendiente de revisión');
     assert.equal((await stored()).groups[groupKey(sideGroup)].stories[sideStory.id].read, true);
     assert.equal((await stored()).groups[groupKey(sideGroup)].resume, sideStory.id);
     await page.setViewportSize({ width: 390, height: 844 });
@@ -223,7 +227,7 @@ const output = process.env.VN_SCREENSHOTS || '/tmp/arknights-vn';
     assert.equal((await stored()).groups[groupKey(sideGroup)], undefined);
     await page.locator('#language').selectOption('en');
     assert.equal(await mark(sideStory).innerText(), 'Mark as read');
-    assert.equal(await page.locator('.review-pending').first().innerText(), 'Awaiting review');
+    assert.equal(await page.locator('.review-pending').innerText(), 'Awaiting review');
     await page.locator('#language').selectOption('es');
 
     // Four saved collections produce two cards, retaining every independent save.

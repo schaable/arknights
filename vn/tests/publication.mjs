@@ -55,7 +55,7 @@ async function prepare() {
   assert.deepEqual(updated, pins);
 
   const build = (...args) => run('vn/tools/build-catalog.mjs', ...args);
-  publication.stories[key] = { translation: 'draft', intent: 'hold', review: 'unknown' };
+  publication.stories[key] = { translation: 'draft', intent: 'hold' };
   await write('tools/catalog/publication.json', publication);
   const draft = JSON.parse(build('--report', '--output-dir=preview'));
   assert.ok(draft.entries[key].blockers.some((issue) => issue.language === 'es' && issue.code === 'source'));
@@ -92,7 +92,7 @@ async function prepare() {
   assert.deepEqual(await read('preview/catalog.json'), baseline);
   console.log('Pinned and reconstructed a synthetic operator record. Both incomplete and ready drafts stayed hidden.');
 
-  publication.stories[key] = { translation: 'translated', intent: 'publish', review: 'pending' };
+  publication.stories[key] = { translation: 'translated', intent: 'publish' };
   await write('tools/catalog/publication.json', publication);
   build();
   const catalog = await read('vn/data/catalog.json');

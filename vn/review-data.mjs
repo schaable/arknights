@@ -75,19 +75,32 @@ export function sceneLabel(story) {
   return [story.code || story.name, phase].filter(Boolean).join(' · ');
 }
 
-// Keep the historical Markdown format for reports containing old and new notes.
-export function exportReviews(notes) {
-  const quote = (value) => String(value).split(/\r?\n/).map((line) => `> ${line}`).join('\n');
-  return '# Revisión de traducción\n\n' + notes.slice()
-    .sort((a, b) => a.story.key.localeCompare(b.story.key) || a.lines[0] - b.lines[0])
-    .map((note) => [
-      `## ${sceneLabel(note.story)} · ${note.speaker}`,
-      `Archivo: gamedata/es_ES/story/${note.story.key}.txt`,
-      `Líneas: ${note.lines.join(', ')} · Campo: ${note.field}`,
-      `Fuente: ${note.sourceUrl}`,
-      '### Inglés\n' + quote(note.english ?? `Original no disponible: ${note.sourceError}`),
-      '### Español\n' + quote(note.spanish),
-      ...(note.comment ? ['### Comentario\n' + quote(note.comment)] : []),
-      ...(note.proposal ? ['### Propuesta\n' + quote(note.proposal)] : []),
-    ].join('\n\n')).join('\n\n') + '\n';
+function reportItem(note) {
+  const parts = [
+    note.lines.map((line) => `L${line}`).join(', '),
+    note.speaker,
+    note.field === 'free' ? '' : note.field,
+    `«${note.spanish.trim()}»`,
+    note.english === null && 'Original no disponible',
+    note.comment,
+    note.proposal && `Propuesta «${note.proposal}»`,
+  ];
+  return '- ' + parts.filter(Boolean).join(' · ').replace(/\r?\n/g, '\n  ');
+}
+
+export function exportReviews(notes, groups = []) {
+  const ordered = notes.slice().sort((a, b) => a.story.key.localeCompare(b.story.key) || a.lines[0] - b.lines[0]);
+  // Old notes can refer to stories that are no longer in the catalog.
+  const group = ordered.length && groups.find(({ stories }) =>
+    ordered.every(({ story }) => stories.some(({ id }) => id === story.key)));
+  const report = [group ? `# Revisión de traducción — ${group.title}` : '# Revisión de traducción'];
+  let previousKey;
+  for (const note of ordered) {
+    if (note.story.key !== previousKey) {
+      report.push('', `## ${sceneLabel(note.story)} · \`${note.story.key}\``, '');
+      previousKey = note.story.key;
+    }
+    report.push(reportItem(note));
+  }
+  return report.join('\n') + '\n';
 }

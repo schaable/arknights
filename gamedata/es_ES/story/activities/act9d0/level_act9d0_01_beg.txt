@@ -30,7 +30,7 @@ W está muerto.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
 [name="Hoederer"]  Bueno, nadie te obligó a salir del campamento para venir a buscarnos. ¿Quién te pidió que te preocuparas tanto?
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
-[name="Ines"]  Me importa una mierda lo que le pase a nadie. No creas que soy como tú.
+[name="Ines"]  Me importa una mierda lo que les pase a los demás. Deja de proyectarte.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
 [name="Hoederer"]  Si W no se hubiera quedado atrás para abrirnos paso, ninguno habría salido de ahí.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
@@ -56,7 +56,7 @@ W está muerto.
 [name="Hoederer"]  Cuando termine la guerra, podremos volver a los buenos tiempos.
 [name="Hoederer"]  ...Si es que termina.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
-[name="Ines"]  Jum...
+[name="Ines"]  Hmph...
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
 [name="Hoederer"]  Ya tendremos tiempo de sentarnos a lamentarnos. Más vale irnos antes del atardecer si no queremos llamar la atención.
 [name="Hoederer"]  Vuelve al campamento y reúne a las tropas.
@@ -72,7 +72,7 @@ W está muerto.
 [name="Hoederer"]  ...Ines, volvamos rápido al punto de encuentro. Después podremos contactar al cliente otra vez para renegociar el trato.
 [name="Hoederer"]  Es una sugerencia, no una orden. ¿Está bien?
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
-[name="Ines"]  Jum...
+[name="Ines"]  Hmph...
 [name="Ines"]  ¿Cuánto crees que podemos sacar por la muerte de W?
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
 [name="Hoederer"]  Mucho.
@@ -171,7 +171,7 @@ W está muerto.
 [name="Mujer Sarkaz desaliñada"]  ...
 [Character]
 [name="Mujer Sarkaz desaliñada"]  ¿Última... oportunidad?
-[name="Mujer Sarkaz desaliñada"]  ...No creo que haya tenido opción alguna. En cuanto me dé la vuelta, sacarás tu espada y me matarás.
+[name="Mujer Sarkaz desaliñada"]  ...¿Y cuándo me diste a elegir? En cuanto me dé la vuelta, sacarás tu espada y me matarás.
 [name="Mujer Sarkaz desaliñada"]  Todo este tiempo... has tenido la otra mano en la empuñadura.
 [Character(name="avg_npc_047")]
 [name="Hoederer"]  ...Muy bien.

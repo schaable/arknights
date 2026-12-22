@@ -4,7 +4,7 @@ import { createStorySources, originalPath, spanishPath } from '../../tools/lib/s
 import { routeFor } from '../catalog.mjs';
 import { sourceMetadata, mappedSound } from './source-metadata.mjs';
 
-const unlisted = { translation: 'untranslated', intent: 'hold', review: 'unknown' };
+const unlisted = { translation: 'untranslated', intent: 'hold' };
 const statePath = (key) => 'tools/catalog/publication.json#stories/' + key;
 const publicationIssue = (key, detail) => ({ code: 'publication', location: statePath(key), detail });
 
@@ -19,7 +19,7 @@ export class PublicationError extends Error {
 function checkState(key, state) {
   if (!['translated', 'draft', 'untranslated'].includes(state?.translation)
     || !['publish', 'hold', 'blocked'].includes(state?.intent)
-    || !['approved', 'reviewed', 'pending', 'unknown'].includes(state?.review)) {
+    || (state.review !== undefined && !['pending', 'reviewed'].includes(state.review))) {
     return publicationIssue(key, 'Invalid translation, intent or review state');
   }
 }
@@ -78,11 +78,12 @@ export async function buildCatalog(inventory, routes, variables, { publication, 
         report.errors.push({ key, ...invalid });
         continue;
       }
-      const { intent, translation } = state;
+      // Review belongs to the scene. Editing either script keeps the recorded decision.
+      const { intent, translation, review = 'pending' } = state;
       const requested = intent === 'publish';
       const definition = inventory.sources[key];
       const blockers = [];
-      let source, review = state.review;
+      let source;
       if (requested || translation !== 'untranslated') {
         if (definition.kind !== 'story-file' || definition.expectedFormat !== 'avg') {
           blockers.push({ code: 'format', location: 'tools/catalog/inventory.json#sources/' + key,
@@ -97,13 +98,8 @@ export async function buildCatalog(inventory, routes, variables, { publication, 
       if (requested && translation !== 'translated') blockers.push(publicationIssue(key, 'A published translation must be marked translated'));
       if (intent === 'blocked') blockers.push({ ...publicationIssue(key, state.reason || 'Explicitly withheld from publication'), code: 'blocked' });
       if (requested && !eligible && !blockers.length) blockers.push(publicationIssue(key, 'Both language scripts must be compatible and aligned'));
-      // Approval of a previous script cannot be transferred by a rebuild.
-      const reviewChanged = ['approved', 'reviewed'].includes(review) && ['en', 'es'].some((lang) =>
-        !source?.hashes[lang] || source.hashes[lang] !== state.reviewedHashes?.[lang]);
-      if (reviewChanged) review = 'pending';
       const vn = requested && eligible && !blockers.length;
-      report.entries[key] = { translation, intent, review, eligible, blockers,
-        ...(reviewChanged ? { previousReview: state.review, reviewReason: 'Source hashes differ from the reviewed pair' } : {}) };
+      report.entries[key] = { translation, intent, ...(translation === 'translated' ? { review } : {}), eligible, blockers };
       if (requested && !vn) report.errors.push(...blockers.map((issue) => ({ key, ...issue })));
       if (vn) {
         selected.set(key, { group: id, route: routeFor(group.category, group, story) });

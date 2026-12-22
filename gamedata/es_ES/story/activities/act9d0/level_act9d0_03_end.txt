@@ -36,7 +36,7 @@
 [Character(name="avg_npc_052", name2="avg_npc_047", focus=2)]
 [name="Hoederer"]  Ines, la Dra. Kal'tsit ha hecho mucho por nosotros. Lo sabes.
 [Character(name="avg_npc_052")]
-[name="Ines"]  Jum...
+[name="Ines"]  Hmph...
 [Character(name="avg_npc_049")]
 [name="Kal'tsit"]  No pretendía ofender.
 [name="Kal'tsit"]  Si decidieron irse, no tengo derecho a detenerlos. Pueden irse y ser libres, recorrer el mundo como mercenarios.
@@ -174,7 +174,7 @@
 [name="Hoederer"]  ¿O crees que el regente, el hermano de Su Majestad, abrirá su corazón, dirá 'todo está perdonado' y nos dejará seguir asaltando a la gente de Laterano?
 [name="Hoederer"]  Quiero alejarme de esta guerra. Estoy harto de luchar contra nuestra propia gente... y ya sufrimos bastante.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
-[name="Ines"]  ...Jum.
+[name="Ines"]  ...Hmph.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
 [name="Hoederer"]  No me malinterpretes, dejar que W nos sirviera de garantía no era el plan original...
 [name="Hoederer"]  Pero se le iluminó la cara cuando le dije que podía quedarse...

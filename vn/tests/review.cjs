@@ -189,8 +189,13 @@ const output = process.env.VN_SCREENSHOTS || '/tmp/arknights-vn';
       assert.deepEqual(await layout(), before, `${name}: dismissing the notification does not move the reader`);
     }
     await copyWithoutLayoutShift('desktop');
-    const report = exportReviews(await stored());
+    const report = exportReviews(await stored(), catalog.groups);
     assert.equal(await page.evaluate(() => navigator.clipboard.readText()), report);
+    assert.equal(report.split(story.id).length - 1, 1);
+    assert.ok(report.includes(`L${choice.line} · Doctor · options · «${choiceNote.spanish}»`));
+    assert.ok(report.includes('L10, L11 · Narración · text · «Primera línea.\n  Segunda línea.»'));
+    assert.ok(report.includes(other.proposal));
+    assert.doesNotMatch(report, /https?:\/\/|First line\.| · free · /);
     await page.locator('#fullscreen').click();
     await copyWithoutLayoutShift('desktop-fullscreen');
     await page.locator('#fullscreen').click();
@@ -223,7 +228,6 @@ const output = process.env.VN_SCREENSHOTS || '/tmp/arknights-vn';
     // Wipe the shared notes only. The second tab receives the storage event.
     const beforeClear = await progress();
     assert.deepEqual((await stored()).find((note) => note.id === other.id), other);
-    assert.ok(report.includes(other.sourceUrl) && report.includes(other.proposal));
     await page.locator('#review-clear').click();
     assert.deepEqual(await stored(), []); assert.equal(await progress(), beforeClear);
     await second.waitForFunction(() => !document.querySelector('#review-note').classList.contains('has-note'));

@@ -117,7 +117,7 @@ Bien, te alcanzaré después. El mensajero que fue a Kazdel debe de estar por vo
 [name="Hoederer"]  Buena respuesta.
 [name="Hoederer"]  'W' era uno de los más peculiares del grupo.
 [name="Hoederer"]  Siempre se reía como si nada le importara, pero cuando hablaba, se notaba que había algo más debajo de todo eso.
-[name="Hoederer"]  Aunque confiaba en los demás más rápido que casi cualquiera.
+[name="Hoederer"]  Pero pocos confiaban en la gente tan rápido como él.
 [Character(name="avg_npc_047", name2="avg_npc_046", focus=2)]
 [name="W"]  ¿Por qué?
 [Character(name="avg_npc_047", name2="avg_npc_046", focus=1)]
@@ -148,7 +148,7 @@ Bien, te alcanzaré después. El mensajero que fue a Kazdel debe de estar por vo
 [delay(time=1)]
 [Blocker(a=0.4, r=0,g=0, b=0, fadetime=1, block=true)]
 Fue la primera vez que la vi sonreír. La misma sonrisa que la de W.
-Darle una excusa apenas disimulada era mejor que dejar que siguiera con esas tareas inútiles y desesperantemente aburridas.
+La excusa era bastante obvia, pero al menos así la libraba de esas tareas tan tediosas.
 Lo que necesitaba era una mercenaria capaz de abrirse paso a la fuerza, no otra marioneta. Marionetas sobran..
 Ese fue el día en que W se convirtió en W.
 [dialog]
@@ -167,7 +167,7 @@ Ridículo.
 [delay(time=1)]
 [name="Hoederer"]  Ines, deberías volver a la tienda. No sirve de nada quedarte mirando la fogata.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
-[name="Ines"]  Jum. No me imagino que hayamos recibido buenas noticias de Kazdel.
+[name="Ines"]  Hmph. No me imagino que hayamos recibido buenas noticias de Kazdel.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=2)]
 [name="Hoederer"]  Acertaste.
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]

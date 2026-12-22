@@ -137,7 +137,7 @@
 [Character]
 [name="Mensajero Sarkaz"]  ¿Cómo?
 [Character(name="avg_npc_047")]
-[name="Hoederer"]  Porque no tenía opción. De alguna forma, ¿eso libera un poco?
+[name="Hoederer"]  Porque no tenía opción. En cierto modo, eso es liberador, ¿no?
 [Character]
 [name="Mensajero Sarkaz"]  W debió decirte algo antes de que te fueras de Chernobog.
 [Character(name="avg_npc_047")]
@@ -216,7 +216,7 @@
 [name="Hoederer"]  'Sigan las órdenes de Talulah. Hoederer aún no va a volver'. ¿Con eso basta?
 [name="Hoederer"]  Mientras esa estación siga funcionando, tendremos respuesta. Y ellos le harán llegar el mensaje a W.
 [Character]
-[name="Mensajero Sarkaz"]  Jum...
+[name="Mensajero Sarkaz"]  Hmph...
 [name="Mensajero Sarkaz"]  Sé cómo hacerlo.
 [name="Mensajero Sarkaz"]  No me des órdenes.
 [Dialog]

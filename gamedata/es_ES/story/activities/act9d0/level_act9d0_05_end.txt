@@ -74,7 +74,7 @@ Esto ya no es una revolución para las masas de Infectados—
 [name="Hoederer"]  ¡Espera! Si Talulah de verdad ya nos está vigilando y haces esto—
 [Character(name="avg_npc_052",name2="avg_npc_047",focus=1)]
 [name="Ines"]  No puedo esperar más. No me des órdenes, seguimos teniendo el mismo rango.
-[name="Ines"]  ...Jum.
+[name="Ines"]  ...Hmph.
 [name="Ines"]  Siempre digo eso, pero es la primera vez que desobedezco tus órdenes.
 [name="Ines"]  No deberías darle tantas vueltas a todo, Hoederer.
 [stopmusic(fadetime=1)]

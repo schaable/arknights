@@ -20,8 +20,8 @@ and 15—are in [the logo gallery](design/logo-options/README.md).
 The library currently offers 153 bilingual scenes across seven main chapters
 (including the prologue), one side story collection and two vignettes. Search
 collections by name or chapter number. Collection pages show stories in game
-order, read status and progress. **Awaiting review** marks translations with
-an explicit pending review. The absence of a badge carries no approval claim.
+order, read status and progress. **Awaiting review** marks new translations
+until their first review. Corrections preserve the scene's review status.
 Changing the display language keeps the same set of published stories.
 
 The maintained inventory covers six categories. The following views become
@@ -78,7 +78,7 @@ Some images still contain Chinese text baked into the artwork, even in the
 English snapshot; changing the reader language does not translate it. The
 placeholder remains a fallback for loading failures and future unmapped entries.
 
-**All 153 translated scenes** are enabled in Spanish and English:
+All **153 scenes** have been reviewed and are available in Spanish and English.
 
 | Collection | Playable / translated scenes |
 | --- | --- |
@@ -88,10 +88,10 @@ placeholder remains a fallback for loading failures and future unmapped entries.
 | Chapter 03 | 16 / 16 |
 | Chapter 04 | 20 / 20 |
 | Chapter 05 | 17 / 17 |
-| Chapter 06 (6-1 and 6-5 reviewed; remaining stages awaiting review) | 27 / 27 |
+| Chapter 06 | 27 / 27 |
 | Children of Ursus | 7 / 7 |
-| Operational Intelligence (three stories pending review) | 7 / 7 |
-| Darknights Memoir (awaiting review) | 13 / 13 |
+| Operational Intelligence | 7 / 7 |
+| Darknights Memoir | 13 / 13 |
 
 Darknights Memoir includes DM-1 through DM-8 and DM-ST-1; DM-4 has no story.
 The choices in DM-7 before combat belong to Scout. Their visible label remains
@@ -309,8 +309,11 @@ the URL requested by the loader, even when English was unavailable. Editing a
 saved note retains its original snapshots and URL. Review notes do not modify
 translations.
 
-**Copy notes** at the top exports every saved note in the classic reader's
-Markdown format. If clipboard access fails, a dialog provides selected text for
+**Copy notes** exports a compact Markdown report grouped by scene. Each scene
+lists its story key once, then the line numbers, speaker, Spanish text, comments
+and proposals. The report includes the collection title when all notes belong
+to it. English snapshots and source URLs stay in the saved notes.
+If clipboard access fails, a dialog provides selected text for
 manual copying. **Clear notes** removes all review notes, preserving reading
 progress. The reader keeps `arknights.translationReviews.v1` on the same
 browser and origin, so existing notes remain available and edits synchronize
@@ -523,9 +526,9 @@ ownership and unofficial fan-project notices apply here too.
 
 1. In [publication.json](../tools/catalog/publication.json), use `draft` and
    `hold` while work is in progress. Request publication with `translated`
-   and `publish` only when the pair is ready. Use `pending` for a translation
-   awaiting review. Follow the [review policy](../tools/catalog/README.md#publication-and-review)
-   before recording a human decision or advancing `published.json`.
+   and `publish` only when the pair is ready. New translations default to
+   `pending`. Follow the [review policy](../tools/catalog/README.md#publication-and-review)
+   to mark a scene `reviewed`. Keep that status when correcting it.
 2. Preview with `node vn/tools/build-catalog.mjs --public --output-dir=/tmp/vn-public --report > /tmp/vn-report.json`.
    Look up the exact key in `entries` and inspect `blockers` and `errors`.
    Resolve missing pins through the source workflow. Compare the reported

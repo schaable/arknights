@@ -8,7 +8,7 @@ records even when their stories are absent from the public catalog.
 
 | File | Contract |
 |---|---|
-| `inventory.json` | Version 1. All 998 released collections, 2,670 story IDs, six categories, operator identities, topic metadata, ordering, titles, covers, and source records. No runtime availability or human approval is inferred here. `sources` is keyed by canonical story ID. |
+| `inventory.json` | Version 1. All 998 released collections, 2,670 story IDs, six categories, operator identities, topic metadata, ordering, titles, covers, and source records. Runtime availability and review status are tracked separately. `sources` is keyed by canonical story ID. |
 | `routes.json` | Version 1. Collection keys are `category:id`; story reservations are keyed by `storyTxt`. Operator slugs and all 2,670 legacy hash targets remain reserved even when an entry becomes unpublished or disappears upstream. |
 | `publication.json` | Version 1. Each entry in `stories` uses the canonical story key and records translation state, publication intent and human review separately. |
 | `published.json` | Version 1. Each entry in `groups` lists previously released keys for that `category:id`. Removing a key from the editable publication file cannot silently drop it from a release. |
@@ -64,8 +64,8 @@ and Vignettes. Its dedicated output directory contains three runtime files.
 
 With `--report`, stdout contains version 1 JSON with `entries` keyed by story
 ID and a list of blocking `errors`. The summary and diagnostics go to stderr.
-Each entry records the declared state, effective review, technical `eligible`
-result and `blockers`. A null eligibility means the source was not inspected.
+Each entry records the declared state, technical `eligible` result and `blockers`.
+Only translated scenes include `review`. A null eligibility means the source was not inspected.
 Source failures identify the story, file, reason and physical line when available.
 The build exits nonzero on an invalid request or a regression. Keep the report
 outside the runtime directory, as it covers the full inventory.
@@ -106,15 +106,14 @@ passing newer files fails instead of silently refreshing source input.
 ## Publication and review
 
 Publication is explicit and independent of file discovery. An omitted key defaults
-to `untranslated`, `hold` and `unknown`. A typical new entry in
+to `untranslated` and `hold`. A typical new entry in
 `publication.json` under `stories` looks like this.
 
 ```json
 {
   "canonical/story_key": {
     "translation": "translated",
-    "intent": "publish",
-    "review": "pending"
+    "intent": "publish"
   }
 }
 ```
@@ -125,32 +124,24 @@ to `untranslated`, `hold` and `unknown`. A typical new entry in
    `intent: "blocked"` with a `reason` for unresolved issues. Neither state
    admits the story to the public catalog. A technically sound draft can stay held.
 2. Set `translation: "translated"` and `intent: "publish"` to request publication.
-   Use `review: "pending"` when awaiting human review. Run the public preview.
+   New translations default to `pending`. Run the public preview.
    A request requires a supported AVG source, local Spanish, checksum-verified
    pinned English, supported commands and branches in both, aligned physical
    lines, choices, resource arguments, protected markup and placeholders, and
    valid audio mappings. Non-AVG formats need an equivalent adapter before use.
-   Pending and unknown review states can pass these checks. Broken drafts stay
+   Scenes awaiting review can pass these checks. Broken drafts stay
    in the report without preventing valid requests.
-3. Record human review separately. Use `unknown` where no decision is documented,
-   `reviewed` for completed review without explicit scene approval and `approved`
-   for documented approval. For the latter two, copy the reviewed pair's
-   `source.hashes` into `reviewedHashes` with `es` and `en` fields. A changed or
-   missing hash yields `pending` in the preview and a report note. The builder
-   never writes a review decision. Approval of a single line does not approve a scene.
+3. Set `review: "reviewed"` when the maintainer confirms review of a scene.
+   Keep that value when correcting the same scene. The builder updates
+   the Spanish and English source hashes independently of review status.
 4. Keep `published.json` synchronized with accepted releases. It was seeded from
    the 153 playable scenes at `32ee1572`. It guards existing group membership
    even on a fresh checkout with no generated outputs. Add new keys when accepting
    a release. An intentional removal or move requires an explicit change to that
    baseline alongside the publication change. Previewing never advances it.
 
-The initial review data uses the translation guide's explicit approvals of
-4-4, 5-1, 5-6, 5-9, 6-1 and 6-5. The other Chapter 5 scenes have completed
-review. Darknights Memoir, the remaining Chapter 6 scenes and Operational
-Intelligence stories 1, 5 and 7 are pending. All other decisions remain unknown.
-The library can use `story.review === "pending"` for an “Awaiting review” or
-“Pendiente de revisión” label. Keep unknown and reviewed distinct from approved.
-Build diagnostics belong in the development report.
+The library shows “Awaiting review” or “Pendiente de revisión” only for
+`pending` scenes. All 153 published scenes are currently `reviewed`.
 
 ## Prepare a source-inventory update
 

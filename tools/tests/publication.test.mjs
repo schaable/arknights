@@ -54,14 +54,10 @@ test('the public projection preserves every released pair, game order and frozen
   }
   assert.equal(resolveRoute(legacy.aliases['#main&main_6&20'], catalog).story.id, 'obt/main/level_main_06-12_end');
   assert.equal(resolveRoute(legacy.aliases['#main&main_6&21'], catalog).story.id, 'obt/main/level_st_06-02');
-  const review = (key) => stories.find((s) => s.id === key).review;
-  assert.equal(review('obt/main/level_main_06-01_beg'), 'approved');
-  assert.equal(review('obt/main/level_main_06-02_end'), 'pending', 'one approved line does not approve the scene');
-  assert.equal(review('obt/main/level_main_06-05_end'), 'approved');
-  assert.equal(review('obt/main/level_main_05-10_beg'), 'reviewed');
-  assert.equal(review('obt/guide/beg/0_welcome_to_guide'), 'unknown');
-  assert.ok(catalog.groups.find((g) => g.id === 'act9d0').stories.every((s) => s.review === 'pending'));
-  for (const n of [1, 5, 7]) assert.equal(review('activities/act4d0/level_act4d0_st0' + n), 'pending');
+  for (const story of stories) {
+    assert.equal(story.review, publication.stories[story.id].review ?? 'pending', story.id);
+    assert.equal(report.entries[story.id].review, story.review);
+  }
 });
 
 async function fixture(t) {
@@ -150,6 +146,9 @@ test('drafts and blocked sources stay out of the release, even when technically 
   assert.equal(legacy.aliases['#mini&event&0'], null);
   assert.equal(legacy.aliases['#mini&event&1'], '#/vignettes/event/scene');
   assert.equal(report.entries.hidden.eligible, null);
+  assert.equal(report.entries.hidden.review, undefined);
+  assert.equal(report.entries.draft.review, undefined);
+  assert.equal(catalog.groups[0].stories[0].review, 'pending');
   assert.equal(report.entries.draft.eligible, true);
   assert.equal(report.entries.blocked.eligible, false);
   assert.deepEqual(report.entries.blocked.blockers.map((b) => b.code), ['source', 'blocked']);
@@ -174,15 +173,31 @@ test('missing publication intent, changed membership and dangling requests fail 
   await assert.rejects(build(), /unknown .*No valid matching inventory/);
 });
 
-test('only the reviewed source pair carries its approval, without mutating the recorded decision', async (t) => {
-  const { root, build, publication } = await fixture(t);
-  publication.stories.scene = { ...publish, review: 'approved', reviewedHashes: { en: sha256(english), es: sha256(spanish) } };
-  assert.equal((await build()).result.catalog.groups[0].stories[0].review, 'approved');
-  await put(root, spanishPath('scene'), spanish.replace('Hola', 'Buenas'));
-  const { result } = await build();
-  assert.equal(result.catalog.groups[0].stories[0].review, 'pending');
-  assert.equal(result.report.entries.scene.previousReview, 'approved');
-  assert.equal(publication.stories.scene.review, 'approved');
+test('publication rejects retired review states', async (t) => {
+  const { build, publication } = await fixture(t);
+  for (const review of ['approved', 'unknown']) {
+    publication.stories.scene.review = review;
+    await assert.rejects(build(), /Invalid translation, intent or review state/);
+  }
+});
+
+test('new translations default to pending and corrections preserve scene review', async (t) => {
+  const { add, build, publication } = await fixture(t);
+  const scene = publication.stories.scene;
+  delete scene.review;
+  assert.equal((await build()).result.catalog.groups[0].stories[0].review, 'pending');
+  scene.review = 'reviewed';
+  const recorded = structuredClone(scene);
+  assert.equal((await build()).result.catalog.groups[0].stories[0].review, 'reviewed');
+  for (const [en, es] of [[english, spanish.replace('Hola', 'Buenas')], [english.replace('Hello', 'Hi'), spanish]]) {
+    await add('scene', en, es);
+    const { result } = await build();
+    const story = result.catalog.groups[0].stories[0];
+    assert.equal(story.review, 'reviewed');
+    assert.equal(result.report.entries.scene.review, 'reviewed');
+    assert.deepEqual(story.source.hashes, { en: sha256(en), es: sha256(es) });
+    assert.deepEqual(publication.stories.scene, recorded);
+  }
 });
 
 test('a future operator record and a squad with unpublished parent use the same publication and navigation pipeline', async (t) => {

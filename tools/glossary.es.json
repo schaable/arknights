@@ -1943,6 +1943,10 @@
     "activities/act9d0/level_act9d0_01_end::s68": {
       "source": "Why's that?",
       "translation": "¿Por qué?"
+    },
+    "activities/act4d0/level_act4d0_st01::s87": {
+      "source": "Hmph...",
+      "translation": "Jum..."
     }
   }
 }

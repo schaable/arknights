@@ -86,16 +86,31 @@ test('malformed or denied storage is never silently replaced', () => {
   assert.deepEqual(createReviewStore(storage).read(), [note]);
 });
 
-test('Markdown export retains the classic format, sort order, multiline quoting and missing-source details', () => {
-  const other = { ...note, id: 'later', lines: [9], english: null, sourceError: 'Unavailable', comment: 'First\nSecond', proposal: '' };
-  const result = exportReviews([other, note]);
-  assert.ok(result.startsWith('# Revisión de traducción\n\n## 0-1 · Antes del combate · Amiya\n\n'));
-  assert.ok(result.indexOf('Líneas: 3') < result.indexOf('Líneas: 9'));
-  assert.ok(result.includes('Fuente: https://example.test/pinned.txt'));
-  assert.ok(result.includes('### Inglés\n>    Hello, {@nickname}.  '));
-  assert.ok(result.includes('### Español\n>    Hola, {@nickname}.  '));
-  assert.ok(result.includes('Original no disponible: Unavailable'));
-  assert.ok(result.includes('### Comentario\n> First\n> Second'));
+test('compact reports group notes by scene, sort physical lines and leave saved snapshots intact', () => {
+  const end = { ...story, id: story.id.replace('_beg', '_end') };
+  const later = { ...note, lines: [9], english: null, sourceError: 'Unavailable', comment: 'First\r\nSecond', proposal: '' };
+  const after = { ...note, story: { ...note.story, key: end.id }, comment: '', proposal: 'Uno\nDos' };
+  const notes = [after, later, note], saved = structuredClone(notes);
+  const report = exportReviews(notes, [{ title: 'Prologue', stories: [story, end] }]);
+  assert.equal(report, [
+    '# Revisión de traducción — Prologue', '',
+    '## 0-1 · Antes del combate · `obt/main/level_main_00-01_beg`', '',
+    '- L3 · Amiya · «Hola, {@nickname}.» · Revisar esta frase. · Propuesta «Hola.»',
+    '- L9 · Amiya · «Hola, {@nickname}.» · Original no disponible · First', '  Second', '',
+    '## 0-1 · Después del combate · `obt/main/level_main_00-01_end`', '',
+    '- L3 · Amiya · «Hola, {@nickname}.» · Propuesta «Uno', '  Dos»', '',
+  ].join('\n'));
+  assert.deepEqual(notes, saved);
+});
+
+test('mixed reports keep unpublished scenes and multiline fields without assuming a collection', () => {
+  const legacy = { ...note, story: { key: 'another/story', name: 'Legacy' }, field: 'text', lines: [20, 21],
+    spanish: ' Primera línea.\nSegunda línea. ', comment: 'Revisar.', proposal: '' };
+  const report = exportReviews([note, legacy], [{ title: 'Prologue', stories: [story] }]);
+  assert.ok(report.startsWith('# Revisión de traducción\n\n## Legacy · `another/story`\n\n'));
+  assert.ok(report.includes('- L20, L21 · Amiya · text · «Primera línea.\n  Segunda línea.» · Revisar.'));
+  assert.ok(report.includes(story.id));
+  assert.doesNotMatch(report, /https:|Hello| · free · /);
 });
 
 test('the loader exposes only structurally compatible raw sources for review', async () => {
@@ -173,6 +188,8 @@ test('Darknights DM-7 choices belong to Scout and retain their source references
       assert.equal(review.english, "—Scout.;Don't mercenaries also use codenames, Garcin?");
       assert.equal(reviewContext({ story, step: { kind: 'choice', line: 38 }, sources }).speaker, 'Doctor');
     }
-    assert.match(exportReviews([review]), /DM-7 · Antes del combate · Scout/);
+    const report = exportReviews([review]);
+    assert.ok(report.includes(`## DM-7 · Antes del combate · \`${id}\``));
+    assert.ok(report.includes(`- L${command.line} · Scout · options · «${command.args.options}»`));
   }
 });

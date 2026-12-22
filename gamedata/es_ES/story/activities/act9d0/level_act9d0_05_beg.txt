@@ -10,7 +10,7 @@
 [Character(name="avg_npc_054",fadetime=1,block=true)]
 [delay(time=1)]
 [name="Líder mercenario Sarkaz"]  Tú... Te he visto antes en algún lado... camarada. Ya nos hemos encontrado en el campo de batalla.
-[name="Líder mercenario Sarkaz"]  ...Oye, oye. No debiste venir a Chernobog. Todos aquí tienen la información sobre Rhodes Island. Todos van a morir aquí.
+[name="Líder mercenario Sarkaz"]  ...Oye, oye. No debiste venir a Chernobog. Todos aquí tienen la información sobre Rhodes Island. Todos ustedes van a morir aquí.
 [name="Líder mercenario Sarkaz"]  Pero por muy bueno que seas, no deberías haber podido atravesar la línea defensiva de W. A menos que...
 [name="Líder mercenario Sarkaz"]  Por lo que veo, al final tomó esa decisión. La verdad, todos lo esperábamos.
 [Decision(options="Algunos de ustedes lucharon a nuestro lado.;Esa es la única razón por la que aún estamos hablando en el campo de batalla.", values="1;2")]
@@ -82,7 +82,7 @@
 [name="Scout"]  No son placas militares, y los operadores que perdimos... no eran todos soldados.
 [name="Scout"]  Pensé que W acabaría conmigo personalmente.
 [Character(name="avg_npc_052",name2="avg_npc_026",focus=1)]
-[name="Ines"]  Jum. Ella... ¿Me creerías si te dijera que no tiene el valor de hacerlo?
+[name="Ines"]  Hmph. Ella... ¿Me creerías si te dijera que no tiene el valor de hacerlo?
 [name="Ines"]  Mataste al líder que envió el regente. Ella no es la única que quiere tomar el mando, así que está bastante ocupada.
 [name="Ines"]  Tal como acordaste con W.
 [name="Ines"]  En cuanto completes tu misión, te aniquilaremos con todas nuestras fuerzas, 'cuando nos demos cuenta'.
@@ -153,7 +153,7 @@
 [PlaySound(key="$rungeneral")]
 [Character(name="avg_npc_052")]
 [name="Ines"]  ...¡Maldición!
-[name="Ines"]  ¿Qué buscas tan cerca de la ciudad central?
+[name="Ines"]  ¿Qué pretendes al acercarte tanto a la ciudad central?
 [name="Ines"]  ¡¿Por qué no te vas de Chernobog de una vez?!
 [Character(name="avg_npc_052",name2="avg_npc_026",focus=2)]
 [name="Scout"]  ...A veces de verdad no te comportas como una Sarkaz, Ines.

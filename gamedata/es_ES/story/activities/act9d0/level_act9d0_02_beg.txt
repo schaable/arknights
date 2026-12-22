@@ -117,7 +117,7 @@
 [name="W"]  ......
 [Character(name="avg_npc_047")]
 [name="Hoederer"]  ...Una cosa más.
-[name="Hoederer"]  No me importa qué se traigan entre manos, cómo se aprovechen la una de la otra o lo que sea, pero no voy a tolerar que peleen de verdad, directamente.
+[name="Hoederer"]  No me importa qué se traigan entre manos ni cómo se aprovechen la una de la otra, pero no voy a tolerar un enfrentamiento directo entre ustedes.
 [Character(name="avg_npc_052")]
 [name="Ines"]  ¿Pero indirectamente sí?
 [Character(name="avg_npc_046")]
@@ -132,7 +132,7 @@ Hoederer siempre ha sido así.
 Piensa muy poco en lo que de verdad importa y desperdicia tanto esfuerzo en cosas sin sentido.
 ...Nadie niega que W sea una gran combatiente. Pero le falta mucho.
 Si de verdad no es más que una guerrera Sarkaz increíble...
-....Jum.
+....Hmph.
 [stopmusic(fadetime=2)]
 [Dialog]
 [Character]
@@ -242,7 +242,7 @@ Si de verdad no es más que una guerrera Sarkaz increíble...
 [name="W"]  ¿Qué fue eso?
 [Character(name="avg_npc_052")]
 [name="Ines"]  ...Desde el este. Algo se acerca.
-[name="Ines"]  Hay más de un escuadrón, pero solo uno es el verdadero. Jum, sí que son cautelosos...
+[name="Ines"]  Hay más de un escuadrón, pero solo uno es el verdadero. Hmph, sí que son cautelosos...
 [Character(name="avg_npc_046")]
 [name="W"]  Eh, suena como un grupo bastante grande. ¿A cuánta gente contrataron? 
 [Character(name="avg_npc_052")]

@@ -12,7 +12,7 @@ async function inventoryCatalog(root) {
   const source = { format, languages, structure };
   return { v: 1, categories, operators, topics,
     groups: groups.map((group) => ({ ...group, stories: group.stories.map((story) =>
-      published.get(story.id) || { ...story, spanish: true, vn: true, source, review: 'unknown' }) })) };
+      published.get(story.id) || { ...story, spanish: true, vn: true, source, review: 'pending' }) })) };
 }
 
 // Only the synthetic future catalog needs these unpublished local covers.

@@ -96,7 +96,7 @@ Ese fue el paisaje que vi.
 [name="W"]  O más bien, nos has estado siguiendo todo este tiempo, ¿no...?
 [Character(name="avg_npc_053")]
 [name="Guerrero Sarkaz"]  Valió la pena dejar escapar a unos cuantos si así podíamos capturar un objetivo de alto valor como tú.
-[name="Guerrero Sarkaz"]  Jum. Iba a seguirte hasta el resto de tu equipo. Nunca imaginé que abandonarían a una de los suyos.
+[name="Guerrero Sarkaz"]  Hmph. Iba a seguirte hasta el resto de tu equipo. Nunca imaginé que abandonarían a una de los suyos.
 [name="Guerrero Sarkaz"]  Dime todo lo que sabes de ellos y quizá tengas una muerte rápida.
 [Character(name="avg_npc_046")]
 [name="W"]  Ahí está el problema, ¿no? ...Me encantaría que fuéramos sinceros, pero la verdad es que no sé nada.
@@ -178,7 +178,7 @@ Ese fue el paisaje que vi.
 [Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
 [name="W"]  Podrías haber dejado que me matara primero. Lástima que seas tan impaciente.
 [Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
-[name="Ines"]  Jum. Claro que prefiero matarlos a ellos primero. Estos insectos nos han quitado demasiado.
+[name="Ines"]  Hmph. Claro que prefiero matarlos a ellos primero. Estos insectos nos han quitado demasiado.
 [name="Ines"]  Cuando el enemigo se descuida, cualquier mercenaria que se respete lo mataría, ¿no?
 [Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
 [name="W"]  ...Ja.
@@ -204,7 +204,7 @@ Ese fue el paisaje que vi.
 [Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
 [name="W"]  Sin duda habría esperado a que murieras antes de activar la trampa.
 [Character(name="avg_npc_052", name2="avg_npc_046", focus=1)]
-[name="Ines"]  Jum...
+[name="Ines"]  Hmph...
 [name="Ines"]  Si algún día conoces a alguien que de verdad pueda leerte la mente...
 [name="Ines"]  No estarás a su altura.
 [Character(name="avg_npc_052", name2="avg_npc_046", focus=2)]
@@ -367,7 +367,7 @@ Ese fue el paisaje que vi.
 [Character(name="avg_npc_052", fadetime=1, block=true)]
 [delay(time=1)]
 [name="Ines"]  ......
-[name="Ines"]  Jum...
+[name="Ines"]  Hmph...
 [name="Ines"]  ¿Qué quieres?
 [Character(name="avg_npc_052", name2="avg_npc_053", focus=2)]
 [name="Guerrero Sarkaz"]  Sí... todo encaja. Tenemos a W e Ines.
@@ -478,7 +478,7 @@ Bien. Gracias——
 [name="Ines"]  Tch.
 [name="Ines"]  Catorce, quince... Todavía hay más...
 [name="Ines"]  Son profesionales. Mira cómo se mueven... conocen el campo de batalla incluso mejor que nosotros...
-[name="Ines"]  ...Kazdel... jum...
+[name="Ines"]  ...Kazdel... hmph...
 [Dialog]
 [Blocker(fadetime=1,block=true)]
 [Image]

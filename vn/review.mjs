@@ -1,6 +1,6 @@
 import { createReviewStore, exportReviews, REVIEW_KEY, ReviewConflict } from './review-data.mjs';
 
-export function createReviewTools({ storage, t, onPause, onCompare }) {
+export function createReviewTools({ storage, t, groups, onPause, onCompare }) {
   const $ = (id) => document.getElementById(id);
   const store = createReviewStore(storage);
   let current = null, editing = null, original = null, notes = [], available = true, language = 'es', version = 0;
@@ -98,7 +98,7 @@ export function createReviewTools({ storage, t, onPause, onCompare }) {
     try {
       const saved = store.read();
       if (!saved.length) { refresh(); return; }
-      text = exportReviews(saved);
+      text = exportReviews(saved, groups);
     } catch { refresh(); return; }
     try {
       await navigator.clipboard.writeText(text);

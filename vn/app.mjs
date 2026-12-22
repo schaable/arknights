@@ -110,7 +110,8 @@ async function boot() {
     try { storage = localStorage; } catch { /* Memory saves remain available. */ }
     store = createProgressStore(storage, catalog);
     preferences = { motion: matchMedia('(prefers-reduced-motion: reduce)').matches, ...store.snapshot().preferences };
-    review = createReviewTools({ storage, t, onPause: () => player?.pause(), onCompare: () => player?.compare() });
+    review = createReviewTools({ storage, t, groups: catalog.groups,
+      onPause: () => player?.pause(), onCompare: () => player?.compare() });
     player = createPlayer({ preferences, t, store, review, onChange: chrome });
     localize();
     window.addEventListener('hashchange', navigate);
